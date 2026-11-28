@@ -1,4 +1,819 @@
 {
+  "2026-11-29": {
+    "finance": {
+      "title": "Overcoming Financial Scams and Bank Impersonation",
+      "summary": "一名受害者分享兩年前遭遇假冒銀行專員詐騙的經歷，凸顯出擺脫詐騙陰影與復原過程中所面臨的極大挑戰。",
+      "english": [
+        "Financial fraud remains a critical concern for banking customers worldwide. Recently, Ollie Griggs shared his personal experience of being scammed two years ago, when an unknown individual phoned him while pretending to be an official representative from a bank.",
+        "Impersonation schemes often rely on deceptive phone calls to manipulate victims into revealing confidential account details. Victims like Mr. Griggs frequently discover that recovering from such financial incidents is such a challenge to overcome, both emotionally and financially.",
+        "Financial experts advise consumers to verify any unexpected phone inquiry directly with their financial institution. Establishing stronger security protocols can help prevent fraudulent callers from deceiving account holders in the future."
+      ],
+      "translation": [
+        "金融詐騙對全球銀行客戶而言仍是一項重大疑慮。最近，奧利·格里格斯（Ollie Griggs）分享了他兩年前遭詐騙的親身經歷，當時有一名陌生人打電話給他，並假冒是銀行的正式代表。",
+        "冒充詐騙通常依賴欺騙性的電話，誘騙受害者透露機密的帳戶細節。像格里格斯先生這樣的受害者經常發現，要從這類財務事件中復原，無論是在情感上還是財務上，都是一個極難克服的挑戰。",
+        "金融專家建議消費者直接向其金融機構核實任何意外的電話查詢。建立更強大的安全協定有助於防止詐騙來電者將來欺騙帳戶持有人。"
+      ],
+      "vocabulary": [
+        {
+          "term": "fraud",
+          "pos": "n.",
+          "collocations": "financial fraud; prevent fraud",
+          "meaning": "詐騙；欺詐行為",
+          "synonyms": [
+            "deception; scam",
+            "swindle; cheat"
+          ],
+          "family": "fraudulent; fraudulently",
+          "sentence": "Financial fraud remains a critical concern for banking customers worldwide."
+        },
+        {
+          "term": "concern",
+          "pos": "n.",
+          "collocations": "critical concern; growing concern",
+          "meaning": "關切；疑慮",
+          "synonyms": [
+            "worry; anxiety",
+            "issue; matter"
+          ],
+          "family": "concerned; concerning",
+          "sentence": "Financial fraud remains a critical concern for banking customers worldwide."
+        },
+        {
+          "term": "representative",
+          "pos": "n.",
+          "collocations": "official representative; customer representative",
+          "meaning": "代表；專員",
+          "synonyms": [
+            "agent; delegate",
+            "spokesperson; deputy"
+          ],
+          "family": "represent; representation",
+          "sentence": "Recently, Ollie Griggs shared his personal experience of being scammed two years ago, when an unknown individual phoned him while pretending to be an official representative from a bank."
+        },
+        {
+          "term": "confidential",
+          "pos": "adj.",
+          "collocations": "confidential account; highly confidential",
+          "meaning": "機密的；保密的",
+          "synonyms": [
+            "private; secret",
+            "restricted; sensitive"
+          ],
+          "family": "confidentiality; confidentially",
+          "sentence": "Impersonation schemes often rely on deceptive phone calls to manipulate victims into revealing confidential account details."
+        },
+        {
+          "term": "challenge",
+          "pos": "n.",
+          "collocations": "major challenge; challenge to overcome",
+          "meaning": "挑戰；難題",
+          "synonyms": [
+            "obstacle; difficulty",
+            "trial; hurdle"
+          ],
+          "family": "challenging; challenged",
+          "sentence": "Victims like Mr. Griggs frequently discover that recovering from such financial incidents is such a challenge to overcome, both emotionally and financially."
+        },
+        {
+          "term": "incident",
+          "pos": "n.",
+          "collocations": "financial incident; security incident",
+          "meaning": "事件；事故",
+          "synonyms": [
+            "event; occurrence",
+            "episode; happening"
+          ],
+          "family": "incidental; incidentally",
+          "sentence": "Victims like Mr. Griggs frequently discover that recovering from such financial incidents is such a challenge to overcome, both emotionally and financially."
+        },
+        {
+          "term": "verify",
+          "pos": "v.",
+          "collocations": "verify details; independently verify",
+          "meaning": "核實；確認",
+          "synonyms": [
+            "confirm; validate",
+            "check; authenticate"
+          ],
+          "family": "verification; verifiable",
+          "sentence": "Financial experts advise consumers to verify any unexpected phone inquiry directly with their financial institution."
+        },
+        {
+          "term": "inquiry",
+          "pos": "n.",
+          "collocations": "phone inquiry; customer inquiry",
+          "meaning": "查詢；詢問",
+          "synonyms": [
+            "query; question",
+            "investigation; request"
+          ],
+          "family": "inquire; inquiring",
+          "sentence": "Financial experts advise consumers to verify any unexpected phone inquiry directly with their financial institution."
+        },
+        {
+          "term": "institution",
+          "pos": "n.",
+          "collocations": "financial institution; banking institution",
+          "meaning": "機構；體系",
+          "synonyms": [
+            "organization; establishment",
+            "agency; entity"
+          ],
+          "family": "institutional; institutionalize",
+          "sentence": "Financial experts advise consumers to verify any unexpected phone inquiry directly with their financial institution."
+        },
+        {
+          "term": "fraudulent",
+          "pos": "adj.",
+          "collocations": "fraudulent callers; fraudulent activity",
+          "meaning": "欺騙性的；詐騙的",
+          "synonyms": [
+            "dishonest; deceitful",
+            "corrupt; illegal"
+          ],
+          "family": "fraud; fraudulently",
+          "sentence": "Establishing stronger security protocols can help prevent fraudulent callers from deceiving account holders in the future."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The manager reminded staff that any _______ request for customer credentials must be flagged immediately.",
+          "options": [
+            "suspect",
+            "suspicious",
+            "suspiciously",
+            "suspicion"
+          ],
+          "answer": "B",
+          "locator": "Grammar Structure: Adjective modifying the noun 'request'.",
+          "explanation": "空格處需要一個形容詞來修飾名詞 request（請求）。選項 (B) suspicious（可疑的）為形容詞，符合句意「任何可疑的客戶憑證請求都必須立即標記」。(A) 是動詞/名詞，(C) 是副詞，(D) 是名詞。"
+        },
+        {
+          "prompt": "If account holders _______ any unusual phone calls, they should contact the security department at once.",
+          "options": [
+            "receive",
+            "received",
+            "will receive",
+            "receives"
+          ],
+          "answer": "A",
+          "locator": "Grammar Structure: First conditional clause ('if' clause taking present simple).",
+          "explanation": "本句為條件句（First Conditional），If 子句使用現在簡單式表示可能發生的狀況，主詞為複數名詞 account holders，因此動詞應選原形 (A) receive。(B) 為過去式，(C) 為未來式，(D) 為單數主詞動詞。"
+        },
+        {
+          "prompt": "Security measures are updated regularly _______ bank accounts from unauthorized access.",
+          "options": [
+            "protect",
+            "protecting",
+            "to protect",
+            "protected"
+          ],
+          "answer": "C",
+          "locator": "Grammar Structure: Infinitive of purpose ('to' + base verb).",
+          "explanation": "本句需要表目的的不定詞結構 to + V（為了保護...）。選項 (C) to protect 為正確答案，句意為「定期更新安全措施旨在保護銀行帳戶免受未授權的存取」。"
+        }
+      ],
+      "part6": {
+        "title": "Security Awareness Advisory: Protecting Your Account",
+        "passage": "Dear Valued Customer,\n\nWe are writing to alert you about recent phone impersonation scams. Fraudulent individuals may contact you pretending to represent our banking team. Please remember that our staff will 【1】 ask for your personal security passwords over the phone.\n\nIf you receive a suspicious call, please hang up immediately and 【2】 the attempt to our fraud center. Taking prompt action is essential to 【3】 your funds from potential unauthorized transfers. We are committed to helping all clients who face the 【4】 of recovering from fraudulent encounters.\n\nSincerely,\nCustomer Security Division",
+        "questions": [
+          {
+            "prompt": "Select the most appropriate word to fill in blank 【1】.",
+            "options": [
+              "always",
+              "never",
+              "frequently",
+              "usually"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Please remember that our staff will 【1】 ask for your personal security passwords over the phone.\"",
+            "explanation": "根據銀行安全提示，正規銀行工作人員「絕不會」在電話中索取個人密碼，因此應填入否定副詞 (B) never。"
+          },
+          {
+            "prompt": "Select the most appropriate word to fill in blank 【2】.",
+            "options": [
+              "report",
+              "reporting",
+              "reported",
+              "reports"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"If you receive a suspicious call, please hang up immediately and 【2】 the attempt to our fraud center.\"",
+            "explanation": "此處與前面的對等連接詞 and 形成祈使句動詞平行結構（hang up ... and report ...），故應使用動詞原形 (A) report。"
+          },
+          {
+            "prompt": "Select the most appropriate word to fill in blank 【3】.",
+            "options": [
+              "protect",
+              "protects",
+              "protected",
+              "protection"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Taking prompt action is essential to 【3】 your funds from potential unauthorized transfers.\"",
+            "explanation": "在形容詞 essential 之後，使用不定詞 to + V (to protect) 表目的或功能，因此選擇原形動詞 (A) protect。"
+          },
+          {
+            "prompt": "Select the most appropriate word to fill in blank 【4】.",
+            "options": [
+              "challenge",
+              "challenger",
+              "challenged",
+              "challenging"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"We are committed to helping all clients who face the 【4】 of recovering from fraudulent encounters.\"",
+            "explanation": "定冠詞 the 之後需要填入單數名詞，且呼應文章主題「從詐騙中復原的難題/挑戰」，故選名詞 (A) challenge。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Answer the following questions based on the provided news article.",
+        "questions": [
+          {
+            "prompt": "What happened to Ollie Griggs two years ago?",
+            "options": [
+              "He lost his job at a bank.",
+              "He was scammed by someone claiming to be a bank representative.",
+              "He forgot his confidential bank account password.",
+              "He opened a new account with a financial institution."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Ollie Griggs shared his personal experience of being scammed two years ago, when an unknown individual phoned him while pretending to be an official representative from a bank.\"",
+            "explanation": "文章第一段明確提到，奧利·格里格斯在兩年前接到一名假冒銀行代表的陌生人來電，並因此遭到詐騙，故選 (B)。"
+          },
+          {
+            "prompt": "According to the article, how do impersonation schemes typically trick victims?",
+            "options": [
+              "By sending misleading mail to home addresses",
+              "By changing account security protocols without notice",
+              "By using deceptive phone calls to get confidential account details",
+              "By physically visiting bank branches"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"Impersonation schemes often rely on deceptive phone calls to manipulate victims into revealing confidential account details.\"",
+            "explanation": "文章第二段指出，冒充詐騙往往依賴欺騙性電話來誘騙受害者透露機密的帳戶細節，因此選擇 (C)。"
+          },
+          {
+            "prompt": "What action do financial experts recommend when an unexpected phone inquiry occurs?",
+            "options": [
+              "Directly verify the inquiry with their financial institution",
+              "Transfer funds to another account immediately",
+              "Ignore all future communications from the bank",
+              "Provide account details to confirm caller identity"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Financial experts advise consumers to verify any unexpected phone inquiry directly with their financial institution.\"",
+            "explanation": "文章第三段明確建議，當遇到意外的電話詢問時，消費者應該直接向其金融機構進行核實，故正確答案為 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Burnham's Media Strategy and Public Scrutiny",
+      "summary": "首相們總是積極尋求大眾關注，然而近期針對馬克斯·巴列格德影片的反彈，是否顯示伯納姆的策略已經過火？這引發了關於影響力與監督機關之間平衡的討論。",
+      "english": [
+        "Prime ministers have always pursued large audiences to spread their message effectively. This constant chase for attention remains a core part of modern political communication. Leaders often use various channels to reach citizens directly.",
+        "However, a recent controversy involving Max Balegde has sparked intense debate. Critics wonder if Burnham's strategy has gone too far. The backlash highlights growing concerns over modern influencer partnerships in politics.",
+        "The ongoing situation demonstrates that audience reach clearly matters in elections. At the same time, careful public scrutiny is equally important for maintaining trust. Observers continue to evaluate how politicians manage their digital presence."
+      ],
+      "translation": [
+        "首相們總是積極尋求廣大受眾，以便有效地傳播他們的訊息。這種對關注度的持續追求，依然是現代政治傳播的核心部分。領導者經常利用各種管道直接接觸公民。",
+        "然而，最近一場涉及馬克斯·巴列格德的爭議引發了激烈的辯論。批評者納悶伯納姆的策略是否已經過火。這起反彈事件突顯了公眾對政治中現代網紅合作日益增長的擔憂。",
+        "當前的局勢表明，在選舉中受眾觸及率顯然很重要。同時，審慎的公眾監督對於維護信任也同樣重要。觀察人士持續評估政治人物如何經營他們的數位形象。"
+      ],
+      "vocabulary": [
+        {
+          "term": "pursued",
+          "pos": "verb",
+          "collocations": "actively pursued; pursued a goal",
+          "meaning": "追求；尋求",
+          "synonyms": [
+            "chased; sought",
+            "followed; hunted"
+          ],
+          "family": "pursuit; pursuer",
+          "sentence": "Prime ministers have always pursued large audiences to spread their message effectively."
+        },
+        {
+          "term": "constant",
+          "pos": "adjective",
+          "collocations": "constant attention; constant change",
+          "meaning": "持續的；不斷的",
+          "synonyms": [
+            "continuous; perpetual",
+            "incessant; steady"
+          ],
+          "family": "constantly; constancy",
+          "sentence": "This constant chase for attention remains a core part of modern political communication."
+        },
+        {
+          "term": "various",
+          "pos": "adjective",
+          "collocations": "various channels; various methods",
+          "meaning": "各種的；不同的",
+          "synonyms": [
+            "diverse; different",
+            "several; varied"
+          ],
+          "family": "variously; variety",
+          "sentence": "Leaders often use various channels to reach citizens directly."
+        },
+        {
+          "term": "controversy",
+          "pos": "noun",
+          "collocations": "recent controversy; spark controversy",
+          "meaning": "爭議；辯論",
+          "synonyms": [
+            "dispute; debate",
+            "argument; quarrel"
+          ],
+          "family": "controversial",
+          "sentence": "However, a recent controversy involving Max Balegde has sparked intense debate."
+        },
+        {
+          "term": "intense",
+          "pos": "adjective",
+          "collocations": "intense debate; intense pressure",
+          "meaning": "激烈的；強烈的",
+          "synonyms": [
+            "fierce; strong",
+            "extreme; severe"
+          ],
+          "family": "intensely; intensity",
+          "sentence": "However, a recent controversy involving Max Balegde has sparked intense debate."
+        },
+        {
+          "term": "concerns",
+          "pos": "noun",
+          "collocations": "growing concerns; express concerns",
+          "meaning": "擔憂；關注",
+          "synonyms": [
+            "worries; anxieties",
+            "issues; troubles"
+          ],
+          "family": "concerned; concerning",
+          "sentence": "The backlash highlights growing concerns over modern influencer partnerships in politics."
+        },
+        {
+          "term": "ongoing",
+          "pos": "adjective",
+          "collocations": "ongoing situation; ongoing project",
+          "meaning": "進行中的；持續的",
+          "synonyms": [
+            "current; continuous",
+            "continuing; active"
+          ],
+          "family": "go; ongoingness",
+          "sentence": "The ongoing situation demonstrates that audience reach clearly matters in elections."
+        },
+        {
+          "term": "clearly",
+          "pos": "adverb",
+          "collocations": "clearly matters; clearly stated",
+          "meaning": "清楚地；顯然",
+          "synonyms": [
+            "obviously; evidently",
+            "plainly; distinctly"
+          ],
+          "family": "clear; clarity",
+          "sentence": "The ongoing situation demonstrates that audience reach clearly matters in elections."
+        },
+        {
+          "term": "maintaining",
+          "pos": "verb",
+          "collocations": "maintaining trust; maintaining standards",
+          "meaning": "維持；保持",
+          "synonyms": [
+            "preserving; sustaining",
+            "keeping; upholding"
+          ],
+          "family": "maintenance",
+          "sentence": "At the same time, careful public scrutiny is equally important for maintaining trust."
+        },
+        {
+          "term": "evaluate",
+          "pos": "verb",
+          "collocations": "carefully evaluate; evaluate performance",
+          "meaning": "評估；評價",
+          "synonyms": [
+            "assess; appraise",
+            "judge; estimate"
+          ],
+          "family": "evaluation; evaluator",
+          "sentence": "Observers continue to evaluate how politicians manage their digital presence."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Prime ministers have always ______ large audiences to spread their message effectively.",
+          "options": [
+            "pursuit",
+            "pursuing",
+            "pursued",
+            "pursuer"
+          ],
+          "answer": "C",
+          "locator": "Present perfect tense structure (have + past participle)",
+          "explanation": "句型結構為現在完成式 (have + V-en)，因此空格處須填入動詞 pursue 的過去分詞 pursued。"
+        },
+        {
+          "prompt": "However, a recent controversy involving Max Balegde has sparked ______ debate.",
+          "options": [
+            "intense",
+            "intensely",
+            "intensity",
+            "intensify"
+          ],
+          "answer": "A",
+          "locator": "Adjective modifying noun structure",
+          "explanation": "空格位於名詞 debate 之前，須使用形容詞 intense 來修飾該名詞。"
+        },
+        {
+          "prompt": "At the same time, careful public scrutiny is equally important for ______ trust.",
+          "options": [
+            "maintain",
+            "maintained",
+            "maintaining",
+            "maintainer"
+          ],
+          "answer": "C",
+          "locator": "Preposition followed by gerund structure",
+          "explanation": "介系詞 for 後方應接動名詞 (gerund)，故選擇 maintaining。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Public Relations and Media Strategy",
+        "passage": "To all communications staff, As we navigate current political discussions, we must review our media strategy. 【1】 recent events involving high-profile videos, audience reach remains a priority. However, we need to ensure that our outreach methods do not exceed acceptable boundaries. 【2】 criticism from the public has highlighted the need for greater transparency. Moving forward, please submit your campaign proposals for review before launching them. 【3】 careful planning will help us avoid unnecessary controversies. Thank you for your cooperation and dedication. 【4】 best regards, The Communications Office.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Following",
+              "Follow",
+              "Follows",
+              "Followed"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 recent events\"",
+            "explanation": "空格處需要一個介系詞或分詞來引導名詞片語 recent events，Following 在此作為介系詞表示「在……之後」。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "Recent",
+              "Recently",
+              "Recency",
+              "Recents"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【2】 criticism from the public\"",
+            "explanation": "空格位於名詞 criticism 前方，需使用形容詞 Recent 來修飾。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "Such",
+              "So",
+              "Such a",
+              "As"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【3】 careful planning\"",
+            "explanation": "Such 用於修飾不可數名詞或複數名詞片語（如 careful planning），表示「這樣的」。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "With",
+              "At",
+              "In",
+              "On"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【4】 best regards\"",
+            "explanation": "信件結尾慣用語固定搭配為 \"With best regards\"。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "According to the article, why do prime ministers pursue large audiences?",
+            "options": [
+              "To spread their message effectively",
+              "To sell commercial products",
+              "To increase entertainment ratings",
+              "To avoid public scrutiny"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"to spread their message effectively\"",
+            "explanation": "文章第一段明確指出首相們追求大眾是為了有效地傳播他們的訊息。"
+          },
+          {
+            "prompt": "What has sparked intense debate recently?",
+            "options": [
+              "A new economic policy",
+              "A controversy involving Max Balegde",
+              "An upcoming general election",
+              "A change in broadcasting laws"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"involving Max Balegde has sparked intense debate\"",
+            "explanation": "文章第二段指出，涉及馬克斯·巴列格德的近期爭議引發了激烈的辯論。"
+          },
+          {
+            "prompt": "According to the text, what is equally important alongside audience reach?",
+            "options": [
+              "Financial profit",
+              "Careful public scrutiny",
+              "Social media followers",
+              "Party leadership"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"careful public scrutiny is equally important\"",
+            "explanation": "文章第三段提到，除了受眾觸及率之外，審慎的公眾監督也同樣重要。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Pensions and benefits services face disruption following cyber incident",
+      "summary": "英國就業與退休金部相關服務在發生網路事故後仍然停擺，前技術長指出可能遭到駭客攻擊，但政府尚未證實。",
+      "english": [
+        "Pensions and benefits services remain unavailable following a recent cyber incident affecting administrative systems. The disruption has impacted access for citizens relying on government financial support across the region.",
+        "Although the UK's former chief technology officer suggests that the Department for Work and Pensions may have been targeted by hackers, government officials have not yet officially confirmed this possibility.",
+        "Authorities are currently investigating the technical failure to restore full operations safely. Further updates regarding the incident and service recovery timelines will be provided as work continues."
+      ],
+      "translation": [
+        "在發生影響行政系統的近期網路事故後，退休金與福利服務仍然無法使用。此一中斷已影響了該地區依賴政府經濟支援的公民之存取權限。",
+        "儘管英國前首席技術官暗示就業與退休金部可能遭到駭客攻擊，但政府官員尚未正式證實這種可能性。",
+        "當局目前正在調查技術故障以安全恢復全面運作。隨著工作的持續，將提供有關該事故與服務恢復時間表的進一步更新。"
+      ],
+      "vocabulary": [
+        {
+          "term": "services",
+          "pos": "noun",
+          "collocations": "financial services; government services",
+          "meaning": "服務",
+          "synonyms": [
+            "assistance; aid",
+            "facilities; utilities"
+          ],
+          "family": "service; servicing",
+          "sentence": "Pensions and benefits services remain unavailable following a recent cyber incident affecting administrative systems."
+        },
+        {
+          "term": "incident",
+          "pos": "noun",
+          "collocations": "cyber incident; security incident",
+          "meaning": "事件",
+          "synonyms": [
+            "event; occurrence",
+            "episode; affair"
+          ],
+          "family": "incidental; incidentally",
+          "sentence": "Pensions and benefits services remain unavailable following a recent cyber incident affecting administrative systems."
+        },
+        {
+          "term": "systems",
+          "pos": "noun",
+          "collocations": "administrative systems; computer systems",
+          "meaning": "系統",
+          "synonyms": [
+            "networks; structures",
+            "platforms; frameworks"
+          ],
+          "family": "systemic; systematically",
+          "sentence": "Pensions and benefits services remain unavailable following a recent cyber incident affecting administrative systems."
+        },
+        {
+          "term": "disruption",
+          "pos": "noun",
+          "collocations": "service disruption; business disruption",
+          "meaning": "中斷",
+          "synonyms": [
+            "interruption; disturbance",
+            "delay; suspension"
+          ],
+          "family": "disrupt; disruptive",
+          "sentence": "The disruption has impacted access for citizens relying on government financial support across the region."
+        },
+        {
+          "term": "support",
+          "pos": "noun",
+          "collocations": "financial support; technical support",
+          "meaning": "支援",
+          "synonyms": [
+            "assistance; backing",
+            "aid; relief"
+          ],
+          "family": "supportive; supporter",
+          "sentence": "The disruption has impacted access for citizens relying on government financial support across the region."
+        },
+        {
+          "term": "department",
+          "pos": "noun",
+          "collocations": "government department; finance department",
+          "meaning": "部門",
+          "synonyms": [
+            "division; ministry",
+            "branch; agency"
+          ],
+          "family": "departmental; departmentally",
+          "sentence": "Although the UK's former chief technology officer suggests that the Department for Work and Pensions may have been targeted by hackers, government officials have not yet officially confirmed this possibility."
+        },
+        {
+          "term": "hackers",
+          "pos": "noun",
+          "collocations": "malicious hackers; computer hackers",
+          "meaning": "駭客",
+          "synonyms": [
+            "cybercriminals; intruders",
+            "attackers; trespassers"
+          ],
+          "family": "hack; hacking",
+          "sentence": "Although the UK's former chief technology officer suggests that the Department for Work and Pensions may have been targeted by hackers, government officials have not yet officially confirmed this possibility."
+        },
+        {
+          "term": "possibility",
+          "pos": "noun",
+          "collocations": "real possibility; distinct possibility",
+          "meaning": "可能性",
+          "synonyms": [
+            "likelihood; probability",
+            "prospect; potential"
+          ],
+          "family": "possible; possibly",
+          "sentence": "Although the UK's former chief technology officer suggests that the Department for Work and Pensions may have been targeted by hackers, government officials have not yet officially confirmed this possibility."
+        },
+        {
+          "term": "failure",
+          "pos": "noun",
+          "collocations": "technical failure; system failure",
+          "meaning": "故障",
+          "synonyms": [
+            "malfunction; breakdown",
+            "collapse; flaw"
+          ],
+          "family": "fail; failing",
+          "sentence": "Authorities are currently investigating the technical failure to restore full operations safely."
+        },
+        {
+          "term": "operations",
+          "pos": "noun",
+          "collocations": "full operations; daily operations",
+          "meaning": "營運",
+          "synonyms": [
+            "activities; functions",
+            "procedures; processes"
+          ],
+          "family": "operate; operational",
+          "sentence": "Authorities are currently investigating the technical failure to restore full operations safely."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Pensions and benefits services remain unavailable following a recent cyber incident 【1】 administrative systems.",
+          "options": [
+            "A) affect",
+            "B) affecting",
+            "C) affected",
+            "D) affects"
+          ],
+          "answer": "B",
+          "locator": "現在分詞修飾",
+          "explanation": "空格處需要一個分詞片語來修飾前面的名詞 'a recent cyber incident'。因為事件是『主動影響』系統，所以使用現在分詞 'affecting'。"
+        },
+        {
+          "prompt": "The disruption has impacted access for citizens 【2】 on government financial support.",
+          "options": [
+            "A) rely",
+            "B) relying",
+            "C) relied",
+            "D) reliance"
+          ],
+          "answer": "B",
+          "locator": "現在分詞作後位修飾",
+          "explanation": "句中 'citizens' 與 'rely' 之間為主動關係（依賴政府支援的公民），故需使用現在分詞 'relying' 作後位修飾。"
+        },
+        {
+          "prompt": "Government officials have not yet officially confirmed this possibility, 【3】 investigations are ongoing.",
+          "options": [
+            "A) although",
+            "B) because",
+            "C) but",
+            "D) despite"
+          ],
+          "answer": "C",
+          "locator": "對等連接詞",
+          "explanation": "空格前後為兩個獨立子句，語意上為轉折關係，且句型結構上使用了逗號連接，因此適合使用對等連接詞 'but'。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on IT System Maintenance",
+        "passage": "Please be advised that our internal network systems are currently experiencing unexpected technical difficulties. 【1】 of our online portals may temporarily unavailable. Our engineering team is working diligently to resolve the issue as quickly as possible. 【2】, we ask all staff members to refrain from attempting major data uploads during this period. Further updates will be provided via email once normal operations are restored. 【3】 patience and cooperation are greatly appreciated. Thank you for 【4】 understanding.",
+        "questions": [
+          {
+            "prompt": "Select the best option for 【1】.",
+            "options": [
+              "A) Some",
+              "B) Much",
+              "C) Every",
+              "D) Each"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 'Some of our online portals'",
+            "explanation": "後面接複數名詞 'portals' 與複數動詞，因此選用可修飾複數可數名詞的 'Some'。"
+          },
+          {
+            "prompt": "Select the best option for 【2】.",
+            "options": [
+              "A) However",
+              "B) Therefore",
+              "C) Instead",
+              "D) Otherwise"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 'Therefore, we ask all staff members'",
+            "explanation": "前句說明系統遭遇技術困難，後句建議員工暫停資料上傳，兩者為因果關係，故選 'Therefore'（因此）。"
+          },
+          {
+            "prompt": "Select the best option for 【3】.",
+            "options": [
+              "A) You",
+              "B) Your",
+              "C) Yours",
+              "D) Yourself"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 'Your patience and cooperation'",
+            "explanation": "空格後方有名詞片語 'patience and cooperation'，需要所有格代名詞來修飾，故選 'Your'。"
+          },
+          {
+            "prompt": "Select the best option for 【4】.",
+            "options": [
+              "A) kind",
+              "B) kindly",
+              "C) kindness",
+              "D) kinder"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 'your kind understanding'",
+            "explanation": "空格後方有名詞 'understanding'，需要形容詞來修飾，故選 'kind'。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What caused the recent unavailability of pensions and benefits services?",
+            "options": [
+              "A) A scheduled software upgrade",
+              "B) A recent cyber incident",
+              "C) A severe weather storm",
+              "D) An office relocation"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 'following a recent cyber incident'",
+            "explanation": "文章第一段明確指出，退休金與福利服務無法使用是由於近期的網路事故（cyber incident）所致。"
+          },
+          {
+            "prompt": "Who suggested that hackers might be responsible for the disruption?",
+            "options": [
+              "A) The current Prime Minister",
+              "B) A financial auditor",
+              "C) The UK's former chief technology officer",
+              "D) An independent journalist"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 'the UK's former chief technology officer'",
+            "explanation": "文章第二段指出，英國前首席技術官（former chief technology officer）表示就業與退休金部可能遭到駭客攻擊。"
+          },
+          {
+            "prompt": "What are authorities currently doing regarding the technical failure?",
+            "options": [
+              "A) Investigating to restore full operations safely",
+              "B) Permanently shutting down the department",
+              "C) Replacing all computer hardware",
+              "D) Pressing criminal charges against staff"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 'investigating the technical failure to restore full operations safely'",
+            "explanation": "文章第三段提到，當局目前正在調查技術故障，以便安全地恢復全面運作。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-11-28": {
     "finance": {
       "title": "Energy Bills Projected to Rise in January",
