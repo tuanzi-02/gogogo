@@ -1,4 +1,819 @@
 {
+  "2026-11-30": {
+    "finance": {
+      "title": "Solo Dining as a Self-Care Trend",
+      "summary": "根據BBC新聞摘要報導，凱薩琳·史密斯認為獨自用餐是一種賦權的體驗，這引發了人們對獨自預訂餐桌用餐這一自我照顧新趨勢的討論。",
+      "english": [
+        "A recent media report highlights a growing cultural shift where individuals choose to dine alone as a form of personal self-care.",
+        "According to Catherine Smith, eating meals by oneself can be an empowering experience that promotes mental well-being and independence.",
+        "This rising trend prompts a broader question for the public regarding whether they would feel comfortable booking a table for one."
+      ],
+      "translation": [
+        "最近的一篇媒體報導突顯了一個日益顯著的文化轉變，即個人選擇獨自用餐作為個人自我照顧的一種形式。",
+        "根據凱薩琳·史密斯的說法，自己一個人吃飯可以是一種賦權的體驗，有助於促進心理健康與獨立性。",
+        "這個上升的趨勢引發了公眾的一個更廣泛問題，即他們是否會覺得舒適地預訂一個人的餐桌。"
+      ],
+      "vocabulary": [
+        {
+          "term": "media",
+          "pos": "noun",
+          "collocations": "media report; media coverage",
+          "meaning": "媒體",
+          "synonyms": [
+            "press; journalism",
+            "broadcast; publication"
+          ],
+          "family": "mediatic",
+          "sentence": "A recent media report highlights a growing cultural shift where individuals choose to dine alone as a form of personal self-care."
+        },
+        {
+          "term": "report",
+          "pos": "noun",
+          "collocations": "news report; financial report",
+          "meaning": "報導；報告",
+          "synonyms": [
+            "article; coverage",
+            "bulletin; account"
+          ],
+          "family": "reporter; reportable",
+          "sentence": "A recent media report highlights a growing cultural shift where individuals choose to dine alone as a form of personal self-care."
+        },
+        {
+          "term": "shift",
+          "pos": "noun",
+          "collocations": "cultural shift; paradigm shift",
+          "meaning": "轉變；轉移",
+          "synonyms": [
+            "change; transition",
+            "alteration; movement"
+          ],
+          "family": "shiftable",
+          "sentence": "A recent media report highlights a growing cultural shift where individuals choose to dine alone as a form of personal self-care."
+        },
+        {
+          "term": "form",
+          "pos": "noun",
+          "collocations": "form of; written form",
+          "meaning": "形式；種類",
+          "synonyms": [
+            "type; kind",
+            "sort; variety"
+          ],
+          "family": "formal; formation",
+          "sentence": "A recent media report highlights a growing cultural shift where individuals choose to dine alone as a form of personal self-care."
+        },
+        {
+          "term": "experience",
+          "pos": "noun",
+          "collocations": "empowering experience; professional experience",
+          "meaning": "經驗；體驗",
+          "synonyms": [
+            "event; encounter",
+            "background; practice"
+          ],
+          "family": "experienced; experiential",
+          "sentence": "According to Catherine Smith, eating meals by oneself can be an empowering experience that promotes mental well-being and independence."
+        },
+        {
+          "term": "independence",
+          "pos": "noun",
+          "collocations": "gain independence; financial independence",
+          "meaning": "獨立；自主",
+          "synonyms": [
+            "autonomy; self-reliance",
+            "freedom; liberty"
+          ],
+          "family": "independent; independently",
+          "sentence": "According to Catherine Smith, eating meals by oneself can be an empowering experience that promotes mental well-being and independence."
+        },
+        {
+          "term": "trend",
+          "pos": "noun",
+          "collocations": "rising trend; market trend",
+          "meaning": "趨勢；潮流",
+          "synonyms": [
+            "tendency; movement",
+            "direction; fashion"
+          ],
+          "family": "trendy",
+          "sentence": "This rising trend prompts a broader question for the public regarding whether they would feel comfortable booking a table for one."
+        },
+        {
+          "term": "question",
+          "pos": "noun",
+          "collocations": "broader question; raise a question",
+          "meaning": "問題；疑問",
+          "synonyms": [
+            "issue; inquiry",
+            "matter; problem"
+          ],
+          "family": "questionable; questioner",
+          "sentence": "This rising trend prompts a broader question for the public regarding whether they would feel comfortable booking a table for one."
+        },
+        {
+          "term": "public",
+          "pos": "noun",
+          "collocations": "the general public; public relations",
+          "meaning": "公眾；大眾",
+          "synonyms": [
+            "society; populace",
+            "community; citizens"
+          ],
+          "family": "publicly; publicity",
+          "sentence": "This rising trend prompts a broader question for the public regarding whether they would feel comfortable booking a table for one."
+        },
+        {
+          "term": "table",
+          "pos": "noun",
+          "collocations": "booking a table; dining table",
+          "meaning": "桌子；餐桌",
+          "synonyms": [
+            "desk; furniture",
+            "board; counter"
+          ],
+          "family": "tabular",
+          "sentence": "This rising trend prompts a broader question for the public regarding whether they would feel comfortable booking a table for one."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "A recent media report highlights a growing cultural shift ________ individuals choose to dine alone.",
+          "options": [
+            "which",
+            "where",
+            "what",
+            "whose"
+          ],
+          "answer": "B",
+          "locator": "關係副詞 where 引導地方或情境子句",
+          "explanation": "句中先行詞為 a growing cultural shift（一個不斷增長的文化轉變，可視為抽象情境），後面接完整子句 individuals choose to dine alone，因此應使用關係副詞 where 來修飾，相當於 in which。"
+        },
+        {
+          "prompt": "According to Catherine Smith, eating meals by oneself can be an ________ experience.",
+          "options": [
+            "empower",
+            "empowering",
+            "empowered",
+            "empowerment"
+          ],
+          "answer": "B",
+          "locator": "現在分詞當形容詞修飾名詞",
+          "explanation": "空格處需填入形容詞來修飾名詞 experience。因為這個經驗本身「具有賦權的作用」，所以必須使用現在分詞 empowering（令人感到賦權的），而非過去分詞 empowered（感到被賦權的）。"
+        },
+        {
+          "prompt": "This rising trend prompts a broader question for the public regarding ________ they would feel comfortable booking a table for one.",
+          "options": [
+            "that",
+            "what",
+            "whether",
+            "which"
+          ],
+          "answer": "C",
+          "locator": "介系詞受詞的間接問句（是否）",
+          "explanation": "介系詞 regarding 後面需要接一個名詞子句當受詞。語意上表示「關於『是否』他們會感到舒適」，因此應選擇表「是否」的連接詞 whether。"
+        }
+      ],
+      "part6": {
+        "title": "Announcement on Customer Dining Services",
+        "passage": "Dear Valued Customers, In response to recent customer feedback, our restaurant is pleased to introduce new arrangements for solo diners. We understand that eating alone is becoming a popular self-care trend, and we want to ensure everyone feels welcome. Therefore, we have 【1】 a special seating area specifically for single guests. You can now easily 【2】 a table for one through our online reservation system. Our staff is dedicated to providing friendly service so that your visit is comfortable and relaxing. We believe this update will greatly enhance your dining 【3】. Please feel free to contact our management team if you have any questions or require 【4】 assistance.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "created",
+              "create",
+              "creating",
+              "creates"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Therefore, we have 【1】 a special\"",
+            "explanation": "句型結構為現在完成式 (have + 過去分詞)，因此動詞必須使用過去分詞形式 created。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "book",
+              "booked",
+              "booking",
+              "books"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"You can now easily 【2】 a table\"",
+            "explanation": "助動詞 can 後方需接原形動詞，因此選擇 book。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "experience",
+              "experiencing",
+              "experienced",
+              "experiences"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"enhance your dining 【3】\"",
+            "explanation": "形容詞 dining 後面需要接名詞來構成複合名詞 dining experience（用餐體驗），故選 experience。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "further",
+              "farther",
+              "farthest",
+              "furthest"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"or require 【4】 assistance\"",
+            "explanation": "在此處表示「進一步的協助」，應使用常見的商業英文搭配詞 further assistance。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What does the media report highlight according to the first paragraph?",
+            "options": [
+              "A decline in restaurant revenues",
+              "A growing cultural shift toward dining alone",
+              "A new government policy on food safety",
+              "A sudden drop in food delivery services"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"A recent media report highlights a growing cultural shift\"",
+            "explanation": "根據文章第一段明確指出，最近的媒體報導突顯了一個日益顯著的文化轉變，即個人選擇獨自用餐，因此選項B正確。"
+          },
+          {
+            "prompt": "How does Catherine Smith describe eating meals by oneself?",
+            "options": [
+              "As an expensive luxury",
+              "As a stressful obligation",
+              "As an empowering experience",
+              "As a temporary inconvenience"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"an empowering experience that promotes mental well-being\"",
+            "explanation": "第二段明確提到凱薩琳·史密斯認為自己一個人吃飯可以是一個賦權的體驗，故選C。"
+          },
+          {
+            "prompt": "What question does this rising trend prompt for the public?",
+            "options": [
+              "Whether they would book a table for one",
+              "Whether they prefer cooking at home",
+              "Whether restaurant prices will increase",
+              "Whether delivery apps are reliable"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"whether they would feel comfortable booking a table for one\"",
+            "explanation": "第三段指出這個上升趨勢引發了公眾關於是否會覺得舒適去預訂一個人的餐桌的問題，因此選項A正確。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "No10 Postpones Plans Concerning Lord Mandelson",
+      "summary": "英國首相府暫緩剝奪曼德森勳爵貴族頭銜的立即計畫，儘管前首相施紀賢曾作出相關承諾。",
+      "english": [
+        "Downing Street has decided to shelf its immediate plans to strip Lord Mandelson of his peerage.",
+        "This political decision emerges despite a clear pledge from former prime minister Sir Keir Starmer.",
+        "The former leader had previously promised to remove the title from the peer."
+      ],
+      "translation": [
+        "唐寧街已決定暫緩剝奪曼德森勳爵貴族頭銜的立即計畫。",
+        "此一政治決定出爐，儘管前首相施紀賢曾作出明確承諾。",
+        "該位前領導人先前曾承諾剝奪該貴族的頭銜。"
+      ],
+      "vocabulary": [
+        {
+          "term": "shelf",
+          "pos": "verb",
+          "collocations": "shelf plans; shelf a project",
+          "meaning": "暫緩；擱置",
+          "synonyms": [
+            "postpone; delay",
+            "defer; suspend"
+          ],
+          "family": "shelved; shelving",
+          "sentence": "Downing Street has decided to shelf its immediate plans to strip Lord Mandelson of his peerage."
+        },
+        {
+          "term": "immediate",
+          "pos": "adjective",
+          "collocations": "immediate plans; immediate action",
+          "meaning": "立即的；直接的",
+          "synonyms": [
+            "instantaneous; prompt",
+            "direct; urgent"
+          ],
+          "family": "immediately",
+          "sentence": "Downing Street has decided to shelf its immediate plans to strip Lord Mandelson of his peerage."
+        },
+        {
+          "term": "strip",
+          "pos": "verb",
+          "collocations": "strip of title; strip of power",
+          "meaning": "剝奪；奪去",
+          "synonyms": [
+            "deprive of; remove",
+            "take away; relieve"
+          ],
+          "family": "stripped; stripping",
+          "sentence": "Downing Street has decided to shelf its immediate plans to strip Lord Mandelson of his peerage."
+        },
+        {
+          "term": "peerage",
+          "pos": "noun",
+          "collocations": "peerage title; hold a peerage",
+          "meaning": "貴族身分；貴族爵位",
+          "synonyms": [
+            "nobility; aristocracy",
+            "title; rank"
+          ],
+          "family": "peer",
+          "sentence": "Downing Street has decided to shelf its immediate plans to strip Lord Mandelson of his peerage."
+        },
+        {
+          "term": "political",
+          "pos": "adjective",
+          "collocations": "political decision; political party",
+          "meaning": "政治的",
+          "synonyms": [
+            "governmental; civic",
+            "public; state"
+          ],
+          "family": "politics; politician",
+          "sentence": "This political decision emerges despite a clear pledge from former prime minister Sir Keir Starmer."
+        },
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "political decision; make a decision",
+          "meaning": "決定；決策",
+          "synonyms": [
+            "resolution; choice",
+            "conclusion; judgment"
+          ],
+          "family": "decide; decisive",
+          "sentence": "This political decision emerges despite a clear pledge from former prime minister Sir Keir Starmer."
+        },
+        {
+          "term": "pledge",
+          "pos": "noun",
+          "collocations": "make a pledge; campaign pledge",
+          "meaning": "承諾；保證",
+          "synonyms": [
+            "promise; commitment",
+            "vow; oath"
+          ],
+          "family": "pledged; pledging",
+          "sentence": "This political decision emerges despite a clear pledge from former prime minister Sir Keir Starmer."
+        },
+        {
+          "term": "former",
+          "pos": "adjective",
+          "collocations": "former prime minister; former leader",
+          "meaning": "前任的；以前的",
+          "synonyms": [
+            "previous; past",
+            "erstwhile; bygone"
+          ],
+          "family": "formerly",
+          "sentence": "This political decision emerges despite a clear pledge from former prime minister Sir Keir Starmer."
+        },
+        {
+          "term": "leader",
+          "pos": "noun",
+          "collocations": "former leader; party leader",
+          "meaning": "領導人；領袖",
+          "synonyms": [
+            "head; chief",
+            "commander; director"
+          ],
+          "family": "lead; leadership",
+          "sentence": "The former leader had previously promised to remove the title from the peer."
+        },
+        {
+          "term": "remove",
+          "pos": "verb",
+          "collocations": "remove the title; remove from office",
+          "meaning": "移除；去除",
+          "synonyms": [
+            "eliminate; delete",
+            "extract; take away"
+          ],
+          "family": "removal; removable",
+          "sentence": "The former leader had previously promised to remove the title from the peer."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Downing Street has decided to shelf its immediate plans to strip Lord Mandelson of his peerage ______ a pledge from Sir Keir Starmer.",
+          "options": [
+            "A) despite",
+            "B) although",
+            "C) because",
+            "D) however"
+          ],
+          "answer": "A",
+          "locator": "介系詞與連接詞的用法辨析",
+          "explanation": "空格後面接的是名詞片語 \"a pledge\"，因此需要使用介系詞「despite」（儘管），而 \"although\" 是連接詞，後面需接子句。"
+        },
+        {
+          "prompt": "This political decision emerges ______ a clear pledge from former prime minister Sir Keir Starmer.",
+          "options": [
+            "A) despite",
+            "B) in",
+            "C) on",
+            "D) at"
+          ],
+          "answer": "A",
+          "locator": "特定語境與介系詞搭配",
+          "explanation": "依據上下文語意，該決定是在有前首相承諾的情況下「依然」做出，因此使用表示讓步的介系詞 \"despite\" 最為合理。"
+        },
+        {
+          "prompt": "The former leader had previously promised to remove the title from ______ peer.",
+          "options": [
+            "A) a",
+            "B) an",
+            "C) some",
+            "D) any"
+          ],
+          "answer": "A",
+          "locator": "冠詞用法",
+          "explanation": "名詞 \"peer\" 為單數可數名詞，且此處為首次提及該類別之泛指或特指單數身分，前方的子句已提及特定人物，此處用不定冠詞 \"a\" 配合文法結構。"
+        }
+      ],
+      "part6": {
+        "title": "Government Policy Update Announcement",
+        "passage": "To all staff members, please be advised that the government has updated its internal protocol regarding official titles. 【1】 recent political developments, Downing Street has decided to shelf certain immediate actions. 【2】 memo serves to inform all departments that prior announcements regarding peerages are currently under review. 【3】 you have any questions regarding these changes, please contact the administrative office. We will provide further information as soon as it 【4】 available.",
+        "questions": [
+          {
+            "prompt": "選擇最適當的選項填入 【1】。",
+            "options": [
+              "A) In light of",
+              "B) Because",
+              "C) Although",
+              "D) While"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"recent political developments\"",
+            "explanation": "空格後方為名詞片語 \"recent political developments\"，表「鑒於／由於」，因此須選介系詞片語 \"In light of\"。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【2】。",
+            "options": [
+              "A) This",
+              "B) These",
+              "C) That",
+              "D) Those"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"memo serves to inform\"",
+            "explanation": "後方名詞 \"memo\" 為單數，因此需用單數指示形容詞 \"This\" 來修飾。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【3】。",
+            "options": [
+              "A) Should",
+              "B) Had",
+              "C) Were",
+              "D) Did"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"you have any questions\"",
+            "explanation": "此句為條件句的倒裝結構，原句為 \"If you have...\"，省略 if 後將助動詞 Should 移至句首，故選 A。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【4】。",
+            "options": [
+              "A) becomes",
+              "B) become",
+              "C) becoming",
+              "D) became"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"as soon as it\"",
+            "explanation": "副詞子句中主詞 \"it\" 為單數第三人稱，且時態採現在式表達未來意涵，因此動詞須用單數形 \"becomes\"。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "根據報導內容，請回答以下閱讀理解問題。",
+        "questions": [
+          {
+            "prompt": "What has Downing Street decided to do regarding Lord Mandelson?",
+            "options": [
+              "A) Shelf immediate plans to strip his peerage",
+              "B) Grant him an additional title",
+              "C) Appoint him as prime minister",
+              "D) Ban him from political activities"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"shelf its immediate plans to strip Lord Mandelson of his peerage\"",
+            "explanation": "文章第一段明確指出唐寧街決定暫緩剝奪曼德森勳爵貴族頭銜的立即計畫。"
+          },
+          {
+            "prompt": "Whose pledge preceded this political move?",
+            "options": [
+              "A) Sir Keir Starmer",
+              "B) Lord Mandelson",
+              "C) A current minister",
+              "D) An anonymous official"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"pledge from former prime minister Sir Keir Starmer\"",
+            "explanation": "第二段提到此決定出爐的背景是儘管前首相施紀賢曾做出明確承諾。"
+          },
+          {
+            "prompt": "What had the former leader previously promised to do?",
+            "options": [
+              "A) Remove the title from the peer",
+              "B) Promote the peer to a higher rank",
+              "C) Increase government funding",
+              "D) Resign from political office"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"remove the title from the peer\"",
+            "explanation": "第三段指出該位前領導人先前曾承諾要剝奪該貴族的頭銜。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmqj5envp778o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "OpenAI Files Countersuit Against Apple Over Trade Secrets",
+      "summary": "ChatGPT 開發商 OpenAI 針對科技巨頭蘋果提起反訴，指控對方透過一名離職員工竊取商業機密。",
+      "english": [
+        "OpenAI has officially launched a legal countersuit against tech giant Apple, escalating an intellectual property conflict between two major industry leaders. According to recent reports, the artificial intelligence company claims that proprietary information was unlawfully taken. The dispute highlights the intense competition across the technology sector.",
+        "The central allegation focuses on the unlawful acquisition of sensitive corporate assets. The ChatGPT-maker alleges that Apple acquired valuable trade secrets by hiring a former employee who previously worked for the AI enterprise. Legal representatives emphasize that protecting internal research and commercial data remains critical for maintaining a fair marketplace.",
+        "This legal challenge marks a significant shift in corporate relations between the two prominent firms. Industry analysts suggest that corporate espionage disputes may increase as advanced digital tools become more influential. Both organizations now face complex court procedures as the intellectual property lawsuit moves forward."
+      ],
+      "translation": [
+        "OpenAI 已正式對科技巨頭蘋果提起法律反訴，使這兩大產業領導者之間的智慧財產權衝突進一步升級。根據最新報導，這家人工智慧公司聲稱其專有資訊遭到非法取走。這場爭端凸顯了整個科技領域的激烈競爭。",
+        "核心指控主要集中在非法獲取敏感公司資產上。這位 ChatGPT 製造商指控蘋果透過聘用一名先前在該 AI 企業任職的離職員工，竊取了寶貴的商業機密。法律代表強調，保護內部研究與商業數據對於維持公平的市場環境至關重要。",
+        "這項法律挑戰標誌著這兩家知名企業之間公司關係的重大轉變。產業分析師指出，隨著先進數位工具變得越來越具影響力，商業間諜相關爭端可能會增加。隨著這起智慧財產權訴訟推進，兩家機構目前都面臨著複雜的法庭程序。"
+      ],
+      "vocabulary": [
+        {
+          "term": "countersuit",
+          "pos": "n.",
+          "collocations": "file a countersuit; legal countersuit",
+          "meaning": "反訴",
+          "synonyms": [
+            "counterclaim; cross-action",
+            "countercharge; retaliatory suit"
+          ],
+          "family": "countersue; countersued; countersuing",
+          "sentence": "OpenAI has officially launched a legal countersuit against tech giant Apple, escalating an intellectual property conflict between two major industry leaders."
+        },
+        {
+          "term": "dispute",
+          "pos": "n.",
+          "collocations": "resolve a dispute; corporate dispute",
+          "meaning": "爭端；糾紛",
+          "synonyms": [
+            "conflict; disagreement",
+            "controversy; argument"
+          ],
+          "family": "dispute; disputed; disputable",
+          "sentence": "The dispute highlights the intense competition across the technology sector."
+        },
+        {
+          "term": "intense",
+          "pos": "adj.",
+          "collocations": "intense competition; intense scrutiny",
+          "meaning": "激烈的；強烈的",
+          "synonyms": [
+            "fierce; severe",
+            "rigorous; extreme"
+          ],
+          "family": "intensity; intensify; intensely",
+          "sentence": "The dispute highlights the intense competition across the technology sector."
+        },
+        {
+          "term": "allegation",
+          "pos": "n.",
+          "collocations": "deny an allegation; formal allegation",
+          "meaning": "指控；宣稱",
+          "synonyms": [
+            "accusation; charge",
+            "claim; assertion"
+          ],
+          "family": "allege; alleged; allegedly",
+          "sentence": "The central allegation focuses on the unlawful acquisition of sensitive corporate assets."
+        },
+        {
+          "term": "acquisition",
+          "pos": "n.",
+          "collocations": "unlawful acquisition; corporate acquisition",
+          "meaning": "取得；收購",
+          "synonyms": [
+            "procurement; obtaining",
+            "gain; purchase"
+          ],
+          "family": "acquire; acquired; acquisitive",
+          "sentence": "The central allegation focuses on the unlawful acquisition of sensitive corporate assets."
+        },
+        {
+          "term": "trade secrets",
+          "pos": "n.",
+          "collocations": "protect trade secrets; theft of trade secrets",
+          "meaning": "商業機密",
+          "synonyms": [
+            "confidential information; proprietary data",
+            "business secrets; insider knowledge"
+          ],
+          "family": "secret; secretly; secrecy",
+          "sentence": "The ChatGPT-maker alleges that Apple acquired valuable trade secrets by hiring a former employee who previously worked for the AI enterprise."
+        },
+        {
+          "term": "critical",
+          "pos": "adj.",
+          "collocations": "critical factor; critical for success",
+          "meaning": "關鍵的；至關重要的",
+          "synonyms": [
+            "crucial; essential",
+            "vital; indispensable"
+          ],
+          "family": "critic; criticize; critically",
+          "sentence": "Legal representatives emphasize that protecting internal research and commercial data remains critical for maintaining a fair marketplace."
+        },
+        {
+          "term": "significant",
+          "pos": "adj.",
+          "collocations": "significant shift; significant increase",
+          "meaning": "重大的；顯著的",
+          "synonyms": [
+            "notable; substantial",
+            "considerable; meaningful"
+          ],
+          "family": "significance; signify; significantly",
+          "sentence": "This legal challenge marks a significant shift in corporate relations between the two prominent firms."
+        },
+        {
+          "term": "influential",
+          "pos": "adj.",
+          "collocations": "highly influential; influential factor",
+          "meaning": "有影響力的",
+          "synonyms": [
+            "powerful; persuasive",
+            "dominant; impactful"
+          ],
+          "family": "influence; influenced; influencing",
+          "sentence": "Industry analysts suggest that corporate espionage disputes may increase as advanced digital tools become more influential."
+        },
+        {
+          "term": "procedures",
+          "pos": "n.",
+          "collocations": "follow procedures; court procedures",
+          "meaning": "程序；步驟",
+          "synonyms": [
+            "processes; steps",
+            "protocols; proceedings"
+          ],
+          "family": "proceed; procedural; procedurally",
+          "sentence": "Both organizations now face complex court procedures as the intellectual property lawsuit moves forward."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The legal department confirmed that the company _______ a formal countersuit before the end of the week.",
+          "options": [
+            "will file",
+            "filing",
+            "filed to",
+            "had been file"
+          ],
+          "answer": "A",
+          "locator": "主詞 + will file + 受詞 (名詞子句中的未來式主動動詞結構)",
+          "explanation": "空格位於 that 引導的名詞子句中，需要一個完整的謂語動詞。配合時間副詞片語 before the end of the week，表示未來的行動，因此使用未來簡單式 will file 最為恰當。(B) 為分詞，缺助動詞；(C) 搭配錯誤；(D) 文法結構錯誤。"
+        },
+        {
+          "prompt": "Protecting confidential research remains _______ for any technology firm seeking sustained growth.",
+          "options": [
+            "critical",
+            "critically",
+            "criticism",
+            "criticize"
+          ],
+          "answer": "A",
+          "locator": "連綴動詞 remains + 形容詞主詞補語 critical",
+          "explanation": "動詞 remains 為連綴動詞，後方需要形容詞作主詞補語，表示「保持…狀態」。(A) critical 為形容詞，符合句意與文法。(B) 為副詞，(C) 為名詞，(D) 為動詞。"
+        },
+        {
+          "prompt": "Corporate investigators are looking into the _______ acquisition of internal documents by external parties.",
+          "options": [
+            "law",
+            "lawfully",
+            "unlawful",
+            "unlawfully"
+          ],
+          "answer": "C",
+          "locator": "冠詞 the + 形容詞 unlawful + 名詞 acquisition",
+          "explanation": "空格位於定冠詞 the 與名詞 acquisition 之間，應填入形容詞來修飾名詞。(C) unlawful（非法的）為形容詞，符合語法與句意。(A) 為名詞，(B) 和 (D) 為副詞。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Compliance Notice on Data Protection",
+        "passage": "To All Staff Members,\n\nIn light of recent industry events regarding legal disputes over intellectual property, our executive team wishes to reinforce our confidentiality policies. Ensuring the complete safety of our proprietary technology is 【1】 for preserving our competitive edge.\n\nAll staff must remember that unauthorized dissemination of company assets is strictly prohibited. If you are approached by any outside organization inquiring about internal research, you are required to notify compliance officers 【2】.\n\n【3】. Regular training sessions will also be arranged throughout next quarter to address any questions regarding non-disclosure agreements.\n\nThank you for your ongoing commitment to maintaining our professional standards. We appreciate your 【4】 in keeping our workspace secure and trustworthy.\n\nBest regards,\nCorporate Compliance Division",
+        "questions": [
+          {
+            "prompt": "Choose the best word or phrase for blank 【1】.",
+            "options": [
+              "critical",
+              "critically",
+              "criticize",
+              "criticalness"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"is 【1】 for preserving our competitive edge.\"",
+            "explanation": "be 動詞後方需接形容詞作主詞補語，表達「對維持競爭優勢至關重要」，故選形容詞 (A) critical。(B) 為副詞，(C) 為動詞，(D) 為罕見名詞。"
+          },
+          {
+            "prompt": "Choose the best word or phrase for blank 【2】.",
+            "options": [
+              "promptly",
+              "hesitantly",
+              "rarely",
+              "casually"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"notify compliance officers 【2】.\"",
+            "explanation": "此處修飾動詞 notify，需要表示及時、立刻通報合規人員的副詞，故選 (A) promptly（即時地；迅速地）。其他選項意為猶豫地、罕見地、隨意地，皆不符合商務合規情境。"
+          },
+          {
+            "prompt": "Choose the best sentence for blank 【3】.",
+            "options": [
+              "Our human resources department will consequently cancel all technical seminars.",
+              "Management has updated the security protocol to prevent accidental data leaks.",
+              "Legal fees have exceeded our initial project budget for the current quarter.",
+              "Former employees are exempt from all previously signed confidentiality terms."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"【3】. Regular training sessions will also be arranged\"",
+            "explanation": "後句提到「下季度將安排定期培訓以解答保密協議問題」，(B)「管理層已更新安全規範以防止意外數據外洩」承上啟下，邏輯最為連貫。(A) 取消研討會、(C) 訴訟費用超支、(D) 離職員工豁免保密協議，均違背語境。"
+          },
+          {
+            "prompt": "Choose the best word or phrase for blank 【4】.",
+            "options": [
+              "negligence",
+              "cooperation",
+              "indifference",
+              "reluctance"
+            ],
+            "answer": "B",
+            "locator": "第 4 段 \"We appreciate your 【4】 in keeping our workspace secure\"",
+            "explanation": "管理層感謝全體員工配合維護環境安全，應填入正向名詞 (B) cooperation（合作）。(A) 疏忽、(C) 漠不關心、(D) 勉強，均不符合信件結尾致謝語境。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What action has OpenAI taken against Apple?",
+            "options": [
+              "It signed a commercial contract with them.",
+              "It initiated a legal countersuit.",
+              "It acquired a software division from Apple.",
+              "It dismissed several compliance representatives."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"OpenAI has officially launched a legal countersuit against tech giant Apple\"",
+            "explanation": "根據第一段第一句，OpenAI 已正式對科技巨頭蘋果提起反訴（launched a legal countersuit），故答案為 (B)。"
+          },
+          {
+            "prompt": "According to the allegations, how did Apple allegedly obtain trade secrets?",
+            "options": [
+              "By employing a former worker from the AI firm",
+              "By purchasing outdated computing equipment",
+              "By breaking into OpenAI's private headquarters",
+              "By downloading public artificial intelligence models"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"by hiring a former employee who previously worked for the AI enterprise\"",
+            "explanation": "第二段明確指出，指控稱蘋果藉由聘用先前在該 AI 企業任職的一名前員工，獲取了商業機密，因此選 (A)。"
+          },
+          {
+            "prompt": "What do industry analysts anticipate in the technology sector?",
+            "options": [
+              "A total ban on hiring experienced software engineers",
+              "A potential rise in corporate espionage conflicts",
+              "A decrease in the usage of digital tools",
+              "An immediate settlement between the involved parties"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"corporate espionage disputes may increase as advanced digital tools become more influential\"",
+            "explanation": "第三段提及產業分析師認為，隨著先進數位工具日益具有影響力，商業間諜糾紛可能會增加（may increase），因此 (B) 正確。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-11-29": {
     "finance": {
       "title": "Overcoming Financial Scams and Bank Impersonation",
