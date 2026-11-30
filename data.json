@@ -1,4 +1,819 @@
 {
+  "2026-12-01": {
+    "finance": {
+      "title": "Edinburgh Airport Resumes Flights Following Aircraft Emergency",
+      "summary": "愛丁堡機場在對一架來自貝爾法斯特的易捷航空班機發起緊急應變後，目前已恢復正常航班起降。",
+      "english": [
+        "Flight operations have successfully resumed at Edinburgh Airport following a brief disruption caused by an aircraft incident. Airport staff were alerted to a technical malfunction on board an EasyJet plane traveling from Belfast. In response to the reported issue, aviation authorities quickly launched an emergency response to ensure passenger safety.",
+        "Emergency crews and ground personnel arrived promptly to evaluate the condition of the aircraft upon its landing. Passengers described the experience as scary, but airport teams managed the situation efficiently without further escalation. After the plane was safely secured and cleared from the runway, normal flight schedules were restored.",
+        "Financial analysts note that unexpected operational disruptions can lead to temporary costs for airlines and airport operators. Prompt emergency management helps mitigate potential financial losses and maintains public trust in safety procedures. Officials confirmed that investigations into the cause of the malfunction are ongoing."
+      ],
+      "translation": [
+        "在經歷由飛機事件引起的短暫中斷後，愛丁堡機場已成功恢復航班起降。機場工作人員接獲通知，指出一架從貝爾法斯特飛來的易捷航空班機出現技術故障。針對回報的問題，航空管理當局迅速發起緊急應變，以確保乘客安全。",
+        "緊急救援人員與地面人員在飛機著陸後立即趕到，以評估飛機狀況。乘客形容這次經歷令人驚恐，但機場團隊處理得當，未使情況進一步惡化。在飛機被安全轉移並移出跑道後，正常航班時刻表已恢復。",
+        "金融分析師指出，突發的營運中斷可能會為航空公司及機場營運商帶來臨時成本。即時的緊急管理有助於減輕潛在的財務損失，並維護大眾對安全程序的信任。官員證實，針對故障原因的調查仍在進行中。"
+      ],
+      "vocabulary": [
+        {
+          "term": "malfunction",
+          "pos": "noun",
+          "collocations": "technical malfunction; operational malfunction",
+          "meaning": "故障；失靈",
+          "synonyms": [
+            "breakdown; defect",
+            "fault; failure"
+          ],
+          "family": "malfunction; malfunctioning",
+          "sentence": "Airport staff were alerted to a technical malfunction on board an EasyJet plane traveling from Belfast."
+        },
+        {
+          "term": "emergency response",
+          "pos": "noun phrase",
+          "collocations": "launch an emergency response; emergency response team",
+          "meaning": "緊急應變",
+          "synonyms": [
+            "incident management; crisis response",
+            "emergency action; urgent intervention"
+          ],
+          "family": "emergency response; emergency responder",
+          "sentence": "In response to the reported issue, aviation authorities quickly launched an emergency response to ensure passenger safety."
+        },
+        {
+          "term": "disruption",
+          "pos": "noun",
+          "collocations": "brief disruption; operational disruption",
+          "meaning": "中斷；擾亂",
+          "synonyms": [
+            "interruption; disturbance",
+            "stoppage; interference"
+          ],
+          "family": "disrupt; disruptive; disruption",
+          "sentence": "Flight operations have successfully resumed at Edinburgh Airport following a brief disruption caused by an aircraft incident."
+        },
+        {
+          "term": "personnel",
+          "pos": "noun",
+          "collocations": "ground personnel; emergency personnel",
+          "meaning": "人員；員工",
+          "synonyms": [
+            "staff; workforce",
+            "employees; crew"
+          ],
+          "family": "personnel; personal",
+          "sentence": "Emergency crews and ground personnel arrived promptly to evaluate the condition of the aircraft upon its landing."
+        },
+        {
+          "term": "promptly",
+          "pos": "adverb",
+          "collocations": "arrive promptly; respond promptly",
+          "meaning": "迅速地；即時地",
+          "synonyms": [
+            "immediately; swiftly",
+            "without delay; quickly"
+          ],
+          "family": "prompt; promptly; promptness",
+          "sentence": "Emergency crews and ground personnel arrived promptly to evaluate the condition of the aircraft upon its landing."
+        },
+        {
+          "term": "restored",
+          "pos": "verb",
+          "collocations": "restored normal schedules; restored services",
+          "meaning": "恢復",
+          "synonyms": [
+            "reinstated; brought back",
+            "re-established; resumed"
+          ],
+          "family": "restore; restoration; restored",
+          "sentence": "After the plane was safely secured and cleared from the runway, normal flight schedules were restored."
+        },
+        {
+          "term": "operational",
+          "pos": "adjective",
+          "collocations": "operational disruption; operational cost",
+          "meaning": "營運的；操作上的",
+          "synonyms": [
+            "functional; working",
+            "running; administrative"
+          ],
+          "family": "operate; operation; operational",
+          "sentence": "Financial analysts note that unexpected operational disruptions can lead to temporary costs for airlines and airport operators."
+        },
+        {
+          "term": "mitigate",
+          "pos": "verb",
+          "collocations": "mitigate financial losses; mitigate risks",
+          "meaning": "減輕；緩和",
+          "synonyms": [
+            "reduce; lessen",
+            "alleviate; diminish"
+          ],
+          "family": "mitigate; mitigation; mitigating",
+          "sentence": "Prompt emergency management helps mitigate potential financial losses and maintains public trust in safety procedures."
+        },
+        {
+          "term": "potential",
+          "pos": "adjective",
+          "collocations": "potential financial losses; potential risk",
+          "meaning": "潛在的；可能的",
+          "synonyms": [
+            "possible; prospective",
+            "probable; likely"
+          ],
+          "family": "potential; potentially",
+          "sentence": "Prompt emergency management helps mitigate potential financial losses and maintains public trust in safety procedures."
+        },
+        {
+          "term": "investigations",
+          "pos": "noun",
+          "collocations": "ongoing investigations; conduct investigations",
+          "meaning": "調查",
+          "synonyms": [
+            "inquiries; examinations",
+            "inspections; reviews"
+          ],
+          "family": "investigate; investigator; investigation",
+          "sentence": "Officials confirmed that investigations into the cause of the malfunction are ongoing."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Airport staff responded __________ to the technical malfunction, ensuring that passenger safety was maintained.",
+          "options": [
+            "promptly",
+            "promptness",
+            "prompting",
+            "prompted"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: Adverb modifying the verb 'responded'",
+          "explanation": "本題考查副詞修飾動詞的用法。句子中 'responded' 為動詞，需要副詞 'promptly'（迅速地）來修飾，表示回應的動作非常迅速。選項 (B) 為名詞，(C) 為現在分詞，(D) 為過去分詞，均不符合語法。"
+        },
+        {
+          "prompt": "Effective risk management policies can help companies __________ potential financial losses caused by unexpected delays.",
+          "options": [
+            "mitigate",
+            "mitigation",
+            "mitigating",
+            "mitigated"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: Bare infinitive after the verb 'help'",
+          "explanation": "本題考查 'help + 受詞 + 原形動詞 (bare infinitive)' 的結構。在此句中，'help companies' 後面應接原形動詞 'mitigate'（減輕），表示幫助公司減輕財務損失。因此選項 (A) 為正確答案。"
+        },
+        {
+          "prompt": "Officials confirmed that detailed __________ into the incident are currently being conducted by experts.",
+          "options": [
+            "investigate",
+            "investigations",
+            "investigative",
+            "investigator"
+          ],
+          "answer": "B",
+          "locator": "Grammar structure: Plural noun acting as the subject of the passive verb 'are being conducted'",
+          "explanation": "本題考查主詞名詞形態與動詞的一致性。後方的複數動詞 'are being conducted' 指出主詞必須是複數名詞，因此應選擇 (B) 'investigations'（調查）。(A) 為動詞，(C) 為形容詞，(D) 為單數名詞。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Financial Impact of Airport Incident",
+        "passage": "To: All Department Managers\nFrom: Aviation Risk Analysis Team\nDate: December 1, 2026\nSubject: Financial Evaluation of Recent Incident\n\nFollowing the recent aircraft malfunction, normal airport operations have been restored successfully. We must now evaluate the financial impact of the event to 【1】 potential losses. Operational disruptions, even when brief, can result in unexpected expense allocations for emergency staff and runway clearing.\n\nGround personnel and emergency response teams performed admirably, which helped contain costs. 【2】. Department heads are requested to submitting detailed cost reports by Friday. 【3】 processing of these documents will allow our accountants to update the budget forecast accurately.\n\nMoving forward, we will review safety procedures with management to prevent future disruptions. Maintaining passenger confidence remains essential for our long-term revenues. Please reach out if you require additional support 【4】 compiling your departmental figures.",
+        "questions": [
+          {
+            "prompt": "Which word best fits blank 【1】?",
+            "options": [
+              "mitigate",
+              "mitigated",
+              "mitigation",
+              "mitigating"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"evaluating the financial impact of the event to 【1】 potential losses\"",
+            "explanation": "空白處接在不定詞符號 'to' 之後，需要填入原形動詞以構成不定詞片語。選項 (A) 'mitigate' 為原形動詞，意為「減輕」，符合「減輕潛在損失」的語意與語法。"
+          },
+          {
+            "prompt": "Which sentence best fits blank 【2】?",
+            "options": [
+              "Emergency crews arrived late to the landing site.",
+              "Their quick response prevented further financial escalation.",
+              "All flights will be permanently canceled this month.",
+              "The aircraft was completely destroyed during the landing."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"Ground personnel and emergency response teams performed admirably, which helped contain costs. 【2】.\"",
+            "explanation": "前句提到團隊表現出色且有助於控制成本，選項 (B)「他們的迅速反應防止了進一步的財務擴大」緊扣前文邏輯，承接控制成本的主題。"
+          },
+          {
+            "prompt": "Which word best fits blank 【3】?",
+            "options": [
+              "Prompt",
+              "Promptly",
+              "Promptness",
+              "Prompts"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【3】 processing of these documents will allow our accountants\"",
+            "explanation": "空白處位於名詞 'processing'（處理）之前，需要形容詞來修飾名詞。選項 (A) 'Prompt'（即時的、迅速的）為形容詞，符合句意「即時處理這些文件將使會計師能精準更新預算預測」。"
+          },
+          {
+            "prompt": "Which word best fits blank 【4】?",
+            "options": [
+              "when",
+              "nor",
+              "whereas",
+              "unless"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"if you require additional support 【4】 compiling your departmental figures\"",
+            "explanation": "選項 (A) 'when'（當……時）連接動名詞片語 'compiling your departmental figures'，句意為「當您在彙整部門數據需要額外支援時」，最符合文意結構。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article about the recent incident at Edinburgh Airport to answer the following questions.",
+        "questions": [
+          {
+            "prompt": "What was the main cause of the emergency response at Edinburgh Airport?",
+            "options": [
+              "A technical malfunction on an EasyJet aircraft",
+              "Extreme weather conditions on the runway",
+              "A lack of trained ground personnel",
+              "A financial disagreement between operators"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Airport staff were alerted to a technical malfunction on board an EasyJet plane traveling from Belfast.\"",
+            "explanation": "根據文章第 1 段，起因是工作人員接獲通知指出一架來自貝爾法斯特的易捷航空班機出現技術故障（technical malfunction），因而啟動緊急應變。"
+          },
+          {
+            "prompt": "How did the incident affect normal flight operations?",
+            "options": [
+              "Flights were shut down indefinitely.",
+              "Operations resumed after a brief disruption.",
+              "Schedules were completely unaffected.",
+              "All flights were rerouted to Belfast permanently."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Flight operations have successfully resumed at Edinburgh Airport following a brief disruption\"",
+            "explanation": "文章第 1 段明確說明，在經歷短暫中斷（brief disruption）後，愛丁堡機場的航班起降已成功恢復（successfully resumed）。"
+          },
+          {
+            "prompt": "Why is effective emergency management important according to financial analysts?",
+            "options": [
+              "It eliminates all runway clearing fees.",
+              "It prevents passengers from asking questions.",
+              "It mitigates potential financial losses and maintains trust.",
+              "It forces airlines to lower their ticket pricing."
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"Prompt emergency management helps mitigate potential financial losses and maintains public trust in safety procedures.\"",
+            "explanation": "文章第 3 段提到，金融分析師指出即時的緊急管理有助於減輕潛在的財務損失（mitigate potential financial losses），並維護大眾對安全程序的信任。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Burnham Warns of AI Tipping Point and Cyber Attack Concerns",
+      "summary": "貝爾漢警告人工智慧正到達關鍵轉折點，並呼籲制定新防護措施，同時指出人工智慧工具可能被用於對勞工與退休金部發動網路攻擊。",
+      "english": [
+        "Prime Minister Burnham recently warned that artificial intelligence is reaching a critical tipping point, urging leaders to establish new safeguards immediately. His urgent remarks highlight the growing risks associated with rapid technological advancements in modern society. Officials must take proactive steps to protect essential public services from emerging digital threats.",
+        "The prime minister shared these concerns as government agencies investigate a recent security breach. According to his official statement, advanced artificial intelligence tools were likely deployed to carry out a sophisticated cyber attack on the Department for Work and Pensions. Investigators are currently examining how automated systems could have facilitated such a targeted intrusion.",
+        "In response to the incident, cybersecurity experts are reviewing current protocols to prevent future breaches across government networks. Policymakers emphasize that stronger regulations are vital for maintaining national security and public trust. Further updates regarding the ongoing investigation will be provided as authorities gather more conclusive digital evidence."
+      ],
+      "translation": [
+        "首相貝爾漢最近警告稱，人工智慧正達到一個關鍵的轉折點，並敦促領導人立即建立新的防護措施。他急切的發言凸顯了現代社會中快速技術進步所帶來的日益增加的風險。官方必須採取積極措施，保護重要的公共服務免受新興數位威脅的侵害。",
+        "首相在政府機構調查最近一起安全漏洞事件時分享了這些擔憂。根據他的官方聲明，先進的人工智慧工具很可能被部署來對勞工與退休金部發動精密的網路攻擊。調查人員目前正在檢視自動化系統如何助長此類針對性的入侵。",
+        "作為對該事件的回應，網路安全專家正在檢視當前的協議，以防止未來政府網路出現破口。政策制定者強調，更強而有力的法規對於維持國家安全和公眾信任至關重要。隨著當局收集更多確鑿的數位證據，將提供關於持續調查的進一步更新。"
+      ],
+      "vocabulary": [
+        {
+          "term": "warn",
+          "pos": "verb",
+          "collocations": "warn leaders; warn the public",
+          "meaning": "警告",
+          "synonyms": [
+            "caution; alert",
+            "notify; advise"
+          ],
+          "family": "warning; warned",
+          "sentence": "Prime Minister Burnham recently warned that artificial intelligence is reaching a critical tipping point, urging leaders to establish new safeguards immediately."
+        },
+        {
+          "term": "critical",
+          "pos": "adjective",
+          "collocations": "critical point; critical issue",
+          "meaning": "關鍵的；危急的",
+          "synonyms": [
+            "crucial; vital",
+            "important; essential"
+          ],
+          "family": "critically; criticism",
+          "sentence": "Prime Minister Burnham recently warned that artificial intelligence is reaching a critical tipping point, urging leaders to establish new safeguards immediately."
+        },
+        {
+          "term": "establish",
+          "pos": "verb",
+          "collocations": "establish safeguards; establish standards",
+          "meaning": "建立；設立",
+          "synonyms": [
+            "create; set up",
+            "found; institute"
+          ],
+          "family": "established; establishment",
+          "sentence": "Prime Minister Burnham recently warned that artificial intelligence is reaching a critical tipping point, urging leaders to establish new safeguards immediately."
+        },
+        {
+          "term": "highlight",
+          "pos": "verb",
+          "collocations": "highlight risks; highlight the importance",
+          "meaning": "突顯；強調",
+          "synonyms": [
+            "emphasize; stress",
+            "spotlight; underline"
+          ],
+          "family": "highlighted; highlighting",
+          "sentence": "His urgent remarks highlight the growing risks associated with rapid technological advancements in modern society."
+        },
+        {
+          "term": "protect",
+          "pos": "verb",
+          "collocations": "protect services; protect data",
+          "meaning": "保護",
+          "synonyms": [
+            "safeguard; defend",
+            "shield; secure"
+          ],
+          "family": "protection; protective",
+          "sentence": "Officials must take proactive steps to protect essential public services from emerging digital threats."
+        },
+        {
+          "term": "investigate",
+          "pos": "verb",
+          "collocations": "investigate a breach; investigate thoroughly",
+          "meaning": "調查",
+          "synonyms": [
+            "examine; look into",
+            "explore; probe"
+          ],
+          "family": "investigation; investigator",
+          "sentence": "The prime minister shared these concerns as government agencies investigate a recent security breach."
+        },
+        {
+          "term": "statement",
+          "pos": "noun",
+          "collocations": "official statement; public statement",
+          "meaning": "聲明；陳述",
+          "synonyms": [
+            "declaration; announcement",
+            "remark; comment"
+          ],
+          "family": "state; stated",
+          "sentence": "According to his official statement, advanced artificial intelligence tools were likely deployed to carry out a sophisticated cyber attack on the Department for Work and Pensions."
+        },
+        {
+          "term": "response",
+          "pos": "noun",
+          "collocations": "in response to; rapid response",
+          "meaning": "回應；反應",
+          "synonyms": [
+            "reaction; reply",
+            "answer; feedback"
+          ],
+          "family": "respond; responsive",
+          "sentence": "In response to the incident, cybersecurity experts are reviewing current protocols to prevent future breaches across government networks."
+        },
+        {
+          "term": "maintain",
+          "pos": "verb",
+          "collocations": "maintain security; maintain standards",
+          "meaning": "維持；保持",
+          "synonyms": [
+            "preserve; sustain",
+            "keep; uphold"
+          ],
+          "family": "maintenance",
+          "sentence": "Policymakers emphasize that stronger regulations are vital for maintaining national security and public trust."
+        },
+        {
+          "term": "gather",
+          "pos": "verb",
+          "collocations": "gather evidence; gather information",
+          "meaning": "收集；聚集",
+          "synonyms": [
+            "collect; compile",
+            "accumulate; amass"
+          ],
+          "family": "gathered; gathering",
+          "sentence": "Further updates regarding the ongoing investigation will be provided as authorities gather more conclusive digital evidence."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Prime Minister Burnham urged leaders ____ new safeguards immediately to address emerging digital risks.",
+          "options": [
+            "establish",
+            "to establish",
+            "establishing",
+            "established"
+          ],
+          "answer": "B",
+          "locator": "urged leaders to establish",
+          "explanation": "動詞 urge 採行「urge + 受詞 + 不定詞 (to V)」的句型，因此正確答案為 to establish。"
+        },
+        {
+          "prompt": "Officials must take proactive steps ____ essential public services from emerging threats.",
+          "options": [
+            "protect",
+            "protects",
+            "protecting",
+            "to protect"
+          ],
+          "answer": "D",
+          "locator": "take proactive steps to protect",
+          "explanation": "此處使用不定詞片語作副詞用，表目的（採取主動步驟「為了」保護），因此應選 to protect。"
+        },
+        {
+          "prompt": "Policymakers emphasize that stronger regulations are vital for ____ national security.",
+          "options": [
+            "maintain",
+            "maintaining",
+            "maintained",
+            "maintainer"
+          ],
+          "answer": "B",
+          "locator": "for maintaining national security",
+          "explanation": "介系詞 for 後方需接動名詞 (Ving)，因此應選擇 maintaining。"
+        }
+      ],
+      "part6": {
+        "title": "Government Internal Memo on Cybersecurity Measures",
+        "passage": "To all department staff, recent security events require us to update our operational protocols. We must ensure that all systems remain secure against emerging threats. Please review the attached guidelines carefully 【1】 follow them strictly. Your cooperation is vital for 【2】 the integrity of government networks. If you notice any unusual activity, please report it immediately to the IT department. Further training sessions will be scheduled to 【3】 staff members on safe digital practices. Thank you for your continued dedication and 【4】 to maintaining high security standards.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "or",
+              "and",
+              "but",
+              "so"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"carefully 【1】 follow\"",
+            "explanation": "空格連接兩個祈使句動作（審閱與遵守），屬並列關係，故選 and。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "protect",
+              "protected",
+              "protects",
+              "protecting"
+            ],
+            "answer": "D",
+            "locator": "第 1 段 \"vital for 【2】 the\"",
+            "explanation": "介系詞 for 後方需接動名詞，故選 protecting。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "train",
+              "trains",
+              "trained",
+              "training"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"scheduled to 【3】 staff\"",
+            "explanation": "不定詞 to 後方需接原形動詞，故選 train。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "commit",
+              "committed",
+              "commitment",
+              "committing"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"dedication and 【4】 to\"",
+            "explanation": "and 連接兩個名詞（dedication 與 commitment），故選 commitment。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article about Prime Minister Burnham and choose the best answer for each question.",
+        "questions": [
+          {
+            "prompt": "What did Prime Minister Burnham warn that artificial intelligence is reaching?",
+            "options": [
+              "A financial surplus",
+              "A critical tipping point",
+              "A peaceful resolution",
+              "A permanent shutdown"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"reaching a critical tipping point\"",
+            "explanation": "文章第一段明確指出人工智慧正達到一個關鍵的轉折點 (reaching a critical tipping point)，故選 B。"
+          },
+          {
+            "prompt": "Which government department was likely targeted by a cyber attack using AI tools?",
+            "options": [
+              "The Department for Work and Pensions",
+              "The Ministry of Defence",
+              "The Department of Education",
+              "The Treasury"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"cyber attack on the Department for Work and Pensions\"",
+            "explanation": "文章第二段提到人工智慧工具很可能是對勞工與退休金部 (Department for Work and Pensions) 發動網路攻擊，故選 A。"
+          },
+          {
+            "prompt": "What are cybersecurity experts currently reviewing in response to the incident?",
+            "options": [
+              "Employee salary structures",
+              "Current protocols",
+              "Public transit schedules",
+              "Tax policies"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"reviewing current protocols\"",
+            "explanation": "文章第三段指出網路安全專家正在檢視當前的協議 (reviewing current protocols)，故選 B。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "DWP Cyber Attack Likely Carried Out Using AI",
+      "summary": "根據報導，英國就業與退休金部（DWP）遭受網路攻擊，線上養老金與福利系統因此離線，市長伯漢姆指出此次攻擊很可能是利用人工智慧執行的。",
+      "english": [
+        "Online pensions and benefits systems remain completely offline following a severe cyber attack that officially began on Thursday. Authorities are working intensively to restore standard operations as quickly as possible while investigating the full extent of the security breach.",
+        "According to prominent regional leader Burnham, the sophisticated digital intrusion was very likely carried out using advanced artificial intelligence technologies. This assessment highlights the growing complexity and severity of modern digital threats facing major government institutions today.",
+        "The ongoing disruption has caused significant concern among citizens who rely heavily on digital platforms for their daily financial support. Government agencies continue to provide updates as technical teams strive to secure the infrastructure and recover the affected systems safely."
+      ],
+      "translation": [
+        "在週四正式爆發嚴重的網路攻擊後，線上養老金與福利系統仍然完全離線。當局正全力恢復標準運作，同時調查安全漏洞的全面範圍。",
+        "根據知名地區領袖伯漢姆的說法，這起複雜的數位入侵極可能是利用先進的人工智慧技術執行的。這項評估突顯了當前主要政府機構所面臨的現代數位威脅日益增加的複雜性與嚴重性。",
+        "持續的中斷已在依賴數位平台進行日常經濟支援的公民中引起了極大的關注。政府機構持續提供最新消息，同時技術團隊努力確保基礎設施的安全並安全恢復受影響的系統。"
+      ],
+      "vocabulary": [
+        {
+          "term": "offline",
+          "pos": "adj.",
+          "collocations": "remain offline; go offline",
+          "meaning": "離線的",
+          "synonyms": [
+            "disconnected; unlinked",
+            "inoperable; inactive"
+          ],
+          "family": "offline",
+          "sentence": "Online pensions and benefits systems remain completely offline following a severe cyber attack that officially began on Thursday."
+        },
+        {
+          "term": "attack",
+          "pos": "n.",
+          "collocations": "cyber attack; launch an attack",
+          "meaning": "攻擊",
+          "synonyms": [
+            "assault; strike",
+            "offensive; incursion"
+          ],
+          "family": "attack; attacker",
+          "sentence": "Online pensions and benefits systems remain completely offline following a severe cyber attack that officially began on Thursday."
+        },
+        {
+          "term": "authorities",
+          "pos": "n.",
+          "collocations": "local authorities; government authorities",
+          "meaning": "當局",
+          "synonyms": [
+            "officials; administration",
+            "management; agency"
+          ],
+          "family": "authority; authorize",
+          "sentence": "Authorities are working intensively to restore standard operations as quickly as possible while investigating the full extent of the security breach."
+        },
+        {
+          "term": "operations",
+          "pos": "n.",
+          "collocations": "standard operations; business operations",
+          "meaning": "運作；營運",
+          "synonyms": [
+            "activities; procedures",
+            "functions; workings"
+          ],
+          "family": "operate; operational; operator",
+          "sentence": "Authorities are working intensively to restore standard operations as quickly as possible while investigating the full extent of the security breach."
+        },
+        {
+          "term": "investigating",
+          "pos": "v.",
+          "collocations": "investigating the incident; currently investigating",
+          "meaning": "調查",
+          "synonyms": [
+            "examining; probing",
+            "inspecting; exploring"
+          ],
+          "family": "investigate; investigation; investigator",
+          "sentence": "Authorities are working intensively to restore standard operations as quickly as possible while investigating the full extent of the security breach."
+        },
+        {
+          "term": "artificial",
+          "pos": "adj.",
+          "collocations": "artificial intelligence; artificial sweetener",
+          "meaning": "人工的",
+          "synonyms": [
+            "synthetic; manmade",
+            "fabricated; simulated"
+          ],
+          "family": "artificially",
+          "sentence": "According to prominent regional leader Burnham, the sophisticated digital intrusion was very likely carried out using advanced artificial intelligence technologies."
+        },
+        {
+          "term": "assessment",
+          "pos": "n.",
+          "collocations": "make an assessment; risk assessment",
+          "meaning": "評估",
+          "synonyms": [
+            "evaluation; appraisal",
+            "estimation; analysis"
+          ],
+          "family": "assess",
+          "sentence": "This assessment highlights the growing complexity and severity of modern digital threats facing major government institutions today."
+        },
+        {
+          "term": "disruption",
+          "pos": "n.",
+          "collocations": "service disruption; cause disruption",
+          "meaning": "中斷；擾亂",
+          "synonyms": [
+            "interruption; disturbance",
+            "halt; suspension"
+          ],
+          "family": "disrupt; disruptive",
+          "sentence": "The ongoing disruption has caused significant concern among citizens who rely heavily on digital platforms for their daily financial support."
+        },
+        {
+          "term": "platforms",
+          "pos": "n.",
+          "collocations": "digital platforms; online platforms",
+          "meaning": "平台",
+          "synonyms": [
+            "systems; networks",
+            "frameworks; stages"
+          ],
+          "family": "platform",
+          "sentence": "The ongoing disruption has caused significant concern among citizens who rely heavily on digital platforms for their daily financial support."
+        },
+        {
+          "term": "infrastructure",
+          "pos": "n.",
+          "collocations": "secure the infrastructure; public infrastructure",
+          "meaning": "基礎設施",
+          "synonyms": [
+            "framework; foundation",
+            "base; structure"
+          ],
+          "family": "infrastructural",
+          "sentence": "Government agencies continue to provide updates as technical teams strive to secure the infrastructure and recover the affected systems safely."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Authorities are working intensively to restore standard operations as quickly as possible while ------- the full extent of the security breach.",
+          "options": [
+            "investigate",
+            "investigated",
+            "investigating",
+            "investigation"
+          ],
+          "answer": "C",
+          "locator": "分詞構句與連接詞後的主動分詞",
+          "explanation": "空格前有連接詞 while，且主句的主語與從屬子句的主語一致（Authorities are working... while [authorities are] investigating...），因此需要填入現在分詞 investigating 來表示主動進行的動作。"
+        },
+        {
+          "prompt": "The ongoing disruption has caused significant concern among citizens who rely ------- on digital platforms for their daily financial support.",
+          "options": [
+            "heavy",
+            "heavier",
+            "heavily",
+            "heaviness"
+          ],
+          "answer": "C",
+          "locator": "修飾動詞的副詞用法",
+          "explanation": "空格用來修飾動詞 rely，因此需要使用副詞 heavily（嚴重地；大量地），而非形容詞或名詞。"
+        },
+        {
+          "prompt": "Government agencies continue to provide updates as technical teams strive ------- the infrastructure safely.",
+          "options": [
+            "secure",
+            "to secure",
+            "secured",
+            "securing"
+          ],
+          "answer": "B",
+          "locator": "strive 後接不定詞的慣用法",
+          "explanation": "動詞 strive（努力、奮力）後面通常接不定詞（to V）來表達努力去達成某個目的，因此應選 to secure。"
+        }
+      ],
+      "part6": {
+        "title": "IT Department Announcement on System Restoration",
+        "passage": "To all staff members, Please be advised that our online systems remain offline following the recent cyber attack. Technical teams are working around the clock to restore normal functions 【1】 quickly as possible. We kindly ask everyone to refrain from accessing unauthorized portals 【2】 this maintenance window. Further updates will be provided via email once the infrastructure is secure. Thank you for your patience 【3】 cooperation during this unexpected disruption. Should you have any urgent inquiries, please contact the IT helpdesk 【4】 extension 404.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "so",
+              "as",
+              "more",
+              "very"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"as quickly as possible\"",
+            "explanation": "固定片語 as quickly as possible 意為「盡可能快地」，故空格應填入 as。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "during",
+              "between",
+              "while",
+              "until"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"during this maintenance window\"",
+            "explanation": "表示「在……期間」且後接特定名詞短語（this maintenance window）時，應使用介系詞 during。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "or",
+              "but",
+              "and",
+              "nor"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"patience and cooperation\"",
+            "explanation": "patience（耐心）與 cooperation（合作）為並列名詞，兩者應用對等連接詞 and 連接。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "at",
+              "on",
+              "in",
+              "by"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"helpdesk at extension\"",
+            "explanation": "表達透過某個分機號碼聯絡時，慣用介系詞 at（例如 at extension 404）。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "When did the cyber attack officially begin according to the passage?",
+            "options": [
+              "On Monday",
+              "On Thursday",
+              "On Friday",
+              "On the weekend"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"that officially began on Thursday\"",
+            "explanation": "文章第一段明確指出這起嚴重的網路攻擊是在星期四（Thursday）正式開始的。"
+          },
+          {
+            "prompt": "According to Burnham, how was the digital intrusion likely carried out?",
+            "options": [
+              "Using advanced artificial intelligence",
+              "Through a physical break-in",
+              "By traditional mail service",
+              "Using outdated hardware"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"carried out using advanced artificial intelligence technologies\"",
+            "explanation": "第二段提到，地區領袖伯漢姆指出這次複雜的數位入侵極可能是利用先進的人工智慧技術執行的。"
+          },
+          {
+            "prompt": "What are technical teams currently striving to do?",
+            "options": [
+              "Sell digital platforms",
+              "Secure the infrastructure and recover affected systems",
+              "Create new pension policies",
+              "Close government agencies"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"secure the infrastructure and recover the affected systems safely\"",
+            "explanation": "第三段指出，技術團隊正努力確保基礎設施的安全並安全恢復受影響的系統。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-11-30": {
     "finance": {
       "title": "Solo Dining as a Self-Care Trend",
