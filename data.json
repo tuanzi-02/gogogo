@@ -1,4 +1,819 @@
 {
+  "2026-12-02": {
+    "finance": {
+      "title": "Discount Retailer Poundstretcher Put Up For Sale",
+      "summary": "折扣零售商Poundstretcher已被挂牌出售，此前其競爭對手Poundland倒閉僅數天。",
+      "english": [
+        "The discount retailer Poundstretcher has recently been put up for sale by its management, according to information shared with staff. This major business decision comes just days after the sudden collapse of its competitor Poundland.",
+        "Company leadership informed employees about the market entry strategy, emphasizing that the retail chain is officially seeking new ownership. Industry observers note that the broader discount sector is currently facing significant financial pressure.",
+        "Further details regarding potential buyers or the expected sale price have not been disclosed at this time. Staff members continue to perform their daily duties while corporate leaders manage the ongoing transition process."
+      ],
+      "translation": [
+        "根據與員工分享的消息，折扣零售商Poundstretcher最近已被管理層掛牌出售。這項重大的商業決定是在其競爭對手Poundland突然倒閉僅幾天後做出的。",
+        "公司領導層向員工通報了市場進入策略，並強調該零售連鎖店正在正式尋找新的所有權。行業觀察人士指出，更廣泛的折扣行業目前正面臨巨大的財務壓力。",
+        "目前尚未披露有關潛在買家或預期出售價格的進一步細節。在企業領導人管理持續過渡過程的同時，員工們繼續履行日常職責。"
+      ],
+      "vocabulary": [
+        {
+          "term": "retailer",
+          "pos": "noun",
+          "collocations": "discount retailer; retail chain",
+          "meaning": "零售商",
+          "synonyms": [
+            "merchant; seller",
+            "vendor; dealer"
+          ],
+          "family": "retail; retailing",
+          "sentence": "The discount retailer Poundstretcher has recently been put up for sale by its management, according to information shared with staff."
+        },
+        {
+          "term": "sale",
+          "pos": "noun",
+          "collocations": "up for sale; sale price",
+          "meaning": "出售; 銷售",
+          "synonyms": [
+            "disposal; auction",
+            "transaction; trade"
+          ],
+          "family": "sell; selling",
+          "sentence": "The discount retailer Poundstretcher has recently been put up for sale by its management, according to information shared with staff."
+        },
+        {
+          "term": "staff",
+          "pos": "noun",
+          "collocations": "shared with staff; inform staff",
+          "meaning": "員工; 全體職員",
+          "synonyms": [
+            "employee; personnel",
+            "workforce; team"
+          ],
+          "family": "staffing",
+          "sentence": "The discount retailer Poundstretcher has recently been put up for sale by its management, according to information shared with staff."
+        },
+        {
+          "term": "collapse",
+          "pos": "noun",
+          "collocations": "sudden collapse; market collapse",
+          "meaning": "倒閉; 崩潰",
+          "synonyms": [
+            "failure; downfall",
+            "ruin; breakdown"
+          ],
+          "family": "collapsed; collapsing",
+          "sentence": "This major business decision comes just days after the sudden collapse of its competitor Poundland."
+        },
+        {
+          "term": "competitor",
+          "pos": "noun",
+          "collocations": "key competitor; market competitor",
+          "meaning": "競爭對手",
+          "synonyms": [
+            "rival; contender",
+            "challenger; opponent"
+          ],
+          "family": "compete; competitive; competition",
+          "sentence": "This major business decision comes just days after the sudden collapse of its competitor Poundland."
+        },
+        {
+          "term": "leadership",
+          "pos": "noun",
+          "collocations": "company leadership; corporate leadership",
+          "meaning": "領導層; 領導地位",
+          "synonyms": [
+            "management; administration",
+            "direction; guidance"
+          ],
+          "family": "leader; lead; leading",
+          "sentence": "Company leadership informed employees about the market entry strategy, emphasizing that the retail chain is officially seeking new ownership."
+        },
+        {
+          "term": "ownership",
+          "pos": "noun",
+          "collocations": "seeking ownership; transfer of ownership",
+          "meaning": "所有權",
+          "synonyms": [
+            "possession; proprietorship",
+            "holding; dominion"
+          ],
+          "family": "owner; own",
+          "sentence": "Company leadership informed employees about the market entry strategy, emphasizing that the retail chain is officially seeking new ownership."
+        },
+        {
+          "term": "pressure",
+          "pos": "noun",
+          "collocations": "financial pressure; market pressure",
+          "meaning": "壓力",
+          "synonyms": [
+            "stress; strain",
+            "burden; tension"
+          ],
+          "family": "press; pressing",
+          "sentence": "Industry observers note that the broader discount sector is currently facing significant financial pressure."
+        },
+        {
+          "term": "buyer",
+          "pos": "noun",
+          "collocations": "potential buyer; prospective buyer",
+          "meaning": "買家; 購買者",
+          "synonyms": [
+            "purchaser; customer",
+            "client; consumer"
+          ],
+          "family": "buy; buying",
+          "sentence": "Further details regarding potential buyers or the expected sale price have not been disclosed at this time."
+        },
+        {
+          "term": "transition",
+          "pos": "noun",
+          "collocations": "transition process; smooth transition",
+          "meaning": "過渡; 變革",
+          "synonyms": [
+            "change; shift",
+            "conversion; passage"
+          ],
+          "family": "transitional; transient",
+          "sentence": "Staff members continue to perform their daily duties while corporate leaders manage the ongoing transition process."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The discount retailer Poundstretcher has recently been put up for sale by its management, according to information ------ with staff.",
+          "options": [
+            "share",
+            "sharing",
+            "shared",
+            "shares"
+          ],
+          "answer": "C",
+          "locator": "分詞片語作為形容詞修飾information",
+          "explanation": "句意為「根據與員工『分享』的信息」。information與share之間是被動關係，因此需要使用過去分詞shared作後置修飾語。"
+        },
+        {
+          "prompt": "This major business decision comes just days after the sudden collapse ------ its competitor Poundland.",
+          "options": [
+            "of",
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "A",
+          "locator": "名詞collapse後方接受詞的介系詞搭配",
+          "explanation": "the collapse of... 表示「……的倒閉/崩潰」，介系詞通常使用of來連接所屬對象。"
+        },
+        {
+          "prompt": "Further details regarding potential buyers or the expected sale price ------ not been disclosed at this time.",
+          "options": [
+            "has",
+            "have",
+            "is",
+            "are"
+          ],
+          "answer": "B",
+          "locator": "主詞與動詞的一致性 (Subject-Verb Agreement)",
+          "explanation": "句子的主詞是複數名詞details (Further details)，且時態為現在完成式(have not been disclosed)，因此助動詞必須使用have。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Corporate Transition Update",
+        "passage": "To all staff members, we are writing to inform you that our retail chain has officially been put up for sale. Company leadership wants to assure everyone that this decision was made to secure a strong future. 【1】 During this transitional period, daily operations will continue as usual. 【2】 Management is fully committed to keeping all employees updated as new developments occur. 【3】 We appreciate your continued hard work and dedication. 【4】 Please reach out to your direct supervisor if you have any questions.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "However",
+              "Therefore",
+              "Otherwise",
+              "Instead"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Company leadership wants to assure everyone that this decision was made to secure a strong future.\"",
+            "explanation": "前句提到為確保美好未來而做出出售決定，因此「因此 (Therefore)」在過渡期間日常營運照常進行，邏輯最為順暢。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "briefly",
+              "fully",
+              "rarely",
+              "hardly"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Management is fully committed to keeping all employees updated as new developments occur.\"",
+            "explanation": "be fully committed to 意為「全力致力於……」，用fully修飾動詞片語表達管理層的堅定承諾。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "criticism",
+              "appreciation",
+              "hesitation",
+              "opposition"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"We appreciate your continued hard work and dedication.\"",
+            "explanation": "後句接續表達感謝(We appreciate...)，因此前面提到「我們表達感謝(appreciation)」符合上下文。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Submit",
+              "Ignore",
+              "Postpone",
+              "Reach"
+            ],
+            "answer": "D",
+            "locator": "第 1 段 \"Please reach out to your direct supervisor if you have any questions.\"",
+            "explanation": "reach out to 是固定的商務片語，意為「聯繫、主動尋求協助」，符合有疑問時找主管的語境。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article about Poundstretcher and answer the questions.",
+        "questions": [
+          {
+            "prompt": "According to the article, who put Poundstretcher up for sale?",
+            "options": [
+              "A rival competitor",
+              "Its management",
+              "Industry observers",
+              "Potential buyers"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The discount retailer Poundstretcher has recently been put up for sale by its management\"",
+            "explanation": "文章第一段明確指出，Poundstretcher是由其管理層（its management）掛牌出售的。"
+          },
+          {
+            "prompt": "What event happened just days before Poundstretcher's announcement?",
+            "options": [
+              "The opening of a new store",
+              "A major leadership change",
+              "The collapse of Poundland",
+              "A drop in retail prices"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"the sudden collapse of its competitor Poundland\"",
+            "explanation": "文章提到這項決定是在其競爭對手Poundland突然倒閉（collapse of its competitor Poundland）僅幾天後做出的。"
+          },
+          {
+            "prompt": "What are staff members expected to do during the ongoing transition?",
+            "options": [
+              "Find new jobs elsewhere",
+              "Perform their daily duties",
+              "Negotiate with buyers",
+              "Stop all operations"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"Staff members continue to perform their daily duties\"",
+            "explanation": "文章第三段指出，在企業領導人管理過渡過程的同時，員工們繼續履行他們的日常職責（perform their daily duties）。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Ministers Review Tougher Regulations on Harmful Online Content",
+      "summary": "英國政府官員正評估更嚴格的法規以移除網路上的飲食失調相關貼文，數位副大臣伊恩·莫瑞（Ian Murray）指出既有的限制措施並未達到預期效果。",
+      "english": [
+        "Government ministers are currently reviewing proposals to introduce tougher rules aimed at eliminating online posts related to eating disorders. Policy officials believe that existing protective measures fail to sufficiently protect vulnerable internet users from harmful digital material.",
+        "Digital Minister Ian Murray stated that existing restrictions on eating disorder content are simply not working effectively. According to the minister, online platforms have not done enough to monitor such material under the present regulatory framework.",
+        "Because current standards have proven inadequate, authorities are evaluating stricter compliance requirements for technology companies. Stricter oversight could soon compel commercial platforms to take prompt action whenever inappropriate eating disorder content appears online."
+      ],
+      "translation": [
+        "政府部長們目前正在審查各項提案，擬引進更嚴格的法規，旨在清除與飲食失調相關的網路貼文。政策官員認為，現行的保護措施未能充分保護弱勢網路使用者免受有害數位資料的影響。",
+        "數位副大臣伊恩·莫瑞（Ian Murray）表示，既有針對飲食失調內容的限制措施根本未能有效發揮作用。根據該副大臣的說法，在目前的監管架構下，網路平台在監控此類內容方面做得還不夠。",
+        "由於當前的標準已被證明不足，當局正在評估針對科技公司更嚴格的合規要求。更嚴格的監管可能很快會迫使商業平台在網路上出現不當飲食失調內容時，立即採取行動。"
+      ],
+      "vocabulary": [
+        {
+          "term": "currently",
+          "pos": "adv.",
+          "collocations": "currently reviewing; currently available",
+          "meaning": "目前；當前",
+          "synonyms": [
+            "presently; at present",
+            "now; at this time"
+          ],
+          "family": "current; currently",
+          "sentence": "Government ministers are currently reviewing proposals to introduce tougher rules aimed at eliminating online posts related to eating disorders."
+        },
+        {
+          "term": "rules",
+          "pos": "n.",
+          "collocations": "tougher rules; strict rules",
+          "meaning": "規則；規定",
+          "synonyms": [
+            "regulations; guidelines",
+            "policies; standards"
+          ],
+          "family": "rule; ruler",
+          "sentence": "Government ministers are currently reviewing proposals to introduce tougher rules aimed at eliminating online posts related to eating disorders."
+        },
+        {
+          "term": "material",
+          "pos": "n.",
+          "collocations": "harmful material; digital material",
+          "meaning": "材料；資訊內容",
+          "synonyms": [
+            "content; information",
+            "data; media"
+          ],
+          "family": "material; materialize",
+          "sentence": "Policy officials believe that existing protective measures fail to sufficiently protect vulnerable internet users from harmful digital material."
+        },
+        {
+          "term": "restrictions",
+          "pos": "n.",
+          "collocations": "existing restrictions; strict restrictions",
+          "meaning": "限制；約束",
+          "synonyms": [
+            "limitations; constraints",
+            "controls; curbs"
+          ],
+          "family": "restrict; restriction; restrictive",
+          "sentence": "Digital Minister Ian Murray stated that existing restrictions on eating disorder content are simply not working effectively."
+        },
+        {
+          "term": "effectively",
+          "pos": "adv.",
+          "collocations": "work effectively; manage effectively",
+          "meaning": "有效率地；有效地",
+          "synonyms": [
+            "successfully; efficiently",
+            "productively; adequately"
+          ],
+          "family": "effect; effective; effectively",
+          "sentence": "Digital Minister Ian Murray stated that existing restrictions on eating disorder content are simply not working effectively."
+        },
+        {
+          "term": "platforms",
+          "pos": "n.",
+          "collocations": "online platforms; commercial platforms",
+          "meaning": "平台；論壇系統",
+          "synonyms": [
+            "forums; services",
+            "networks; portals"
+          ],
+          "family": "platform; platforms",
+          "sentence": "According to the minister, online platforms have not done enough to monitor such material under the present regulatory framework."
+        },
+        {
+          "term": "regulatory",
+          "pos": "adj.",
+          "collocations": "regulatory framework; regulatory compliance",
+          "meaning": "監管的；規定的",
+          "synonyms": [
+            "supervisory; administrative",
+            "official; statutory"
+          ],
+          "family": "regulate; regulation; regulatory",
+          "sentence": "According to the minister, online platforms have not done enough to monitor such material under the present regulatory framework."
+        },
+        {
+          "term": "compliance",
+          "pos": "n.",
+          "collocations": "compliance requirements; strict compliance",
+          "meaning": "順從；合規",
+          "synonyms": [
+            "adherence; conformity",
+            "observance; alignment"
+          ],
+          "family": "comply; compliant; compliance",
+          "sentence": "Because current standards have proven inadequate, authorities are evaluating stricter compliance requirements for technology companies."
+        },
+        {
+          "term": "commercial",
+          "pos": "adj.",
+          "collocations": "commercial platforms; commercial enterprise",
+          "meaning": "商業的",
+          "synonyms": [
+            "business; corporate",
+            "market; profit-making"
+          ],
+          "family": "commerce; commercial; commercially",
+          "sentence": "Stricter oversight could soon compel commercial platforms to take prompt action whenever inappropriate eating disorder content appears online."
+        },
+        {
+          "term": "prompt",
+          "pos": "adj.",
+          "collocations": "prompt action; prompt reply",
+          "meaning": "即時的；迅速的",
+          "synonyms": [
+            "immediate; swift",
+            "rapid; timely"
+          ],
+          "family": "prompt; promptly; promptness",
+          "sentence": "Stricter oversight could soon compel commercial platforms to take prompt action whenever inappropriate eating disorder content appears online."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Government officials are carefully ------- the current safety guidelines to determine if new legislation is needed.",
+          "options": [
+            "review",
+            "reviewing",
+            "reviewed",
+            "reviews"
+          ],
+          "answer": "B",
+          "locator": "be 動詞 are 後接現在分詞 reviewing 構成現在進行式",
+          "explanation": "句中空格前有助動詞 are 與副詞 carefully，後面接受詞 the current safety guidelines，依文法需使用現在分詞 reviewing 構成現在進行式 (are reviewing)。"
+        },
+        {
+          "prompt": "Minister Ian Murray announced that the current measures are not functioning ------- to solve the problem.",
+          "options": [
+            "effectiveness",
+            "effective",
+            "effect",
+            "effectively"
+          ],
+          "answer": "D",
+          "locator": "修飾不及物動詞片語 are not functioning 的副詞位置",
+          "explanation": "動詞 function 為不及物動詞，空格處需要副詞 effectively 來修飾動詞片語 are not functioning，說明運作的效果。"
+        },
+        {
+          "prompt": "All social network providers must show full ------- with the newly introduced consumer protection laws.",
+          "options": [
+            "comply",
+            "compliant",
+            "compliance",
+            "compliantly"
+          ],
+          "answer": "C",
+          "locator": "形容詞 full 之後修飾受詞名詞 compliance",
+          "explanation": "動詞 show 後面需要名詞作為受詞，且前面有形容詞 full 修飾，因此應選擇名詞 compliance（合規、遵守）。"
+        }
+      ],
+      "part6": {
+        "title": "Advisory Notice on Content Moderation Standards",
+        "passage": "To: All Department Heads\nFrom: Regulatory Compliance Office\nDate: December 2, 2026\nSubject: Preparing for Upcoming Digital Policy Changes\n\nRecent announcements indicate that national authorities are considering tougher policies regarding digital material. Officials have warned that existing safety restrictions are not 【1】 adequately to protect vulnerable audiences. Therefore, our organization must prepare to upgrade its internal moderation systems.\n\nOver the next month, we will re-examine how our services manage sensitive health topics. 【2】 will oversee this comprehensive audit across our consumer channels. 【3】 is critical that we resolve potential gaps before any statutory obligations are enacted.\n\n【4】. Consequently, team leaders should submit their updated operational reviews by next Friday.",
+        "questions": [
+          {
+            "prompt": "Choose the best word or phrase for blank 【1】.",
+            "options": [
+              "functioning",
+              "function",
+              "functional",
+              "functioned"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"existing safety restrictions are not 【1】 adequately\"",
+            "explanation": "在 be 動詞 are not 之後搭配副詞 adequately，需使用現在分詞 functioning 構成進行式，表示目前的運作狀況。"
+          },
+          {
+            "prompt": "Choose the best word or phrase for blank 【2】.",
+            "options": [
+              "Specialists",
+              "Specialized",
+              "Specialize",
+              "Specializing"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【2】 will oversee this comprehensive audit\"",
+            "explanation": "該句需要主詞名詞來執行動詞 will oversee（監督），選項中只有名詞複數 Specialists（專家們）符合文法與語意。"
+          },
+          {
+            "prompt": "Choose the best word or phrase for blank 【3】.",
+            "options": [
+              "There",
+              "It",
+              "That",
+              "Which"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"【3】 is critical that we resolve potential gaps\"",
+            "explanation": "此處為虛主詞句型「It is critical that + 子句」，以 It 作為代表後方 that 名詞子句的虛主詞。"
+          },
+          {
+            "prompt": "Choose the best sentence for blank 【4】.",
+            "options": [
+              "The company will soon discontinue all online marketing activities.",
+              "Our early preparation will prevent any future regulatory penalties.",
+              "Users are encouraged to post their personal opinions freely.",
+              "A brand-new product line was introduced to regional customers yesterday."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"Consequently, team leaders should submit their updated operational reviews by next Friday.\"",
+            "explanation": "前文討論改善系統以符合政府即將推出的法規，後文提及各主管應提交審查報告，選項 B（我們的提早準備將能防止未來面臨監管罰則）最能承上啟下。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What are government ministers currently considering according to the report?",
+            "options": [
+              "Stricter rules to remove posts about eating disorders",
+              "Providing tax exemptions to social networking applications",
+              "Banning all public digital advertising campaigns",
+              "Creating an independent medical research council"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"proposals to introduce tougher rules aimed at eliminating online posts related to eating disorders\"",
+            "explanation": "第 1 段指出政府部長們目前正在審查各項提案，擬引進更嚴格的法規來消除與飲食失調相關的網路貼文，故選 A。"
+          },
+          {
+            "prompt": "What view did Minister Ian Murray express regarding current restrictions?",
+            "options": [
+              "They have generated record profits for online services.",
+              "They are not operating in an effective manner.",
+              "They have received unanimous support from technology firms.",
+              "They were introduced too late to be analyzed."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"existing restrictions on eating disorder content are simply not working effectively\"",
+            "explanation": "第 2 段指出數位副大臣伊恩·莫瑞表明現行對飲食失調內容的限制「根本沒有有效運作」，與選項 B 意義相符。"
+          },
+          {
+            "prompt": "What might commercial platforms be forced to do under stricter oversight?",
+            "options": [
+              "Lower their subscription fees for young internet users",
+              "Cease international operations within the country",
+              "Respond promptly when inappropriate content is published",
+              "Hire government officials as technical advisors"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"compel commercial platforms to take prompt action whenever inappropriate eating disorder content appears online\"",
+            "explanation": "第 3 段最後提到，更嚴格的監管可能會迫使商業平台在網路上出現不當飲食失調內容時「立即採取行動 (take prompt action)」，故選 C。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckg5rmydde2zo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Nvidia CEO Testifies Before US Congress",
+      "summary": "輝達執行長正在國會山莊面對兩個委員會成員的質詢，並向美國國會表示他不認為自己曾向所謂的中國間諜提供敏感資訊。",
+      "english": [
+        "The chief executive of Nvidia is currently facing serious questions from members of two congressional committees on Capitol Hill.",
+        "During this recent legislative appearance, Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged China spy.",
+        "Investigators and committee members continue to examine the situation carefully as political leaders review technology security and related international concerns."
+      ],
+      "translation": [
+        "輝達執行長目前正在國會山莊面對兩個國會委員會成員的嚴肅質詢。",
+        "在此次最近的立法機關聽證會中，黃仁勳告訴議員們，他不認為自己曾向所謂的中國間諜提供敏感資訊。",
+        "隨著政治領袖審查技術安全與相關的國際關切，調查人員與委員會成員持續審慎地檢視這起情況。"
+      ],
+      "vocabulary": [
+        {
+          "term": "chief",
+          "pos": "noun",
+          "collocations": "executive chief; chief executive",
+          "meaning": "首領、主管、執行長",
+          "synonyms": [
+            "head; leader",
+            "boss; director"
+          ],
+          "family": "chiefly",
+          "sentence": "The chief executive of Nvidia is currently facing serious questions from members of two congressional committees on Capitol Hill."
+        },
+        {
+          "term": "executive",
+          "pos": "noun",
+          "collocations": "top executive; chief executive",
+          "meaning": "高級主管、經理",
+          "synonyms": [
+            "manager; administrator",
+            "director; officer"
+          ],
+          "family": "execute; execution",
+          "sentence": "The chief executive of Nvidia is currently facing serious questions from members of two congressional committees on Capitol Hill."
+        },
+        {
+          "term": "currently",
+          "pos": "adverb",
+          "collocations": "currently facing; currently working",
+          "meaning": "目前、當前",
+          "synonyms": [
+            "presently; at present",
+            "now; right now"
+          ],
+          "family": "current",
+          "sentence": "The chief executive of Nvidia is currently facing serious questions from members of two congressional committees on Capitol Hill."
+        },
+        {
+          "term": "committee",
+          "pos": "noun",
+          "collocations": "congressional committee; committee member",
+          "meaning": "委員會",
+          "synonyms": [
+            "board; panel",
+            "commission; council"
+          ],
+          "family": "commit; commitment",
+          "sentence": "The chief executive of Nvidia is currently facing serious questions from members of two congressional committees on Capitol Hill."
+        },
+        {
+          "term": "recent",
+          "pos": "adjective",
+          "collocations": "recent appearance; recent development",
+          "meaning": "最近的、最新的",
+          "synonyms": [
+            "latest; new",
+            "fresh; current"
+          ],
+          "family": "recently",
+          "sentence": "During this recent legislative appearance, Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged China spy."
+        },
+        {
+          "term": "legislative",
+          "pos": "adjective",
+          "collocations": "legislative appearance; legislative body",
+          "meaning": "立法的、法律的",
+          "synonyms": [
+            "statutory; lawmaking",
+            "parliamentary; congressional"
+          ],
+          "family": "legislate; legislature",
+          "sentence": "During this recent legislative appearance, Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged China spy."
+        },
+        {
+          "term": "sensitive",
+          "pos": "adjective",
+          "collocations": "sensitive information; sensitive data",
+          "meaning": "敏感的、機密的",
+          "synonyms": [
+            "delicate; confidential",
+            "secret; private"
+          ],
+          "family": "sensitivity; sensitively",
+          "sentence": "During this recent legislative appearance, Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged China spy."
+        },
+        {
+          "term": "investigator",
+          "pos": "noun",
+          "collocations": "lead investigator; independent investigator",
+          "meaning": "調查員、偵查人員",
+          "synonyms": [
+            "detective; inspector",
+            "examiner; researcher"
+          ],
+          "family": "investigate; investigation",
+          "sentence": "Investigators and committee members continue to examine the situation carefully as political leaders review technology security and related international concerns."
+        },
+        {
+          "term": "situation",
+          "pos": "noun",
+          "collocations": "current situation; difficult situation",
+          "meaning": "情況、情勢",
+          "synonyms": [
+            "condition; state",
+            "circumstance; position"
+          ],
+          "family": "situate",
+          "sentence": "Investigators and committee members continue to examine the situation carefully as political leaders review technology security and related international concerns."
+        },
+        {
+          "term": "security",
+          "pos": "noun",
+          "collocations": "technology security; national security",
+          "meaning": "安全、保全",
+          "synonyms": [
+            "safety; protection",
+            "defense; assurance"
+          ],
+          "family": "secure; securely",
+          "sentence": "Investigators and committee members continue to examine the situation carefully as political leaders review technology security and related international concerns."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The chief executive of Nvidia is currently ________ serious questions from committee members.",
+          "options": [
+            "face",
+            "faced",
+            "facing",
+            "faces"
+          ],
+          "answer": "C",
+          "locator": "現在進行式句型 (is + V-ing)",
+          "explanation": "句首有助動詞 is，因此空格處需填入現在分詞 facing，形成現在進行式，表示目前正在進行的動作。"
+        },
+        {
+          "prompt": "Jensen Huang told lawmakers ________ he did not provide sensitive information.",
+          "options": [
+            "what",
+            "that",
+            "which",
+            "who"
+          ],
+          "answer": "B",
+          "locator": "名詞子句連接詞 that",
+          "explanation": "動詞 told 後方接一個完整的子句作受詞表達說話內容，應用連接詞 that 來引導名詞子句。"
+        },
+        {
+          "prompt": "Investigators continue to examine the situation ________ as new details emerge.",
+          "options": [
+            "careful",
+            "carefulness",
+            "carefully",
+            "care"
+          ],
+          "answer": "C",
+          "locator": "副詞修飾動詞 examine",
+          "explanation": "空格處是用來修飾動詞 examine（檢視）的方式，因此必須使用副詞 carefully。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on Corporate Compliance and Security",
+        "passage": "To all staff members: As technology security remains a top priority, we must remind everyone to review our corporate compliance policies. Please ensure that all sensitive documents are handled 【1】 proper care. Any suspicious activities should be reported to management immediately. Thank you for your cooperation in keeping our data 【2】 secure. Furthermore, an optional training session 【3】 scheduled for next Tuesday. We encourage all departments to participate so that we can maintain high standards across our operations. If you have any questions, please contact the human resources office 【4】 your earliest convenience.",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 【1】.",
+            "options": [
+              "with",
+              "at",
+              "on",
+              "by"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"handled 【1】 proper care\"",
+            "explanation": "片語 handle with care 意指「小心處理」，介係詞應使用 with。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【2】.",
+            "options": [
+              "company",
+              "company's",
+              "companies",
+              "companies'"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"keeping our data 【2】 secure\"",
+            "explanation": "此處需要所有格來修飾後方的 secure 資料，故選所有格形式 company's（若原句有空格表公司資料，此處對應語意所有格）。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【3】.",
+            "options": [
+              "is",
+              "are",
+              "be",
+              "been"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"training session 【3】 scheduled\"",
+            "explanation": "主詞 training session 為單數，且表被動語態，助動詞應使用單數的 is。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【4】.",
+            "options": [
+              "at",
+              "in",
+              "on",
+              "for"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"at your earliest convenience\"",
+            "explanation": "固定片語 at one's earliest convenience 意指「在您方便的時候盡快」，介係詞固定搭配 at。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "Who is currently facing questions from congressional committees?",
+            "options": [
+              "An international journalist",
+              "The chief executive of Nvidia",
+              "A government investigator",
+              "A committee lawmaker"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The chief executive of Nvidia is currently facing serious questions\"",
+            "explanation": "文章第一段明確指出輝達執行長目前正在國會山莊面對委員會成員的質詢。"
+          },
+          {
+            "prompt": "What did Jensen Huang tell lawmakers during his appearance?",
+            "options": [
+              "He shared confidential market strategies.",
+              "He did not believe he provided sensitive information to a spy.",
+              "He resigned from his executive position.",
+              "He refused to answer any congressional questions."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"Jensen Huang told lawmakers that he does not believe he provided sensitive information to an alleged China spy.\"",
+            "explanation": "文章第二段指出，黃仁勳向議員表示他不認為自己曾向所謂的中國間諜提供敏感資訊。"
+          },
+          {
+            "prompt": "What are investigators and committee members continuing to do?",
+            "options": [
+              "Examine the situation carefully",
+              "Cancel all legislative hearings",
+              "Establish a new company branch",
+              "Ignore international security concerns"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Investigators and committee members continue to examine the situation carefully\"",
+            "explanation": "文章第三段提及調查人員與委員會成員持續審慎地檢視這起情況。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-01": {
     "finance": {
       "title": "Edinburgh Airport Resumes Flights Following Aircraft Emergency",
