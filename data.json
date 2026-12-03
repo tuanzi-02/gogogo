@@ -1,4 +1,819 @@
 {
+  "2026-12-03": {
+    "finance": {
+      "title": "Nvidia Chief Set for US Senate Hearing",
+      "summary": "輝達執行長黃仁勳將於週四出席美國參議院聽證會，接受進一步質詢。",
+      "english": [
+        "Jensen Huang, the boss of Nvidia, is scheduled to appear for a public hearing involving the US Senate.",
+        "This upcoming event highlights what experts have learned and what questions remain unanswered regarding the executive.",
+        "The Nvidia leader is set to face further questioning during the proceeding on Thursday."
+      ],
+      "translation": [
+        "輝達的老闆黃仁勳預定出席一場涉及美國參議院的公開聽證會。",
+        "這場即將到來的活動凸顯了專家們已經了解的內容，以及針對該高階主管仍未解答的問題。",
+        "這位輝達領導人將於週四的程序中面臨進一步的質詢。"
+      ],
+      "vocabulary": [
+        {
+          "term": "boss",
+          "pos": "noun",
+          "collocations": "company boss; boss of the firm",
+          "meaning": "老闆",
+          "synonyms": [
+            "executive; leader",
+            "chief; manager"
+          ],
+          "family": "bossy; bossiness",
+          "sentence": "Jensen Huang, the boss of Nvidia, is scheduled to appear for a public hearing involving the US Senate."
+        },
+        {
+          "term": "appear",
+          "pos": "verb",
+          "collocations": "appear for; appear publicly",
+          "meaning": "出席；顯現",
+          "synonyms": [
+            "attend; show up",
+            "turn up; arrive"
+          ],
+          "family": "appearance; apparent",
+          "sentence": "Jensen Huang, the boss of Nvidia, is scheduled to appear for a public hearing involving the US Senate."
+        },
+        {
+          "term": "public",
+          "pos": "adjective",
+          "collocations": "public hearing; public event",
+          "meaning": "公眾的；公開的",
+          "synonyms": [
+            "open; shared",
+            "general; civic"
+          ],
+          "family": "publicly; publicity",
+          "sentence": "Jensen Huang, the boss of Nvidia, is scheduled to appear for a public hearing involving the US Senate."
+        },
+        {
+          "term": "hearing",
+          "pos": "noun",
+          "collocations": "Senate hearing; public hearing",
+          "meaning": "聽證會",
+          "synonyms": [
+            "session; inquiry",
+            "proceeding; trial"
+          ],
+          "family": "hear; overheard",
+          "sentence": "Jensen Huang, the boss of Nvidia, is scheduled to appear for a public hearing involving the US Senate."
+        },
+        {
+          "term": "upcoming",
+          "pos": "adjective",
+          "collocations": "upcoming event; upcoming meeting",
+          "meaning": "即將到來的",
+          "synonyms": [
+            "forthcoming; approaching",
+            "future; impending"
+          ],
+          "family": "upcome",
+          "sentence": "This upcoming event highlights what experts have learned and what questions remain unanswered regarding the executive."
+        },
+        {
+          "term": "highlights",
+          "pos": "verb",
+          "collocations": "highlights the issue; highlights the need",
+          "meaning": "突顯；強調",
+          "synonyms": [
+            "emphasizes; spotlights",
+            "features; stresses"
+          ],
+          "family": "highlight; highlighting",
+          "sentence": "This upcoming event highlights what experts have learned and what questions remain unanswered regarding the executive."
+        },
+        {
+          "term": "questions",
+          "pos": "noun",
+          "collocations": "ask questions; remaining questions",
+          "meaning": "問題",
+          "synonyms": [
+            "inquiries; queries",
+            "doubts; issues"
+          ],
+          "family": "question; questionable",
+          "sentence": "This upcoming event highlights what experts have learned and what questions remain unanswered regarding the executive."
+        },
+        {
+          "term": "executive",
+          "pos": "noun",
+          "collocations": "corporate executive; top executive",
+          "meaning": "高階主管",
+          "synonyms": [
+            "director; officer",
+            "administrator; manager"
+          ],
+          "family": "execute; execution",
+          "sentence": "This upcoming event highlights what experts have learned and what questions remain unanswered regarding the executive."
+        },
+        {
+          "term": "questioning",
+          "pos": "noun",
+          "collocations": "further questioning; intense questioning",
+          "meaning": "質詢；訊問",
+          "synonyms": [
+            "interrogation; examination",
+            "inquiry; probing"
+          ],
+          "family": "question; questionable",
+          "sentence": "The Nvidia leader is set to face further questioning during the proceeding on Thursday."
+        },
+        {
+          "term": "proceeding",
+          "pos": "noun",
+          "collocations": "legal proceeding; formal proceeding",
+          "meaning": "程序；訴訟",
+          "synonyms": [
+            "proceeding; session",
+            "hearing; procedure"
+          ],
+          "family": "proceed; proceedings",
+          "sentence": "The Nvidia leader is set to face further questioning during the proceeding on Thursday."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Jensen Huang is scheduled to _____ for a public hearing involving the US Senate.",
+          "options": [
+            "A) appearance",
+            "B) appear",
+            "C) appeared",
+            "D) appearing"
+          ],
+          "answer": "B",
+          "locator": "To-infinitive structure (be scheduled to + root verb)",
+          "explanation": "句型 be scheduled to 後面必須接原形動詞，因此選 (B) appear。"
+        },
+        {
+          "prompt": "This upcoming event highlights what experts have learned and what questions remain _____ regarding the executive.",
+          "options": [
+            "A) answer",
+            "B) answering",
+            "C) unanswered",
+            "D) answers"
+          ],
+          "answer": "C",
+          "locator": "Participial adjective describing unanswered questions",
+          "explanation": "空格處需要一個形容詞來修飾 questions，表示「未被回答的」，故選過去分詞轉形容詞 (C) unanswered。"
+        },
+        {
+          "prompt": "The Nvidia leader is set to face further questioning during the proceeding _____ Thursday.",
+          "options": [
+            "A) in",
+            "B) on",
+            "C) at",
+            "D) by"
+          ],
+          "answer": "B",
+          "locator": "Preposition usage with specific days of the week",
+          "explanation": "特定的星期幾（如 Thursday）前面應搭配介系詞 (B) on。"
+        }
+      ],
+      "part6": {
+        "title": "Notice of Corporate Hearing Preparation",
+        "passage": "Dear Team, Please be advised that our executive team must prepare for the upcoming US Senate hearing. 【1】 Thursday, Jensen Huang will appear to address public inquiries. 【2】 This session highlights important policy matters that require our full attention. 【3】 All department heads should review the briefing documents before the proceeding begins. 【4】 Thank you for your cooperation.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "A) On",
+              "B) In",
+              "C) At",
+              "D) By"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 Thursday, Jensen Huang will appear\"",
+            "explanation": "指特定的星期四（Thursday），應用介系詞 On，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "A) However",
+              "B) Therefore",
+              "C) This",
+              "D) Because"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"【2】 This session highlights important\"",
+            "explanation": "上下文指稱前述的聽證會，用指示代名詞 This 最合適，故選 (C)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "A) department",
+              "B) departments",
+              "C) departmental",
+              "D) departmentalize"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【3】 All department heads should review\"",
+            "explanation": "名詞當作複合名詞修飾 heads（主管），使用單數名詞 department，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "A) cooperation",
+              "B) cooperative",
+              "C) cooperatively",
+              "D) cooperate"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【4】 Thank you for your cooperation.\"",
+            "explanation": "所有格 your 後面應接名詞 cooperation，故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "According to the article, who is scheduled to appear for a public hearing?",
+            "options": [
+              "A) A US Senator",
+              "B) Jensen Huang",
+              "C) An industry expert",
+              "D) A BBC reporter"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Jensen Huang, the boss of Nvidia, is scheduled to appear for a public hearing\"",
+            "explanation": "第一段明確指出輝達老闆 Jensen Huang 將出席公開聽證會，故選 (B)。"
+          },
+          {
+            "prompt": "When is the hearing set to take place according to the text?",
+            "options": [
+              "A) Monday",
+              "B) Tuesday",
+              "C) Wednesday",
+              "D) Thursday"
+            ],
+            "answer": "D",
+            "locator": "第 3 段 \"during the proceeding on Thursday\"",
+            "explanation": "第三段提及程序將於週四進行，故選 (D)。"
+          },
+          {
+            "prompt": "What does the upcoming event highlight?",
+            "options": [
+              "A) What experts have learned and questions that remain unanswered",
+              "B) New product releases by Nvidia",
+              "C) Corporate earnings reports for the fiscal year",
+              "D) Changes in US Senate leadership"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"highlights what experts have learned and what questions remain unanswered\"",
+            "explanation": "第二段指出該活動突顯了專家所學到的內容及尚未解答的問題，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Rosebank Oil Field Decision Delay",
+      "summary": "根據BBC報導，羅osebank油田開發案的決定可能會延至明年，這在工黨議員中引起了高度的分歧。",
+      "english": [
+        "The upcoming decision regarding the Rosebank oil field development is likely to be delayed until next year. Government officials face intense scrutiny as they evaluate the project.",
+        "This important energy debate has proven to be highly divisive among Labour members of parliament. Different factions within the party hold conflicting views on fossil fuel extraction.",
+        "Further discussions and environmental reviews are required before any final approval can be granted. Observers expect prolonged deliberations in the coming months."
+      ],
+      "translation": [
+        "關於羅osebank油田開發案即將做出的決定可能會延遲到明年。政府官員在評估該專案時面臨著激烈的審查。",
+        "這場重要的能源辯論在工黨議員中已被證明是高度分歧的。黨內的不同派別對化石燃料開採持有衝突的觀點。",
+        "在給予任何最終批准之前，還需要進行進一步的討論和環境審查。觀察家預計在未來幾個月內將進行長期的審議。"
+      ],
+      "vocabulary": [
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "make a decision; final decision",
+          "meaning": "決定",
+          "synonyms": [
+            "resolution; determination",
+            "conclusion; choice"
+          ],
+          "family": "decide; decisive; decisively",
+          "sentence": "The upcoming decision regarding the Rosebank oil field development is likely to be delayed until next year."
+        },
+        {
+          "term": "development",
+          "pos": "noun",
+          "collocations": "project development; economic development",
+          "meaning": "開發；發展",
+          "synonyms": [
+            "growth; expansion",
+            "advancement; progress"
+          ],
+          "family": "develop; developed; developing",
+          "sentence": "The upcoming decision regarding the Rosebank oil field development is likely to be delayed until next year."
+        },
+        {
+          "term": "officials",
+          "pos": "noun",
+          "collocations": "government officials; elected officials",
+          "meaning": "官員",
+          "synonyms": [
+            "administrators; authorities",
+            "executives; representatives"
+          ],
+          "family": "official; officially",
+          "sentence": "Government officials face intense scrutiny as they evaluate the project."
+        },
+        {
+          "term": "evaluate",
+          "pos": "verb",
+          "collocations": "carefully evaluate; evaluate the impact",
+          "meaning": "評估",
+          "synonyms": [
+            "assess; appraise",
+            "analyze; estimate"
+          ],
+          "family": "evaluation; evaluator",
+          "sentence": "Government officials face intense scrutiny as they evaluate the project."
+        },
+        {
+          "term": "project",
+          "pos": "noun",
+          "collocations": "energy project; launch a project",
+          "meaning": "專案；計畫",
+          "synonyms": [
+            "undertaking; enterprise",
+            "scheme; initiative"
+          ],
+          "family": "project; projection",
+          "sentence": "Government officials face intense scrutiny as they evaluate the project."
+        },
+        {
+          "term": "debate",
+          "pos": "noun",
+          "collocations": "public debate; political debate",
+          "meaning": "辯論；討論",
+          "synonyms": [
+            "discussion; argument",
+            "controversy; dispute"
+          ],
+          "family": "debate; debatable",
+          "sentence": "This important energy debate has proven to be highly divisive among Labour members of parliament."
+        },
+        {
+          "term": "views",
+          "pos": "noun",
+          "collocations": "differing views; express views",
+          "meaning": "觀點；意見",
+          "synonyms": [
+            "opinions; perspectives",
+            "beliefs; attitudes"
+          ],
+          "family": "view; viewer; viewing",
+          "sentence": "Different factions within the party hold conflicting views on fossil fuel extraction."
+        },
+        {
+          "term": "discussions",
+          "pos": "noun",
+          "collocations": "further discussions; hold discussions",
+          "meaning": "討論；商討",
+          "synonyms": [
+            "talks; consultations",
+            "negotiations; dialogues"
+          ],
+          "family": "discuss",
+          "sentence": "Further discussions and environmental reviews are required before any final approval can be granted."
+        },
+        {
+          "term": "approval",
+          "pos": "noun",
+          "collocations": "final approval; official approval",
+          "meaning": "批准；同意",
+          "synonyms": [
+            "consent; endorsement",
+            "sanction; authorization"
+          ],
+          "family": "approve; approving",
+          "sentence": "Further discussions and environmental reviews are required before any final approval can be granted."
+        },
+        {
+          "term": "months",
+          "pos": "noun",
+          "collocations": "coming months; past months",
+          "meaning": "月；月份",
+          "synonyms": [
+            "period; weeks",
+            "term; duration"
+          ],
+          "family": "monthly",
+          "sentence": "Observers expect prolonged deliberations in the coming months."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Government officials face intense scrutiny as they evaluate the ______ project.",
+          "options": [
+            "proposed",
+            "proposing",
+            "proposes",
+            "propose"
+          ],
+          "answer": "A",
+          "locator": "分詞作為形容詞修飾名詞",
+          "explanation": "空格處需要一個形容詞來修飾名詞 project。「proposed」（被提議的）是以分詞作為形容詞的正確用法，用來形容這個專案。"
+        },
+        {
+          "prompt": "This important energy debate has proven to be highly ______ among Labour members.",
+          "options": [
+            "divive",
+            "divisively",
+            "divisive",
+            "division"
+          ],
+          "answer": "C",
+          "locator": "连系动词后接形容词補語",
+          "explanation": "句中使用連系動詞 \"proven to be\"，後面需要接形容詞來作主詞補語。「divisive」（引起分歧的）是形容詞，符合文法結構。"
+        },
+        {
+          "prompt": "Further discussions and environmental reviews are required before any final approval can ______ granted.",
+          "options": [
+            "be",
+            "is",
+            "are",
+            "been"
+          ],
+          "answer": "A",
+          "locator": "助動詞後的被動語態原形動詞",
+          "explanation": "句型中含有助動詞 \"can\"，後面必須接原形動詞。此處為被動語態 \"can be granted\"，因此空格應填入 \"be\"。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Policy Review",
+        "passage": "To all staff members, please be advised that our upcoming energy policy review will begin next week. We expect that this assessment will generate significant interest 【1】 internal teams. Various departments are encouraged to submit their feedback by Friday. Furthermore, please note that late submissions will not 【2】 accepted under any circumstances. We appreciate your cooperation as we navigate these important regulatory changes. Management will schedule a briefing session to address 【3】 questions or concerns. Thank you for your continued dedication and hard work throughout this 【4】 period.",
+        "questions": [
+          {
+            "prompt": "選擇最適當的字填入【1】。",
+            "options": [
+              "among",
+              "between",
+              "through",
+              "over"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"generate significant interest 【1】 internal teams\"",
+            "explanation": "表達在多個內部團隊「之間」引起興趣，應用介詞 \"among\"（用於三者或以上群體中）。"
+          },
+          {
+            "prompt": "選擇最適當的字填入【2】。",
+            "options": [
+              "be",
+              "been",
+              "being",
+              "is"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"late submissions will not 【2】 accepted\"",
+            "explanation": "句子為否定被動語態（will not be accepted），助動詞 will 後方需接原形動詞 be。"
+          },
+          {
+            "prompt": "選擇最適當的字填入【3】。",
+            "options": [
+              "any",
+              "much",
+              "little",
+              "each"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"address 【3】 questions or concerns\"",
+            "explanation": "在否定句或疑問句中，修飾可數名詞複數 questions 通常使用 \"any\"。"
+          },
+          {
+            "prompt": "選擇最適當的字填入【4】。",
+            "options": [
+              "transition",
+              "transitioned",
+              "transitioning",
+              "transitions"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"throughout this 【4】 period\"",
+            "explanation": "空格前有代名詞 this，後方有名詞 period，需要一個現在分詞或名詞當作形容詞修飾 period。「transitioning」在此作為形容詞表示過渡中的時期。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article snippets and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "When is the decision on the Rosebank oil field likely to be made?",
+            "options": [
+              "Next year",
+              "Next week",
+              "Next month",
+              "Immediately"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"likely to be delayed until next year\"",
+            "explanation": "文章第一段明確指出關於羅osebank油田開發案的決定可能會被延遲到明年。"
+          },
+          {
+            "prompt": "How do Labour members of parliament view the energy debate?",
+            "options": [
+              "It is highly divisive.",
+              "It is completely resolved.",
+              "It is unimportant.",
+              "It has broad unanimous support."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"proven to be highly divisive among Labour members of parliament\"",
+            "explanation": "文章第二段指出，這場能源辯論在工黨議員中被證明是高度分歧的。"
+          },
+          {
+            "prompt": "What must happen before any final approval can be granted?",
+            "options": [
+              "Further discussions and environmental reviews",
+              "An immediate general election",
+              "A public referendum",
+              "An economic tax cut"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Further discussions and environmental reviews are required\"",
+            "explanation": "文章第三段提到，在給予任何最終批准之前，需要進行進一步的討論和環境審查。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Young Defence Entrepreneurs Emerge",
+      "summary": "烏克蘭戰爭促使全球年輕人創辦國防新創公司，這項轉變反映出國防產業的新趨勢。",
+      "english": [
+        "The ongoing conflict in Ukraine has sparked a global growth in young founders launching defence sector start-ups. Many of these emerging entrepreneurs previously held personal reservations about working in the military industry. However, changing geopolitical conditions have motivated them to alter their perspectives significantly.",
+        "These newly established ventures focus on developing modern technology and innovative equipment for security applications. By combining fresh ideas with technical expertise, young innovators aim to address critical modern defence challenges. Industry observers note that this trend represents a major shift in how younger generations view military business.",
+        "As international demand for advanced security solutions continues to rise, more start-ups are expected to enter the market. Observers believe this momentum will persist as long as global security concerns remain prominent. Consequently, the defence sector is experiencing an unprecedented influx of fresh talent and creative enterprise."
+      ],
+      "translation": [
+        "烏克蘭持續的衝突引發了全球年輕創辦人成立國防產業新創公司的成長。許多這些新興企業家先前對在軍事產業工作抱持個人保留態度。然而，地緣政治條件的改變促使他們大幅改變看法。",
+        "這些新成立的企業專注於為安全應用開發現代技術與創新設備。透過將新穎的點子與技術專長相結合，年輕創新者旨在應對關鍵的現代國防挑戰。產業觀察家指出，此趨勢代表著年輕世代看待軍事商業方式的重大轉變。",
+        "隨著對先進安全解決方案的國際需求持續上升，預期會有更多新創公司進入市場。觀察家相信，只要全球安全疑慮依然顯著，這種動能就會持續下去。因此，國防產業正經歷前所未有的新人才與創意企業湧入。"
+      ],
+      "vocabulary": [
+        {
+          "term": "conflict",
+          "pos": "noun",
+          "collocations": "ongoing conflict; resolve conflict",
+          "meaning": "衝突",
+          "synonyms": [
+            "dispute; war",
+            "clash; struggle"
+          ],
+          "family": "conflicting; conflicted",
+          "sentence": "The ongoing conflict in Ukraine has sparked a global growth in young founders launching defence sector start-ups."
+        },
+        {
+          "term": "growth",
+          "pos": "noun",
+          "collocations": "global growth; economic growth",
+          "meaning": "成長",
+          "synonyms": [
+            "expansion; increase",
+            "development; rise"
+          ],
+          "family": "grow; growing",
+          "sentence": "The ongoing conflict in Ukraine has sparked a global growth in young founders launching defence sector start-ups."
+        },
+        {
+          "term": "industry",
+          "pos": "noun",
+          "collocations": "military industry; industrial sector",
+          "meaning": "產業",
+          "synonyms": [
+            "sector; trade",
+            "business; market"
+          ],
+          "family": "industrial; industrially",
+          "sentence": "Many of these emerging entrepreneurs previously held personal reservations about working in the military industry."
+        },
+        {
+          "term": "perspectives",
+          "pos": "noun",
+          "collocations": "alter perspectives; different perspectives",
+          "meaning": "觀點",
+          "synonyms": [
+            "viewpoints; outlooks",
+            "opinions; standpoints"
+          ],
+          "family": "perspective",
+          "sentence": "However, changing geopolitical conditions have motivated them to alter their perspectives significantly."
+        },
+        {
+          "term": "technology",
+          "pos": "noun",
+          "collocations": "modern technology; advanced technology",
+          "meaning": "技術",
+          "synonyms": [
+            "equipment; machinery",
+            "engineering; science"
+          ],
+          "family": "technological; technologically",
+          "sentence": "These newly established ventures focus on developing modern technology and innovative equipment for security applications."
+        },
+        {
+          "term": "challenges",
+          "pos": "noun",
+          "collocations": "defence challenges; major challenges",
+          "meaning": "挑戰",
+          "synonyms": [
+            "difficulties; obstacles",
+            "problems; trials"
+          ],
+          "family": "challenge; challenging",
+          "sentence": "By combining fresh ideas with technical expertise, young innovators aim to address critical modern defence challenges."
+        },
+        {
+          "term": "demand",
+          "pos": "noun",
+          "collocations": "international demand; consumer demand",
+          "meaning": "需求",
+          "synonyms": [
+            "request; requirement",
+            "need; market"
+          ],
+          "family": "demanding; demand",
+          "sentence": "As international demand for advanced security solutions continues to rise, more start-ups are expected to enter the market."
+        },
+        {
+          "term": "market",
+          "pos": "noun",
+          "collocations": "enter the market; global market",
+          "meaning": "市場",
+          "synonyms": [
+            "marketplace; exchange",
+            "industry; trade"
+          ],
+          "family": "marketing; marketable",
+          "sentence": "As international demand for advanced security solutions continues to rise, more start-ups are expected to enter the market."
+        },
+        {
+          "term": "talent",
+          "pos": "noun",
+          "collocations": "fresh talent; talented people",
+          "meaning": "人才",
+          "synonyms": [
+            "staff; personnel",
+            "experts; professionals"
+          ],
+          "family": "talented",
+          "sentence": "Consequently, the defence sector is experiencing an unprecedented influx of fresh talent and creative enterprise."
+        },
+        {
+          "term": "enterprise",
+          "pos": "noun",
+          "collocations": "creative enterprise; business enterprise",
+          "meaning": "企業",
+          "synonyms": [
+            "company; firm",
+            "business; venture"
+          ],
+          "family": "enterprising",
+          "sentence": "Consequently, the defence sector is experiencing an unprecedented influx of fresh talent and creative enterprise."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Many young founders decided to launch defence start-ups ______ changing geopolitical conditions.",
+          "options": [
+            "because",
+            "because of",
+            "although",
+            "despite"
+          ],
+          "answer": "B",
+          "locator": "介系詞片語表達原因",
+          "explanation": "空格後面接的是名詞片語 changing geopolitical conditions，因此需要使用表示原因的介系詞片語 because of，而 because 是連接詞，後面需接子句。"
+        },
+        {
+          "prompt": "The international demand for advanced security solutions continues ______.",
+          "options": [
+            "rise",
+            "rose",
+            "to rise",
+            "rising"
+          ],
+          "answer": "C",
+          "locator": "動詞不定詞做受詞",
+          "explanation": "動詞 continue 可以接不定詞（to rise）或動營名詞作受詞。選項中包含 to rise，語意與文法皆正確。"
+        },
+        {
+          "prompt": "Young entrepreneurs aim ______ critical modern defence challenges through innovation.",
+          "options": [
+            "address",
+            "addressed",
+            "to address",
+            "addressing"
+          ],
+          "answer": "C",
+          "locator": "aim 的後方接不定詞",
+          "explanation": "動詞 aim（旨在、企圖）後面通常接不定詞（to V）來表達目的，故選 to address。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Defence Innovation Seminar",
+        "passage": "To all staff members, we are pleased to announce an upcoming seminar regarding the rise of young defence entrepreneurs. The event will take place next Tuesday in the main conference room. 【1】 of recent geopolitical developments, many new start-ups have entered the security sector. This seminar will examine how these companies operate and develop modern technology. We strongly encourage all interested employees to register 【2】 advance. Please note that seating is limited, so early registration is advised. A detailed schedule will be shared via email 【3】 this Friday. If you have any questions, feel free to contact the human resources department. We look forward 【4】 your participation in this insightful event.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Because",
+              "Because of",
+              "Although",
+              "Despite"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【1】 of recent geopolitical developments\"",
+            "explanation": "空格後方為名詞片語 \"recent geopolitical developments\"，因此需要使用介系詞片語 \"Because of\" 來表示原因。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "in",
+              "at",
+              "on",
+              "by"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"register 【2】 advance\"",
+            "explanation": "慣用語 \"in advance\" 意指「預先、事先」，符合句意要求員工預先報名。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "by",
+              "until",
+              "since",
+              "for"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"shared via email 【3】 this Friday\"",
+            "explanation": "介系詞 \"by\" 用於表示在某個時間點之前（本週五之前）完成某個動作。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "to",
+              "for",
+              "with",
+              "at"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"look forward 【4】 your participation\"",
+            "explanation": "固定片語 \"look forward to\" 後方接名詞或動名詞，意指「期盼、期待」。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What has caused the global growth in young defence start-ups?",
+            "options": [
+              "New government tax policies",
+              "The ongoing conflict in Ukraine",
+              "Lower costs of manufacturing equipment",
+              "An increase in university engineering graduates"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The ongoing conflict in Ukraine has sparked a global growth\"",
+            "explanation": "文章第一段明確指出，烏克蘭持續的衝突引發了全球年輕創辦人成立國防新創公司的成長。"
+          },
+          {
+            "prompt": "How did many of these young founders initially feel about the military industry?",
+            "options": [
+              "They were eager to join immediately.",
+              "They held personal reservations.",
+              "They had extensive prior experience.",
+              "They believed it was unprofitable."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"previously held personal reservations about working in the military industry\"",
+            "explanation": "文章指出許多新興企業家先前對在軍事產業工作抱持個人保留態度（personal reservations）。"
+          },
+          {
+            "prompt": "What do these new ventures primarily focus on developing?",
+            "options": [
+              "Agricultural machinery and tools",
+              "Consumer electronics and software",
+              "Modern technology and innovative equipment",
+              "Public transportation systems"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"focus on developing modern technology and innovative equipment\"",
+            "explanation": "文章第二段提到這些新成立的企業專注於為安全應用開發現代技術與創新設備。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-02": {
     "finance": {
       "title": "Discount Retailer Poundstretcher Put Up For Sale",
