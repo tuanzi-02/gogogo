@@ -1,4 +1,819 @@
 {
+  "2026-12-04": {
+    "finance": {
+      "title": "US Lawmakers Question Nvidia CEO Over AI Chip Smuggling Concerns",
+      "summary": "Nvidia 執行長 Jensen Huang 於美國參議院聽證會接受質詢，針對 AI 晶片被走私至中國、涉嫌中國間諜的外遇爭議及國家安全疑慮進行說明。",
+      "english": [
+        "Nvidia Chief Executive Officer Jensen Huang recently testified in a contentious Senate hearing in the United States. During the proceeding, US lawmakers subjected the executive to intense questioning regarding national security concerns. The discussion focused primarily on allegations that advanced artificial intelligence chips were illegally smuggled into China despite existing trade restrictions.",
+        "The hearing also addressed personal and security matters, including reports about an affair involving an alleged Chinese spy. Senators expressed deep concern that unauthorized chip distribution and potential security compromises could weaken American technological leadership. The inquiry underscored growing official scrutiny over international supply chains and foreign influence.",
+        "To address these risks, regulatory bodies and corporate leaders are reviewing existing compliance procedures. Financial analysts note that heightened political pressure could affect international trade strategies and technology investments. Companies operating in sensitive technology sectors must now navigate stricter oversight while maintaining global operations."
+      ],
+      "translation": [
+        "Nvidia 執行長 Jensen Huang 近日於美國一場激烈的高層參議院聽證會中作證。在程序進行期間，美國國會議員針對國家安全疑慮對該名高層進行了嚴格質詢。討論主要集中於先進人工智慧晶片在現行貿易限制下仍被非法走私至中國的指控。",
+        "該聽證會亦處理了個人與安全事務，包含涉嫌中國間諜的外遇相關報導。參議員們表達了深切疑慮，擔心未經授權的晶片分銷及潛在的安全妥協可能會削弱美國的科技領先地位。此項調查強調了官方對國際供應鏈與外國影響力日益嚴格的審查。",
+        "為因對這些風險，監管機構與企業領袖正在審視現有的合規程序。金融分析師指出，高漲的政治壓力可能會影響國際貿易策略與科技投資。在敏感科技領域營運的公司現在必須在維持全球營運的同時應對更嚴格的監督。"
+      ],
+      "vocabulary": [
+        {
+          "term": "testified",
+          "pos": "verb",
+          "collocations": "testified before Congress; testified under oath",
+          "meaning": "作證；聲明",
+          "synonyms": [
+            "swore; asserted",
+            "affirmed; declared"
+          ],
+          "family": "testify; testimony; testifier",
+          "sentence": "Nvidia Chief Executive Officer Jensen Huang recently testified in a contentious Senate hearing in the United States."
+        },
+        {
+          "term": "contentious",
+          "pos": "adjective",
+          "collocations": "contentious issue; contentious hearing",
+          "meaning": "引起爭議的；好爭吵的",
+          "synonyms": [
+            "controversial; disputed",
+            "debatable; quarrelsome"
+          ],
+          "family": "contention; contentiously",
+          "sentence": "Nvidia Chief Executive Officer Jensen Huang recently testified in a contentious Senate hearing in the United States."
+        },
+        {
+          "term": "lawmakers",
+          "pos": "noun",
+          "collocations": "prominent lawmakers; federal lawmakers",
+          "meaning": "立法者；國會議員",
+          "synonyms": [
+            "legislators; representatives",
+            "policymakers; politicians"
+          ],
+          "family": "lawmaking; lawmaker",
+          "sentence": "During the proceeding, US lawmakers subjected the executive to intense questioning regarding national security concerns."
+        },
+        {
+          "term": "allegations",
+          "pos": "noun",
+          "collocations": "deny allegations; investigate allegations",
+          "meaning": "指控；陳述",
+          "synonyms": [
+            "claims; accusations",
+            "assertions; charges"
+          ],
+          "family": "allege; alleged; allegedly",
+          "sentence": "The discussion focused primarily on allegations that advanced artificial intelligence chips were illegally smuggled into China despite existing trade restrictions."
+        },
+        {
+          "term": "smuggled",
+          "pos": "verb",
+          "collocations": "smuggled goods; illegally smuggled",
+          "meaning": "走私；偷運",
+          "synonyms": [
+            "trafficked; imported illegally",
+            "exported illegally; conveyed secretly"
+          ],
+          "family": "smuggle; smuggler; smuggling",
+          "sentence": "The discussion focused primarily on allegations that advanced artificial intelligence chips were illegally smuggled into China despite existing trade restrictions."
+        },
+        {
+          "term": "compromises",
+          "pos": "noun",
+          "collocations": "security compromises; reach compromises",
+          "meaning": "妥協；安全漏洞",
+          "synonyms": [
+            "concessions; settlements",
+            "breaches; vulnerabilities"
+          ],
+          "family": "compromise; compromising",
+          "sentence": "Senators expressed deep concern that unauthorized chip distribution and potential security compromises could weaken American technological leadership."
+        },
+        {
+          "term": "scrutiny",
+          "pos": "noun",
+          "collocations": "official scrutiny; intense scrutiny",
+          "meaning": "審查；細看",
+          "synonyms": [
+            "inspection; examination",
+            "investigation; oversight"
+          ],
+          "family": "scrutinize; scrutinizer",
+          "sentence": "The inquiry underscored growing official scrutiny over international supply chains and foreign influence."
+        },
+        {
+          "term": "compliance",
+          "pos": "noun",
+          "collocations": "compliance procedures; regulatory compliance",
+          "meaning": "合規；遵從",
+          "synonyms": [
+            "adherence; conformity",
+            "observance; conformance"
+          ],
+          "family": "comply; compliant",
+          "sentence": "To address these risks, regulatory bodies and corporate leaders are reviewing existing compliance procedures."
+        },
+        {
+          "term": "heightened",
+          "pos": "adjective",
+          "collocations": "heightened pressure; heightened awareness",
+          "meaning": "升高了的；增強的",
+          "synonyms": [
+            "increased; intensified",
+            "elevated; amplified"
+          ],
+          "family": "height; heighten; heightening",
+          "sentence": "Financial analysts note that heightened political pressure could affect international trade strategies and technology investments."
+        },
+        {
+          "term": "oversight",
+          "pos": "noun",
+          "collocations": "stricter oversight; regulatory oversight",
+          "meaning": "監督；監察",
+          "synonyms": [
+            "supervision; monitoring",
+            "surveillance; management"
+          ],
+          "family": "oversee; overseer",
+          "sentence": "Companies operating in sensitive technology sectors must now navigate stricter oversight while maintaining global operations."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The legal department will review the export control policies before the company _______ any new international contracts next quarter.",
+          "options": [
+            "finalizes",
+            "finalized",
+            "will finalize",
+            "finalizing"
+          ],
+          "answer": "A",
+          "locator": "time clause with 'before' requiring a simple present tense verb",
+          "explanation": "在由連接詞 before 引導的時間副詞子句中，若主要子句使用未來式（will review），副詞子句須以現在簡單式（finalizes）代替未來式。主詞 the company 為單數，故選 (A)。"
+        },
+        {
+          "prompt": "Because the regulatory audit was conducted so _______, no unauthorized distribution channels were discovered by the inspectors.",
+          "options": [
+            "thorough",
+            "thoroughly",
+            "thoroughness",
+            "more thorough"
+          ],
+          "answer": "B",
+          "locator": "adverb modifying the passive verb phrase 'was conducted'",
+          "explanation": "空格處用來修飾動詞片語 was conducted，說明稽核執行的程度，因此需選用副詞 thoroughly（徹底地）。選項 (B) 為正確答案。"
+        },
+        {
+          "prompt": "All senior executives are required to complete the security training course _______ they can be granted access to classified financial records.",
+          "options": [
+            "so that",
+            "in spite of",
+            "before",
+            "due to"
+          ],
+          "answer": "C",
+          "locator": "subordinating conjunction introducing a chronological event condition",
+          "explanation": "句意表示高級主管必須先完成安全訓練課程，「在」獲得機密財務記錄的存取權「之前」。(C) before 為適當的附屬連接詞。 (A) so that 表目的，(B) in spite of 為介系詞，(D) due to 為介系詞，皆不符合語意與句型 structure。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memorandum: Enhanced Compliance Measures",
+        "passage": "To: All Operations Personnel\nFrom: Regulatory Affairs Department\nDate: December 4, 2026\nSubject: Updated Guidelines on Export Control\n\nIn light of recent government inquiries into global supply chain practices, Apex Global Solutions is implementing stricter compliance protocols. 【1】 All employees handling high-technology components must carefully verify the end-user documentation before completing any shipment. Under no circumstances should unauthorized entities receive sensitive hardware.\n\nFurthermore, internal audits will be conducted quarterly to evaluate our shipping records. 【2】 Any employee who identifies potential security violations is expected to report them immediately to the compliance team. Failure to adhere to these standard protocols may lead to disciplinary measures and serious financial penalties for the enterprise. 【3】\n\nWe recognize that these extra procedures may require additional operational time. 【4】 However, maintaining the highest standard of security is essential for preserving our corporate reputation and license to operate globally. Thank you for your cooperation in this matter.",
+        "questions": [
+          {
+            "prompt": "Which of the following best fits blank 【1】?",
+            "options": [
+              "These measures are designed to ensure complete adherence to national security regulations.",
+              "We are pleased to announce our annual company picnic scheduled for next month.",
+              "The company has decided to cancel all international shipments effective immediately.",
+              "Our revenue increased significantly during the last fiscal quarter."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 Apex Global Solutions is implementing stricter compliance protocols.",
+            "explanation": "前一句提到公司正在實施更嚴格的合規協定，(A) 選項「這些措施旨在確保完全符合國家安全法規」承接前文，文意連結最緊密。"
+          },
+          {
+            "prompt": "Which of the following best fits blank 【2】?",
+            "options": [
+              "These reviews will help us identify and correct supply chain vulnerabilities early.",
+              "Marketing campaigns must be approved by the creative director.",
+              "The building cafeteria will be closed for renovations this weekend.",
+              "Suppliers are invited to bid on the new construction contract."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 Furthermore, internal audits will be conducted quarterly to evaluate our shipping records.",
+            "explanation": "前一句提及「將每季進行內部稽核以評估出貨記錄」，(A) 選項「這些審查將有助於我們早期發現並糾正供應鏈漏洞」能直接回應稽核目的。"
+          },
+          {
+            "prompt": "Which of the following best fits blank 【3】?",
+            "options": [
+              "All travel expense reports should be submitted by Friday afternoon.",
+              "Strict adherence to these rules protects both the organization and its workforce.",
+              "We recommend upgrading your computer software to the latest version.",
+              "The management team is considering opening a new branch in Europe."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 Failure to adhere to these standard protocols may lead to disciplinary measures",
+            "explanation": "前句指出未能遵守標準協定可能導致懲戒與鉅額罰款，(B) 選項「嚴格遵守這些規則能保護組織及其員工」補強了遵從規範的重要性。"
+          },
+          {
+            "prompt": "Which of the following best fits blank 【4】?",
+            "options": [
+              "We request that all staff members take longer lunch breaks.",
+              "Your patience and dedication to accuracy during this period are greatly appreciated.",
+              "Discounted transit passes are now available at the reception desk.",
+              "The quarterly budget report has been published on the internal portal."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 We recognize that these extra procedures may require additional operational time.",
+            "explanation": "前一句表示「我們了解這些額外程序可能需要額外的作業時間」，(B) 選項「非常感謝您在此期間的耐心以及對準確性的奉獻」為合乎情理且客氣的轉折呼應。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What was the main focus of Jensen Huang's Senate hearing?",
+            "options": [
+              "The development of new green energy technologies",
+              "Concerns regarding national security and illegally smuggled AI chips",
+              "The announcement of a merger with a foreign telecommunications firm",
+              "Disputes regarding employee wages and working conditions"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 The discussion focused primarily on allegations that advanced artificial intelligence chips were illegally smuggled into China despite existing trade restrictions.",
+            "explanation": "根據文章第一段，質詢與討論的主要焦點為先進 AI 晶片違反貿易限制被非法走私至中國的指控以及國家安全疑慮，故選 (B)。"
+          },
+          {
+            "prompt": "What personal matter was brought up during the hearing?",
+            "options": [
+              "A tax evasion dispute with federal authorities",
+              "An affair involving a person alleged to be a Chinese spy",
+              "An offshore bank account held under a pseudonym",
+              "A disagreement over corporate stock ownership"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 The hearing also addressed personal and security matters, including reports about an affair involving an alleged Chinese spy.",
+            "explanation": "根據文章第二段，聽證會亦處理了個人與安全事務，包含涉及涉嫌中國間諜的外遇報導。因此正確答案為 (B)。"
+          },
+          {
+            "prompt": "According to financial analysts, how might increased political pressure affect companies?",
+            "options": [
+              "It could lead to immediate price cuts on consumer electronics.",
+              "It could influence international trade strategies and technology investments.",
+              "It will force companies to relocate their headquarters to Europe.",
+              "It will stop all international trade operations permanently."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 Financial analysts note that heightened political pressure could affect international trade strategies and technology investments.",
+            "explanation": "文章第三段明確提及「金融分析師指出，高漲的政治壓力可能會影響國際貿易策略與科技投資」，故應選擇 (B)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Northern Ireland Budget Discussions",
+      "summary": "北愛爾蘭首席大臣在與伯納姆會晤後表示，預算僵局已到了關鍵時刻。此前，首相表示希望確保採取一切可能措施來解決該問題。",
+      "english": [
+        "The first minister stated that it is crunch time regarding the Northern Ireland budget impasse following a meeting with Burnham. This crucial political development highlights ongoing financial discussions between leaders seeking to resolve the longstanding dispute.",
+        "Earlier, before the discussions took place, the prime minister expressed his commitment to ensuring that everything possible is being done to address the issue. Officials are currently working to overcome the current fiscal challenges and reach a stable agreement.",
+        "The ongoing negotiations remain critical for the regional administration as stakeholders continue to evaluate various proposals. Further updates are expected as leaders progress toward a final resolution for the local budget."
+      ],
+      "translation": [
+        "首席大臣在與伯納姆會晤後表示，關於北愛爾蘭預算僵局已到了關鍵時刻。這一關鍵的政治發展凸顯了尋求解決長期爭端的領導人之間持續進行的財務討論。",
+        "在此前討論舉行之前，首相表達了他的承諾，即確保採取一切可能措施來處理該問題。官員們目前正努力克服當前的財政挑戰並達成穩定協議。",
+        "隨著利益相關者繼續評估各種提案，進行中的談判對區域行政管理仍然至關重要。隨著領導人朝著地方預算的最終解決方案邁進，預計將會有進一步的更新。"
+      ],
+      "vocabulary": [
+        {
+          "term": "minister",
+          "pos": "noun",
+          "collocations": "first minister; prime minister",
+          "meaning": "部長；大臣",
+          "synonyms": [
+            "official; statesperson",
+            "cabinet member; politician"
+          ],
+          "family": "ministry; ministerial",
+          "sentence": "The first minister stated that it is crunch time regarding the Northern Ireland budget impasse following a meeting with Burnham."
+        },
+        {
+          "term": "meeting",
+          "pos": "noun",
+          "collocations": "hold a meeting; attend a meeting",
+          "meaning": "會議；會晤",
+          "synonyms": [
+            "gathering; conference",
+            "session; assembly"
+          ],
+          "family": "meet",
+          "sentence": "The first minister stated that it is crunch time regarding the Northern Ireland budget impasse following a meeting with Burnham."
+        },
+        {
+          "term": "development",
+          "pos": "noun",
+          "collocations": "political development; new development",
+          "meaning": "發展；進展",
+          "synonyms": [
+            "progress; advancement",
+            "evolution; growth"
+          ],
+          "family": "develop; developed",
+          "sentence": "This crucial political development highlights ongoing financial discussions between leaders seeking to resolve the longstanding dispute."
+        },
+        {
+          "term": "discussions",
+          "pos": "noun",
+          "collocations": "hold discussions; ongoing discussions",
+          "meaning": "討論；會談",
+          "synonyms": [
+            "talks; negotiations",
+            "debates; consultations"
+          ],
+          "family": "discuss",
+          "sentence": "This crucial political development highlights ongoing financial discussions between leaders seeking to resolve the longstanding dispute."
+        },
+        {
+          "term": "issue",
+          "pos": "noun",
+          "collocations": "address the issue; resolve an issue",
+          "meaning": "問題；議題",
+          "synonyms": [
+            "problem; matter",
+            "subject; concern"
+          ],
+          "family": "issue",
+          "sentence": "Earlier, before the discussions took place, the prime minister expressed his commitment to ensuring that everything possible is being done to address the issue."
+        },
+        {
+          "term": "officials",
+          "pos": "noun",
+          "collocations": "government officials; senior officials",
+          "meaning": "官員",
+          "synonyms": [
+            "administrators; representatives",
+            "authorities; executives"
+          ],
+          "family": "official",
+          "sentence": "Officials are currently working to overcome the current fiscal challenges and reach a stable agreement."
+        },
+        {
+          "term": "challenges",
+          "pos": "noun",
+          "collocations": "fiscal challenges; face challenges",
+          "meaning": "挑戰",
+          "synonyms": [
+            "difficulties; obstacles",
+            "hurdles; problems"
+          ],
+          "family": "challenge; challenging",
+          "sentence": "Officials are currently working to overcome the current fiscal challenges and reach a stable agreement."
+        },
+        {
+          "term": "agreement",
+          "pos": "noun",
+          "collocations": "reach an agreement; stable agreement",
+          "meaning": "協議；協定",
+          "synonyms": [
+            "accord; pact",
+            "treaty; deal"
+          ],
+          "family": "agree; agreeable",
+          "sentence": "Officials are currently working to overcome the current fiscal challenges and reach a stable agreement."
+        },
+        {
+          "term": "negotiations",
+          "pos": "noun",
+          "collocations": "ongoing negotiations; conduct negotiations",
+          "meaning": "談判；協商",
+          "synonyms": [
+            "talks; bargaining",
+            "discussions; dialogue"
+          ],
+          "family": "negotiate; negotiator",
+          "sentence": "The ongoing negotiations remain critical for the regional administration as stakeholders continue to evaluate various proposals."
+        },
+        {
+          "term": "administration",
+          "pos": "noun",
+          "collocations": "regional administration; public administration",
+          "meaning": "行政部門；管理",
+          "synonyms": [
+            "government; management",
+            "authority; leadership"
+          ],
+          "family": "administer; administrative",
+          "sentence": "The ongoing negotiations remain critical for the regional administration as stakeholders continue to evaluate various proposals."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The first minister stated that it is crunch time regarding the Northern Ireland budget impasse ______ a meeting with Burnham.",
+          "options": [
+            "follow",
+            "following",
+            "followed",
+            "follows"
+          ],
+          "answer": "B",
+          "locator": "Prepositional usage indicating time sequence (following a meeting)",
+          "explanation": "空格處需要一個介系詞或分詞來引導名詞短語「a meeting with Burnham」。選項 (B) 「following」在此處作為介系詞使用，意為「在……之後」，符合文法與語意。"
+        },
+        {
+          "prompt": "Earlier, before the discussions took place, the prime minister expressed his commitment ______ ensuring that everything possible is being done.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "in"
+          ],
+          "answer": "A",
+          "locator": "Fixed prepositional collocation with commitment (commitment to)",
+          "explanation": "名詞「commitment」通常搭配介系詞「to」，形成「commitment to + V-ing / 名詞」的慣用結構，表示「對……的承諾/致力於」。因此選項 (A) 為正確答案。"
+        },
+        {
+          "prompt": "Officials are currently working to overcome the current fiscal challenges and ______ a stable agreement.",
+          "options": [
+            "reach",
+            "reaches",
+            "reaching",
+            "reached"
+          ],
+          "answer": "A",
+          "locator": "Parallel infinitive structure (to overcome ... and reach)",
+          "explanation": "句中「to」引導兩個並列的原形動詞「overcome」與「reach」，形成「to overcome ... and reach ...」的結構。因此空格處必須填入原形動詞 (A) reach。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Budget Review",
+        "passage": "To all department heads, please be advised that our regional office will 【1】 a mandatory budget review meeting next week. Leaders have noted that this is a critical time to address ongoing fiscal challenges. Therefore, all managers are required to 【2】 their updated financial proposals before Friday. We appreciate your cooperation in helping us 【3】 a stable agreement. Further details regarding the agenda will be distributed 【4】.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "hold",
+              "holding",
+              "held",
+              "holder"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"will 【1】 a mandatory budget review meeting\"",
+            "explanation": "助動詞「will」後面必須接原形動詞。選項 (A) 「hold」是原形動詞，意為「舉辦會議」，符合句意與文法。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "submit",
+              "submitting",
+              "submission",
+              "submitted"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"are required to 【2】 their updated financial proposals\"",
+            "explanation": "片語「be required to」後面需接原形動詞。選項 (A) 「submit」意為「提交」，符合句意。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "reach",
+              "reaches",
+              "reached",
+              "reaching"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"helping us 【3】 a stable agreement\"",
+            "explanation": "使役動詞或協助動詞「help」後可接原形動詞（help sb. do sth.）。選項 (A) 「reach」為原形動詞，意為「達成協議」。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "short",
+              "shorter",
+              "shortly",
+              "shortness"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"will be distributed 【4】\"",
+            "explanation": "修飾動詞片語「will be distributed」需要副詞。選項 (C) 「shortly」是副詞，意為「不久；很快」，符合句意。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "According to the first paragraph, what did the first minister say about the Northern Ireland budget?",
+            "options": [
+              "It has been fully resolved.",
+              "It is crunch time regarding the impasse.",
+              "It requires no further meetings.",
+              "It will be canceled immediately."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The first minister stated that it is crunch time regarding the Northern Ireland budget impasse\"",
+            "explanation": "文章第一段明確指出，首席大臣表示關於北愛爾蘭預算僵局已到了關鍵時刻（crunch time），因此選項 (B) 正確。"
+          },
+          {
+            "prompt": "What did the prime minister express before the discussions took place?",
+            "options": [
+              "His intention to resign",
+              "His commitment to ensuring everything possible is done",
+              "His refusal to meet Burnham",
+              "His plan to cut all regional funding"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"expressed his commitment to ensuring that everything possible is being done to address the issue\"",
+            "explanation": "第二段提到，首相在討論開始前表達了他確保採取一切可能措施來處理該問題的承諾，因此選項 (B) 與文章相符。"
+          },
+          {
+            "prompt": "Why are the ongoing negotiations important for the regional administration?",
+            "options": [
+              "To evaluate various proposals and reach a final resolution",
+              "To organize a public sports event",
+              "To select a new prime minister",
+              "To close down regional offices"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"as stakeholders continue to evaluate various proposals. Further updates are expected as leaders progress toward a final resolution\"",
+            "explanation": "第三段指出談判對區域行政管理至關重要，因為相關人員正持續評估各種提案，並朝著最終解決方案邁進，因此選項 (A) 正確。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "China Seeks to Regulate Human-Robot Relationships",
+      "summary": "中國提議制定新規，旨在阻止人類愛上機器人，並遏制過度的情感陪伴。",
+      "english": [
+        "Recent reports indicate that authorities in China are working to regulate interactions between humans and advanced robots. The proposed measures specifically target the tendency of individuals to develop romantic attachments to automated machines. Lawmakers believe that establishing clear boundaries is necessary to address these emerging social trends.",
+        "Furthermore, the official guidelines seek to curb what officials describe as excessive emotional companionship provided by artificial intelligence. As robotic technology becomes more sophisticated, policymakers worry about the psychological implications of people relying too heavily on machines for affection. These proposed rules reflect a growing regulatory focus on the intersection of modern technology and human emotion.",
+        "Although specific enforcement details remain limited, the initiative highlights an unusual approach to managing technological advancement. Society continues to grapple with how machines influence daily personal lives and intimate relationships. Observers note that this policy discussion marks an early regulatory step toward shaping future human-robot coexistence."
+      ],
+      "translation": [
+        "最近的報導指出，中國當局正致力於規範人類與先進機器人之間的互動。這項擬議的措施具體針對個人對自動化機器產生浪漫情感的傾向。立法者認為，確立明確的界限對於應對這些新興社會趨勢是必要的。",
+        "此外，官方指導方針旨在遏制官員所描述由人工智慧提供的過度情感陪伴。隨著機器人技術變得更加成熟，決策者擔心人們過度依賴機器來獲得情感的心理影響。這些擬議的規則反映出監管焦點日益關注現代科技與人類情感的交集。",
+        "儘管具體的執行細節仍然有限，但這項倡議凸顯了一種管理科技進步的不尋常方法。社會持續努力應對機器如何影響日常個人生活和親密關係。觀察人士指出，這項政策討論標誌著塑造未來人機共存的早期監管步驟。"
+      ],
+      "vocabulary": [
+        {
+          "term": "regulate",
+          "pos": "verb",
+          "collocations": "regulate interactions; regulate relationships",
+          "meaning": "規範；調節",
+          "synonyms": [
+            "control; govern",
+            "supervise; manage"
+          ],
+          "family": "regulation; regulator",
+          "sentence": "Recent reports indicate that authorities in China are working to regulate interactions between humans and advanced robots."
+        },
+        {
+          "term": "interactions",
+          "pos": "noun",
+          "collocations": "social interactions; daily interactions",
+          "meaning": "互動；交流",
+          "synonyms": [
+            "communications; exchanges",
+            "dealings; contacts"
+          ],
+          "family": "interact; interactive",
+          "sentence": "Recent reports indicate that authorities in China are working to regulate interactions between humans and advanced robots."
+        },
+        {
+          "term": "attachments",
+          "pos": "noun",
+          "collocations": "emotional attachments; romantic attachments",
+          "meaning": "依戀；情感連結",
+          "synonyms": [
+            "affections; bonds",
+            "connections; ties"
+          ],
+          "family": "attach; attached",
+          "sentence": "The proposed measures specifically target the tendency of individuals to develop romantic attachments to automated machines."
+        },
+        {
+          "term": "guidelines",
+          "pos": "noun",
+          "collocations": "official guidelines; policy guidelines",
+          "meaning": "指導方針；準則",
+          "synonyms": [
+            "instructions; rules",
+            "directives; standards"
+          ],
+          "family": "guide; guiding",
+          "sentence": "Furthermore, the official guidelines seek to curb what officials describe as excessive emotional companionship provided by artificial intelligence."
+        },
+        {
+          "term": "curb",
+          "pos": "verb",
+          "collocations": "curb spending; curb emissions",
+          "meaning": "遏制；控制",
+          "synonyms": [
+            "restrain; check",
+            "control; limit"
+          ],
+          "family": "curbing; curbed",
+          "sentence": "Furthermore, the official guidelines seek to curb what officials describe as excessive emotional companionship provided by artificial intelligence."
+        },
+        {
+          "term": "companionship",
+          "pos": "noun",
+          "collocations": "emotional companionship; seeking companionship",
+          "meaning": "陪伴；友誼",
+          "synonyms": [
+            "company; fellowship",
+            "friendship; association"
+          ],
+          "family": "companion; accompany",
+          "sentence": "Furthermore, the official guidelines seek to curb what officials describe as excessive emotional companionship provided by artificial intelligence."
+        },
+        {
+          "term": "implications",
+          "pos": "noun",
+          "collocations": "serious implications; economic implications",
+          "meaning": "影響；暗示",
+          "synonyms": [
+            "consequences; effects",
+            "ramifications; impacts"
+          ],
+          "family": "implicate; implicating",
+          "sentence": "As robotic technology becomes more sophisticated, policymakers worry about the psychological implications of people relying too heavily on machines for affection."
+        },
+        {
+          "term": "initiative",
+          "pos": "noun",
+          "collocations": "new initiative; launch an initiative",
+          "meaning": "倡議；新措施",
+          "synonyms": [
+            "proposal; scheme",
+            "plan; enterprise"
+          ],
+          "family": "initiate; initiator",
+          "sentence": "Although specific enforcement details remain limited, the initiative highlights an unusual approach to managing technological advancement."
+        },
+        {
+          "term": "advancement",
+          "pos": "noun",
+          "collocations": "technological advancement; career advancement",
+          "meaning": "進步；提升",
+          "synonyms": [
+            "progress; development",
+            "improvement; growth"
+          ],
+          "family": "advance; advanced",
+          "sentence": "Although specific enforcement details remain limited, the initiative highlights an unusual approach to managing technological advancement."
+        },
+        {
+          "term": "coexistence",
+          "pos": "noun",
+          "collocations": "peaceful coexistence; human coexistence",
+          "meaning": "共存",
+          "synonyms": [
+            "co-living; harmony",
+            "co-operation; accord"
+          ],
+          "family": "coexist",
+          "sentence": "Observers note that this policy discussion marks an early regulatory step toward shaping future human-robot coexistence."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Authorities in China are working __________ interactions between humans and advanced robots.",
+          "options": [
+            "regulate",
+            "to regulate",
+            "regulation",
+            "regulatory"
+          ],
+          "answer": "B",
+          "locator": "Key grammar structure: be working to do (不定詞表達目的)",
+          "explanation": "句型「be working to do」表示「正在努力去做某事」，因此空格處須填入不定詞「to regulate」。"
+        },
+        {
+          "prompt": "The proposed measures specifically target the tendency of individuals __________ romantic attachments to machines.",
+          "options": [
+            "develop",
+            "developing",
+            "to develop",
+            "developed"
+          ],
+          "answer": "C",
+          "locator": "Key grammar structure: 名詞 tendency 後方接不定詞作形容詞用",
+          "explanation": "名詞 tendency 通常後接不定詞（to-infinitive）來修飾其內容，表示「發展…的傾向」，故選 (C)。"
+        },
+        {
+          "prompt": "Policymakers worry about the psychological implications of people relying __________ on machines for affection.",
+          "options": [
+            "heavy",
+            "heavier",
+            "heavily",
+            "heaviness"
+          ],
+          "answer": "C",
+          "locator": "Key grammar structure: 副詞修飾動詞 relying",
+          "explanation": "空格是用來修飾分詞動名詞「relying」的副詞，表示「過度地」依賴，因此須使用副詞「heavily」。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on AI and Robotics Policy",
+        "passage": "To all staff members: As technology evolves rapidly, our company must remain aware of external regulatory trends. 【1】 recent news from China, governments are beginning to scrutinize human-robot relationships. 【2】 official guidelines seek to curb excessive emotional companionship provided by artificial intelligence. We must ensure our product design respects these boundaries. Please review the attached document for 【3】 details. Thank you for your continued dedication to 【4】 standards.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "Following",
+              "Follow",
+              "Followed",
+              "Follows"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 recent news from China\"",
+            "explanation": "此處需要介系詞性質的分詞片語「Following」（根據／繼…之後）來引導後續的名詞片語。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "This",
+              "These",
+              "Those",
+              "That"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【2】 official guidelines seek to curb\"",
+            "explanation": "空格後方為複數名詞「guidelines」，因此需要使用複數指示代名詞「These」來指代前文提及的新規定。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "further",
+              "furthest",
+              "far",
+              "farthest"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"for 【3】 details.\"",
+            "explanation": "「further details」為常見的商業搭配詞，意指「進一步的細節」，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "ethics",
+              "ethical",
+              "ethically",
+              "ethic"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"dedication to 【4】 standards.\"",
+            "explanation": "空格處需要形容詞來修飾名詞「standards」，「ethical standards」表示「道德標準」，故選 (B)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What do the proposed measures in China specifically target?",
+            "options": [
+              "Industrial automation in factories",
+              "Romantic attachments to automated machines",
+              "The high cost of artificial intelligence",
+              "Software bugs in robotic systems"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"target the tendency of individuals to develop romantic attachments to automated machines\"",
+            "explanation": "文章第一段明確指出，這些擬議措施具體針對個人對自動化機器產生浪漫情感的傾向。"
+          },
+          {
+            "prompt": "According to the article, what do officials want to curb?",
+            "options": [
+              "Excessive emotional companionship",
+              "Financial investments in tech",
+              "The production of industrial robots",
+              "International trade agreements"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"seek to curb what officials describe as excessive emotional companionship\"",
+            "explanation": "文章第二段指出，官方指導方針旨在遏制官員所描述的過度情感陪伴。"
+          },
+          {
+            "prompt": "What do observers note about this policy discussion?",
+            "options": [
+              "It marks the end of robot manufacturing.",
+              "It is legally binding worldwide.",
+              "It marks an early regulatory step toward future coexistence.",
+              "It has already banned all AI technology."
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"marks an early regulatory step toward shaping future human-robot coexistence\"",
+            "explanation": "文章第三段提及，觀察人士指出這項政策討論標誌著塑造未來人機共存的早期監管步驟。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-03": {
     "finance": {
       "title": "Nvidia Chief Set for US Senate Hearing",
