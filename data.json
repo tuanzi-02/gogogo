@@ -1,4 +1,819 @@
 {
+  "2026-12-05": {
+    "finance": {
+      "title": "Nvidia Shares Tumble and US Markets Slide",
+      "summary": "輝達股價下跌以及美國股市下滑是由於持續對人工智慧的擔憂，多項關鍵技術與人工智慧問題影響了投資人，導致重要人工智慧股與整體美國市場走低。",
+      "english": [
+        "Nvidia shares recently experienced a significant tumble as US markets slid amid ongoing concerns regarding artificial intelligence. Investors faced several pressing issues within the technology sector, which heavily weighed on market sentiment and created widespread uncertainty.",
+        "The prevailing anxiety surrounding artificial intelligence drove down key AI shares across the board. Market participants grew increasingly cautious as these lingering technological worries continued to impact trading sessions.",
+        "Consequently, the broader US markets felt the direct consequences of this downward pressure. Financial analysts noted that the combination of sector-specific challenges and cautious investor behavior contributed heavily to the recent market slide."
+      ],
+      "translation": [
+        "由於持續對人工智慧的擔憂，輝達股價最近經歷了顯著下跌，美國市場也隨之下滑。投資人面臨科技產業內幾個緊迫的問題，這些問題嚴重影響了市場情緒並造成了廣泛的不確定性。",
+        "圍繞人工智慧的普遍焦慮拉低了全面關鍵的人工智慧股。隨著這些揮之不去的技術擔憂繼續影響交易時段，市場參與者變得越來越謹慎。",
+        "因此，更廣泛的美國市場感受到了這種下行壓力的直接後果。金融分析師指出，特定產業的挑戰與謹慎投資人行為的結合，是導致近期市場下滑的主要原因。"
+      ],
+      "vocabulary": [
+        {
+          "term": "shares",
+          "pos": "noun",
+          "collocations": "company shares; buy shares",
+          "meaning": "股票；股份",
+          "synonyms": [
+            "stocks; equities",
+            "holdings; assets"
+          ],
+          "family": "share; shared; sharing",
+          "sentence": "Nvidia shares recently experienced a significant tumble as US markets slid amid ongoing concerns regarding artificial intelligence."
+        },
+        {
+          "term": "tumble",
+          "pos": "noun",
+          "collocations": "market tumble; price tumble",
+          "meaning": "暴跌；下跌",
+          "synonyms": [
+            "drop; fall",
+            "decline; slump"
+          ],
+          "family": "tumbled; tumbling",
+          "sentence": "Nvidia shares recently experienced a significant tumble as US markets slid amid ongoing concerns regarding artificial intelligence."
+        },
+        {
+          "term": "concerns",
+          "pos": "noun",
+          "collocations": "growing concerns; serious concerns",
+          "meaning": "擔憂；關注",
+          "synonyms": [
+            "worries; anxieties",
+            "apprehensions; fears"
+          ],
+          "family": "concern; concerned; concerning",
+          "sentence": "Nvidia shares recently experienced a significant tumble as US markets slid amid ongoing concerns regarding artificial intelligence."
+        },
+        {
+          "term": "investors",
+          "pos": "noun",
+          "collocations": "institutional investors; foreign investors",
+          "meaning": "投資人",
+          "synonyms": [
+            "shareholders; backers",
+            "financiers; traders"
+          ],
+          "family": "invest; investment; investing",
+          "sentence": "Investors faced several pressing issues within the technology sector, which heavily weighed on market sentiment and created widespread uncertainty."
+        },
+        {
+          "term": "sector",
+          "pos": "noun",
+          "collocations": "technology sector; financial sector",
+          "meaning": "產業；部門",
+          "synonyms": [
+            "industry; field",
+            "domain; area"
+          ],
+          "family": "sectors",
+          "sentence": "Investors faced several pressing issues within the technology sector, which heavily weighed on market sentiment and created widespread uncertainty."
+        },
+        {
+          "term": "sentiment",
+          "pos": "noun",
+          "collocations": "market sentiment; investor sentiment",
+          "meaning": "市場情緒；氣氛",
+          "synonyms": [
+            "attitude; mood",
+            "feeling; tone"
+          ],
+          "family": "sentiments",
+          "sentence": "Investors faced several pressing issues within the technology sector, which heavily weighed on market sentiment and created widespread uncertainty."
+        },
+        {
+          "term": "anxiety",
+          "pos": "noun",
+          "collocations": "market anxiety; rising anxiety",
+          "meaning": "焦慮；不安",
+          "synonyms": [
+            "nervousness; apprehension",
+            "worry; unease"
+          ],
+          "family": "anxious; anxiously",
+          "sentence": "The prevailing anxiety surrounding artificial intelligence drove down key AI shares across the board."
+        },
+        {
+          "term": "participants",
+          "pos": "noun",
+          "collocations": "market participants; active participants",
+          "meaning": "參與者",
+          "synonyms": [
+            "players; members",
+            "competitors; attendees"
+          ],
+          "family": "participate; participation; participating",
+          "sentence": "Market participants grew increasingly cautious as these lingering technological worries continued to impact trading sessions."
+        },
+        {
+          "term": "consequences",
+          "pos": "noun",
+          "collocations": "direct consequences; severe consequences",
+          "meaning": "結果；後果",
+          "synonyms": [
+            "results; outcomes",
+            "effects; repercussions"
+          ],
+          "family": "consequence; consequential",
+          "sentence": "Consequently, the broader US markets felt the direct consequences of this downward pressure."
+        },
+        {
+          "term": "analysts",
+          "pos": "noun",
+          "collocations": "financial analysts; market analysts",
+          "meaning": "分析師",
+          "synonyms": [
+            "experts; researchers",
+            "observers; commentators"
+          ],
+          "family": "analyze; analysis; analytical",
+          "sentence": "Financial analysts noted that the combination of sector-specific challenges and cautious investor behavior contributed heavily to the recent market slide."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Investors faced several pressing issues within the technology sector, which heavily ______ on market sentiment.",
+          "options": [
+            "weight",
+            "weighs",
+            "weighed",
+            "weighting"
+          ],
+          "answer": "C",
+          "locator": "過去式動詞 (Past tense verb)",
+          "explanation": "句中描述過去發生的事件，主詞為which（指代前面整個子句或issues），動詞需使用過去式「weighed」來保持時態一致。"
+        },
+        {
+          "prompt": "Market participants grew increasingly ______ as lingering technological worries continued to impact trading sessions.",
+          "options": [
+            "cautious",
+            "cautiously",
+            "caution",
+            "cautiousness"
+          ],
+          "answer": "A",
+          "locator": "連綴動詞與形容詞 (Linking verb and adjective)",
+          "explanation": "空格前為連綴動詞「grew」，其後需接形容詞作主詞補語，因此選擇形容詞「cautious」。"
+        },
+        {
+          "prompt": "Financial analysts noted ______ the combination of sector challenges contributed heavily to the recent market slide.",
+          "options": [
+            "what",
+            "that",
+            "which",
+            "who"
+          ],
+          "answer": "B",
+          "locator": "名詞子句連接詞 (Noun clause conjunction)",
+          "explanation": "動詞「noted」後面接一個完整的子句作受詞，因此需要使用連接詞「that」引導名詞子句。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Market Volatility",
+        "passage": "To all staff members: Please be advised that recent developments in the technology sector have caused significant market fluctuations. 【1】 As financial analysts note, ongoing concerns surrounding artificial intelligence have led to a tumble in major stock shares. 【2】 Management urges all employees to remain calm and focused on our long-term financial strategies during this period. 【3】 We will continue to monitor the situation closely and provide updates as necessary. 【4】",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Therefore",
+              "However",
+              "Instead",
+              "Otherwise"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"caused significant market fluctuations\"",
+            "explanation": "前句提及科技產業的最新發展造成顯著市場波動，後句說明分析師的觀察，因此用表示因果或承接的「Therefore」最為合適。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "Additionally",
+              "Unlike",
+              "Before",
+              "Unless"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"led to a tumble in major stock shares\"",
+            "explanation": "此處是在補充說明人工智慧擔憂所帶來的進一步影響，用「Additionally（此外）」來延續前文的主題。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "employees",
+              "shares",
+              "analysts",
+              "competitors"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Management urges all employees\"",
+            "explanation": "管理階層是向公司內部員工喊話，因此空格處填入「employees（員工）」最符合內部公告的情境。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "weekly",
+              "closely",
+              "badly",
+              "rarely"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"monitor the situation closely\"",
+            "explanation": "固定搭配中，監控局勢通常用「closely（密切地）」，表示會持續關注最新動態。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What caused Nvidia shares to experience a significant tumble?",
+            "options": [
+              "Ongoing concerns regarding artificial intelligence",
+              "New regulations on financial institutions",
+              "A sudden change in company leadership",
+              "Lower consumer demand for hardware"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"as US markets slid amid ongoing concerns regarding artificial intelligence\"",
+            "explanation": "文章第一段明確指出，輝達股價下跌是由於持續對人工智慧的擔憂以及美國市場的下滑。"
+          },
+          {
+            "prompt": "How did market participants react to the technological worries?",
+            "options": [
+              "They became increasingly cautious.",
+              "They immediately sold all technology assets.",
+              "They ignored the market trends.",
+              "They expanded their investments aggressively."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Market participants grew increasingly cautious\"",
+            "explanation": "文章第二段提到，隨著這些揮之不去的技術擔憂繼續影響交易，市場參與者變得越來越謹慎。"
+          },
+          {
+            "prompt": "What did financial analysts attribute the market slide to?",
+            "options": [
+              "Sector-specific challenges and cautious investor behavior",
+              "International trade agreements and tax cuts",
+              "Higher interest rates set by banks",
+              "Decreased production costs in manufacturing"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"sector-specific challenges and cautious investor behavior\"",
+            "explanation": "文章第三段指出，金融分析師認為產業特定挑戰與謹慎投資人行為的結合，是導致近期市場下滑的主因。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "UK Media Faces Real Jeopardy As Licence Fee Decision Looms",
+      "summary": "英國廣播公司負責人警告，由於執照費決定逼近，英國媒體面臨真正的危機，且大眾對於擴大電視執照涵蓋串流服務一事出現了強烈的反彈。",
+      "english": [
+        "The head of the BBC has warned that the domestic media industry faces real jeopardy as a crucial decision regarding the future of the licence fee approaches. According to recent reports, the debate centres on how public funding will support broadcasting networks moving forward.",
+        "At the same time, public sentiment has turned critical following proposals to expand the traditional television licence. Specifically, citizens and stakeholders have expressed a strong backlash against extending this mandatory fee to cover modern streaming services.",
+        "As policymakers prepare to discuss these funding models, industry leaders urge careful consideration to protect the integrity and independence of local journalism. The final policy outcome remains uncertain while discussions continue across government and regulatory bodies."
+      ],
+      "translation": [
+        "英國廣播公司負責人警告說，隨著關於執照費未來的關鍵決定逼近，國內媒體產業面臨著真正的危機。根據最近的報導，辯論的核心在於公共資金將如何支持未來的廣播網路。",
+        "同時，在擴大傳統電視執照的提案提出後，公眾情緒變得具有批判性。具體而言，公民和利益相關者對將這項強制性費用擴大涵蓋現代串流服務表達了強烈的反彈。",
+        "隨著政策制定者準備討論這些資助模式，產業領導者敦促進行仔細考量，以保護當地新聞業的誠信與獨立性。在政府和監管機構持續進行討論的同時，最終政策結果依然充滿不確定性。"
+      ],
+      "vocabulary": [
+        {
+          "term": "jeopardy",
+          "pos": "noun",
+          "collocations": "in jeopardy; put in jeopardy",
+          "meaning": "危險；威脅",
+          "synonyms": [
+            "danger; peril",
+            "risk; hazard"
+          ],
+          "family": "jeopardize; jeopardized",
+          "sentence": "The head of the BBC has warned that the domestic media industry faces real jeopardy as a crucial decision regarding the future of the licence fee approaches."
+        },
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "crucial decision; final decision",
+          "meaning": "決定；決策",
+          "synonyms": [
+            "resolution; determination",
+            "conclusion; choice"
+          ],
+          "family": "decide; decisive",
+          "sentence": "The head of the BBC has warned that the domestic media industry faces real jeopardy as a crucial decision regarding the future of the licence fee approaches."
+        },
+        {
+          "term": "funding",
+          "pos": "noun",
+          "collocations": "public funding; secure funding",
+          "meaning": "資金；經費",
+          "synonyms": [
+            "financing; financial support",
+            "capital; subsidy"
+          ],
+          "family": "fund; funded",
+          "sentence": "According to recent reports, the debate centres on how public funding will support broadcasting networks moving forward."
+        },
+        {
+          "term": "sentiment",
+          "pos": "noun",
+          "collocations": "public sentiment; market sentiment",
+          "meaning": "情緒；觀點",
+          "synonyms": [
+            "attitude; opinion",
+            "feeling; reaction"
+          ],
+          "family": "sentimental; sentimentally",
+          "sentence": "At the same time, public sentiment has turned critical following proposals to expand the traditional television licence."
+        },
+        {
+          "term": "proposal",
+          "pos": "noun",
+          "collocations": "submit a proposal; policy proposal",
+          "meaning": "提案；建議",
+          "synonyms": [
+            "suggestion; recommendation",
+            "plan; scheme"
+          ],
+          "family": "propose; proposed",
+          "sentence": "At the same time, public sentiment has turned critical following proposals to expand the traditional television licence."
+        },
+        {
+          "term": "backlash",
+          "pos": "noun",
+          "collocations": "strong backlash; public backlash",
+          "meaning": "強烈反彈；強烈反應",
+          "synonyms": [
+            "adverse reaction; opposition",
+            "resistance; protest"
+          ],
+          "family": "backlashes; backlashed",
+          "sentence": "Specifically, citizens and stakeholders have expressed a strong backlash against extending this mandatory fee to cover modern streaming services."
+        },
+        {
+          "term": "fee",
+          "pos": "noun",
+          "collocations": "mandatory fee; annual fee",
+          "meaning": "費用；規費",
+          "synonyms": [
+            "charge; payment",
+            "cost; tariff"
+          ],
+          "family": "fees; feeless",
+          "sentence": "Specifically, citizens and stakeholders have expressed a strong backlash against extending this mandatory fee to cover modern streaming services."
+        },
+        {
+          "term": "service",
+          "pos": "noun",
+          "collocations": "streaming service; public service",
+          "meaning": "服務；業務",
+          "synonyms": [
+            "facility; utility",
+            "assistance; provision"
+          ],
+          "family": "serve; servant",
+          "sentence": "Specifically, citizens and stakeholders have expressed a strong backlash against extending this mandatory fee to cover modern streaming services."
+        },
+        {
+          "term": "consideration",
+          "pos": "noun",
+          "collocations": "careful consideration; under consideration",
+          "meaning": "考慮；考量",
+          "synonyms": [
+            "thought; deliberation",
+            "reflection; evaluation"
+          ],
+          "family": "consider; considerable",
+          "sentence": "As policymakers prepare to discuss these funding models, industry leaders urge careful consideration to protect the integrity and independence of local journalism."
+        },
+        {
+          "term": "outcome",
+          "pos": "noun",
+          "collocations": "final outcome; positive outcome",
+          "meaning": "結果；成果",
+          "synonyms": [
+            "result; consequence",
+            "effect; aftermath"
+          ],
+          "family": "outcomes; outcoming",
+          "sentence": "The final policy outcome remains uncertain while discussions continue across government and regulatory bodies."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The head of the BBC has warned that the domestic media industry faces real jeopardy as a crucial decision regarding the future of the licence fee ______.",
+          "options": [
+            "approach",
+            "approaches",
+            "approaching",
+            "approached"
+          ],
+          "answer": "B",
+          "locator": "主動語態中單數主語與現在式動詞的一致性",
+          "explanation": "句中主語為單數名詞 'decision'，且子句描述的是目前正在發生的情況，因此需使用第三人稱單數現在式動詞 'approaches'。"
+        },
+        {
+          "prompt": "Specifically, citizens and stakeholders have expressed a strong backlash ______ extending this mandatory fee to cover modern streaming services.",
+          "options": [
+            "for",
+            "with",
+            "against",
+            "to"
+          ],
+          "answer": "C",
+          "locator": "名詞 'backlash' 後方搭配的介系詞",
+          "explanation": "英文中表示對某事物的強烈反彈或抗拒時，名詞 'backlash' 通常與介系詞 'against' 連用，形成 'backlash against' 的固定搭配。"
+        },
+        {
+          "prompt": "As policymakers prepare to discuss these funding models, industry leaders urge careful consideration ______ the integrity of local journalism.",
+          "options": [
+            "protect",
+            "to protect",
+            "protecting",
+            "protected"
+          ],
+          "answer": "B",
+          "locator": "表目的的不定詞片語",
+          "explanation": "句意為產業領袖敦促進行審慎考量以『保護』在地新聞業的完整性，此處應用不定詞 'to protect' 來表達目的。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Broadcasting Policy Update",
+        "passage": "To all staff members, \n\nWe are writing to inform you about recent developments concerning our broadcasting funding. As you may know, the debate over public funding and licence fees has put our operations in the spotlight. 【1】 recent reports, public sentiment has become quite critical regarding proposed policy changes. \n\nManagement is currently reviewing how these developments might impact our daily work. We want to assure everyone that we are taking 【2】 steps to protect our journalistic independence. 【3】 is essential that we maintain high editorial standards during this uncertain period. \n\nWe will schedule an open meeting next week to answer your questions and share further updates. Thank you for your continued dedication and professionalism. \n\nSincerely, \n【4】 Management Team",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "According to",
+              "Instead of",
+              "As for",
+              "Due from"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 recent reports\"",
+            "explanation": "空格後接 'recent reports'（最近的報導），表示「根據」報導，因此應選擇片語介系詞 'According to'。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "caution",
+              "cautious",
+              "cautiously",
+              "cautioned"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"taking 【2】 steps\"",
+            "explanation": "空格位於名詞 'steps'（步驟、措施）前方，需要形容詞來修飾，故選擇形容詞 'cautious'（謹慎的）。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "There",
+              "This",
+              "It",
+              "He"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"【3】 is essential that we maintain\"",
+            "explanation": "此句為虛主詞構句，用 'It' 作為形式主詞，真正的主語為後方的 'that' 子句，故選 'It'。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Station",
+              "Broadcasting",
+              "Corporate",
+              "Company"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"【4】 Management Team\"",
+            "explanation": "在商業信件結尾署名處，'Corporate Management Team'（公司管理團隊）為標準且道地的商業搭配用語。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What has the head of the BBC warned about regarding the media industry?",
+            "options": [
+              "It is experiencing rapid financial growth.",
+              "It faces real jeopardy due to a licence fee decision.",
+              "It is moving entirely to international markets.",
+              "It will stop receiving public feedback."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"faces real jeopardy as a crucial decision regarding the future of the licence fee approaches\"",
+            "explanation": "文章第一段明確指出，隨著執照費決定的逼近，英國廣播公司負責人警告國內媒體產業正面臨真正的危機（real jeopardy）。"
+          },
+          {
+            "prompt": "Why has public sentiment turned critical according to the second paragraph?",
+            "options": [
+              "Because streaming services have been shut down.",
+              "Because proposals were made to expand the television licence.",
+              "Because journalists went on strike.",
+              "Because broadcast fees were completely eliminated."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"proposals to expand the traditional television licence\"",
+            "explanation": "第二段提到，在提出擴大傳統電視執照涵蓋範圍的提案後，公眾情緒轉趨批判，引發強烈反彈。"
+          },
+          {
+            "prompt": "What do industry leaders urge policymakers to do in the final paragraph?",
+            "options": [
+              "Abolish all television licences immediately.",
+              "Exercise careful consideration to protect local journalism.",
+              "Increase the prices of streaming devices.",
+              "Transfer ownership of broadcasting networks to private corporations."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"urge careful consideration to protect the integrity and independence of local journalism\"",
+            "explanation": "第三段指出，產業領袖敦促進行審慎考量（careful consideration），以保護當地新聞業的誠信與獨立性。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Tech Leaders Endorse Ten Ethical Guidelines for Artificial Intelligence",
+      "summary": "大型科技企業領袖與英國國王會晤後，正式同意遵守十項名為「鄧弗里斯莊園原則」的指引，強調負責任且以人為本的人工智慧開發方向。",
+      "english": [
+        "Leading technology firms have recently agreed to follow ten specific rules designed to guide the development of artificial intelligence. This consensus emerged after an important meeting between senior industry leaders and the King. The framework, known as the Dumfries House Principles, aims to establish basic ethical boundaries for modern automated systems.",
+        "According to reports, the Dumfries House Principles place clear priority on professional responsibility and human-centred development. Participating tech giants confirmed that creating advanced computing tools requires careful oversight so that technological progress consistently serves human needs rather than causing unintended social disruption.",
+        "Industry observers note that this high-level meeting demonstrates a growing commitment among major corporations to collaborate on safety standards. By officially endorsing these ten shared rules, the technology leaders hope to build public trust and maintain responsible standards as artificial intelligence tools continue to expand across global markets."
+      ],
+      "translation": [
+        "頂尖科技公司最近同意遵守旨在指導人工智慧開發的十項具體規則。這項共識是在資深業界領袖與國王舉行重要會議後達成的。這套被稱為《鄧弗里斯莊園原則》的架構，旨在為現代自動化系統建立基本的倫理界線。",
+        "據報導，《鄧弗里斯莊園原則》明確將專業責任與以人為本的開發列為優先要務。參與其中的科技巨頭確認，打造先進的運算工具需要審慎的監管，以確保科技進步始終符合人類需求，而非造成非預期的社會混亂。",
+        "產業觀察家指出，這場高層會議展現出各大企業合作制定安全標準的決心日益增強。透過正式認可這十項共同規則，科技領袖期望在人工智慧工具持續擴展至全球市場之際，建立公眾信任並維持負責任的標準。"
+      ],
+      "vocabulary": [
+        {
+          "term": "consensus",
+          "pos": "n.",
+          "collocations": "reach a consensus; broad consensus",
+          "meaning": "共識；一致意見",
+          "synonyms": [
+            "agreement; accord",
+            "concurrence; harmony"
+          ],
+          "family": "consensual; consent",
+          "sentence": "This consensus emerged after an important meeting between senior industry leaders and the King."
+        },
+        {
+          "term": "ethical",
+          "pos": "adj.",
+          "collocations": "ethical standards; ethical boundaries",
+          "meaning": "倫理的；道德的",
+          "synonyms": [
+            "moral; principled",
+            "righteous; upright"
+          ],
+          "family": "ethics; ethically",
+          "sentence": "The framework, known as the Dumfries House Principles, aims to establish basic ethical boundaries for modern automated systems."
+        },
+        {
+          "term": "priority",
+          "pos": "n.",
+          "collocations": "top priority; place priority on",
+          "meaning": "優先事項；優先考慮",
+          "synonyms": [
+            "precedence; preference",
+            "primacy; superiority"
+          ],
+          "family": "prior; prioritize",
+          "sentence": "According to reports, the Dumfries House Principles place clear priority on professional responsibility and human-centred development."
+        },
+        {
+          "term": "responsibility",
+          "pos": "n.",
+          "collocations": "professional responsibility; social responsibility",
+          "meaning": "責任；職責",
+          "synonyms": [
+            "accountability; obligation",
+            "duty; liability"
+          ],
+          "family": "responsible; responsibly",
+          "sentence": "According to reports, the Dumfries House Principles place clear priority on professional responsibility and human-centred development."
+        },
+        {
+          "term": "oversight",
+          "pos": "n.",
+          "collocations": "careful oversight; regulatory oversight",
+          "meaning": "監督；管轄",
+          "synonyms": [
+            "supervision; surveillance",
+            "management; direction"
+          ],
+          "family": "oversee; overseer",
+          "sentence": "Participating tech giants confirmed that creating advanced computing tools requires careful oversight so that technological progress consistently serves human needs rather than causing unintended social disruption."
+        },
+        {
+          "term": "progress",
+          "pos": "n.",
+          "collocations": "technological progress; steady progress",
+          "meaning": "進步；發展",
+          "synonyms": [
+            "advancement; development",
+            "improvement; breakthrough"
+          ],
+          "family": "progressive; progressively",
+          "sentence": "Participating tech giants confirmed that creating advanced computing tools requires careful oversight so that technological progress consistently serves human needs rather than causing unintended social disruption."
+        },
+        {
+          "term": "disruption",
+          "pos": "n.",
+          "collocations": "social disruption; market disruption",
+          "meaning": "中斷；混亂；干擾",
+          "synonyms": [
+            "disturbance; disorder",
+            "interruption; turmoil"
+          ],
+          "family": "disrupt; disruptive",
+          "sentence": "Participating tech giants confirmed that creating advanced computing tools requires careful oversight so that technological progress consistently serves human needs rather than causing unintended social disruption."
+        },
+        {
+          "term": "commitment",
+          "pos": "n.",
+          "collocations": "growing commitment; demonstrate a commitment",
+          "meaning": "承諾；投入；決心",
+          "synonyms": [
+            "dedication; devotion",
+            "pledge; promise"
+          ],
+          "family": "commit; committed",
+          "sentence": "Industry observers note that this high-level meeting demonstrates a growing commitment among major corporations to collaborate on safety standards."
+        },
+        {
+          "term": "collaborate",
+          "pos": "v.",
+          "collocations": "collaborate on; collaborate closely",
+          "meaning": "合作；協同工作",
+          "synonyms": [
+            "cooperate; partner",
+            "team up; work together"
+          ],
+          "family": "collaboration; collaborative",
+          "sentence": "Industry observers note that this high-level meeting demonstrates a growing commitment among major corporations to collaborate on safety standards."
+        },
+        {
+          "term": "endorsing",
+          "pos": "v.",
+          "collocations": "officially endorsing; fully endorsing",
+          "meaning": "認可；支持；背書",
+          "synonyms": [
+            "supporting; backing",
+            "approving; sanctioning"
+          ],
+          "family": "endorse; endorsement",
+          "sentence": "By officially endorsing these ten shared rules, the technology leaders hope to build public trust and maintain responsible standards as artificial intelligence tools continue to expand across global markets."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Technology executives agreed to follow the guidelines _______ they realized the importance of ethical oversight.",
+          "options": [
+            "because",
+            "despite",
+            "during",
+            "regardless"
+          ],
+          "answer": "A",
+          "locator": "連接詞與副詞子句結構",
+          "explanation": "空格後方為具備主詞（they）與動詞（realized）的完整子句，因此需要連接詞。選項中只有 (A) because 是從屬連接詞，用來引導原因子句；(B) despite 與 (C) during 皆為介系詞，後面需接名詞或代名詞；(D) regardless 通常須搭配 of 使用。"
+        },
+        {
+          "prompt": "The board decided that professional responsibility must be _______ integrated into all upcoming software projects.",
+          "options": [
+            "complete",
+            "completely",
+            "completeness",
+            "completing"
+          ],
+          "answer": "B",
+          "locator": "副詞修飾被動語態動詞片語（must be integrated）",
+          "explanation": "空格位於助動詞被動結構「must be」與過去分詞「integrated」之間，依法應用副詞來修飾被動態動詞。因此 (B) completely 為唯一正確的副詞選項。(A) 是形容詞，(C) 是名詞，(D) 是現在分詞或動名詞。"
+        },
+        {
+          "prompt": "Senior leaders from global firms met yesterday to discuss _______ ways to build public trust.",
+          "options": [
+            "differ",
+            "differently",
+            "different",
+            "difference"
+          ],
+          "answer": "C",
+          "locator": "形容詞修飾複數名詞（ways）",
+          "explanation": "空格後方為複數名詞「ways」，需要形容詞作定語來修飾該名詞。(C) different 為形容詞，符合語法與語義。(A) 為動詞，(B) 為副詞，(D) 為名詞。"
+        }
+      ],
+      "part6": {
+        "title": "Corporate Advisory on Responsible AI Practices",
+        "passage": "To All Department Heads,\n\nIn light of recent industry discussions regarding the Dumfries House Principles, our organization is reviewing internal development standards. The management team believes that creating ethical boundaries is 【1】 for our future success.\n\nAll software teams must ensure that current projects reflect human-centred values. We need to implement transparent procedures so that potential risks are 【2】 addressed before releasing new software. 【3】.\n\nFurthermore, project managers must document their testing procedures with extreme 【4】 to maintain corporate integrity.\n\nSincerely,\nExecutive Oversight Committee",
+        "questions": [
+          {
+            "prompt": "Choose the best option to fill blank 【1】.",
+            "options": [
+              "essential",
+              "essentially",
+              "essence",
+              "essences"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"is 【1】 for our future success\"",
+            "explanation": "空格接在繫動詞「is」之後，作主詞補語，需要形容詞修飾主詞名詞片語「creating ethical boundaries」。因此選形容詞 (A) essential（不可或缺的）。(B) 為副詞，(C) 與 (D) 為名詞單複數形。"
+          },
+          {
+            "prompt": "Choose the best option to fill blank 【2】.",
+            "options": [
+              "promptly",
+              "promptness",
+              "prompted",
+              "prompt"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"potential risks are 【2】 addressed before releasing new software\"",
+            "explanation": "空格位於被動語態結構「are ... addressed」中間，應用副詞修飾分詞動詞 addressed。因此選 (A) promptly（迅速地；及時地）。其他選項分別為名詞、動詞過去式／分詞與形容詞／動詞原形。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill blank 【3】.",
+            "options": [
+              "Our travel budget will therefore be suspended immediately.",
+              "This commitment will help our firm earn the trust of consumers.",
+              "We regret to announce the cancellation of our annual holiday dinner.",
+              "The hardware supply store will close two hours earlier today."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"We need to implement transparent procedures so that potential risks are 【2】 addressed before releasing new software. 【3】.\"",
+            "explanation": "前句提及落實透明程序以在發布軟體前解決風險，後續句子應延續此一承諾對公司的正向影響。(B)「這項承諾將有助於本公司贏得消費者的信任」符合上文語境與主旨。其他選項提及出差預算、取消晚宴或五金行提早關門，皆與上下文無關。"
+          },
+          {
+            "prompt": "Choose the best option to fill blank 【4】.",
+            "options": [
+              "accuracy",
+              "accurately",
+              "accurate",
+              "accurateness"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"with extreme 【4】 to maintain corporate integrity\"",
+            "explanation": "空格位於介系詞「with」與形容詞「extreme」之後，需要一個名詞作介系詞的受詞。標準名詞為 (A) accuracy（精確度）。(B) 為副詞，(C) 為形容詞，(D) 雖為名詞後綴造詞但非標準常用字。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report about new artificial intelligence guidelines.",
+        "questions": [
+          {
+            "prompt": "What did the technology leaders agree upon after their meeting with the King?",
+            "options": [
+              "A set of ten rules for developing artificial intelligence",
+              "A complete ban on advanced software tools",
+              "An immediate merger of all competing tech firms",
+              "The cancellation of international research programs"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Leading technology firms have recently agreed to follow ten specific rules designed to guide the development of artificial intelligence.\"",
+            "explanation": "第一段首句明確指出，領先的科技公司最近同意遵守旨在指導人工智慧開發的十項具體規則，故正確答案為 (A)。"
+          },
+          {
+            "prompt": "According to the report, what is a primary focus of the Dumfries House Principles?",
+            "options": [
+              "Increasing product prices across all technology sectors",
+              "Responsibility and human-centred development",
+              "Reducing the number of full-time employees",
+              "Avoiding international collaboration entirely"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"the Dumfries House Principles place clear priority on professional responsibility and human-centred development\"",
+            "explanation": "第二段指出《鄧弗里斯莊園原則》明確將「專業責任與以人為本的開發」列為優先要務，因此 (B) 正確。"
+          },
+          {
+            "prompt": "What do technology leaders hope to achieve by officially endorsing these rules?",
+            "options": [
+              "Replacing human workers with fully automated machines",
+              "Preventing public discussion about technology standards",
+              "Building public trust while maintaining responsible standards",
+              "Eliminating all safety oversight in global markets"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"the technology leaders hope to build public trust and maintain responsible standards as artificial intelligence tools continue to expand across global markets\"",
+            "explanation": "第三段末句明確提到，科技領袖期望透過支持這些規則，來建立公眾信任並維持負責任的標準，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-04": {
     "finance": {
       "title": "US Lawmakers Question Nvidia CEO Over AI Chip Smuggling Concerns",
