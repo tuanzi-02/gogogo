@@ -1,4 +1,819 @@
 {
+  "2026-12-06": {
+    "finance": {
+      "title": "Community Kitchen Initiative Launches to Support Vulnerable Residents",
+      "summary": "這篇報導指出，一個新的社區廚房計畫成立，旨在協助受生活成本上漲和孤獨感困擾的民眾，解決食物貧困與社交孤立問題。",
+      "english": [
+        "A new community kitchen has been established to tackle food poverty and isolation among residents. Organizers hope the project will provide meaningful relief for individuals who are struggling with the increasing cost of living and loneliness.",
+        "The initiative focuses on creating a welcoming space where vulnerable community members can access essential meals and social support. By combining food assistance with community engagement, the kitchen aims to address both physical hardship and emotional disconnection.",
+        "Local leaders believe this development will foster stronger connections within the neighborhood. Further updates on the project's daily operations and community impact are expected as the kitchen opens its doors to the public."
+      ],
+      "translation": [
+        "一個新的社區廚房已經成立，以解決居民之間的食物貧困與孤立問題。組織者希望該專案能為那些正在與不斷上漲的生活成本和孤獨感奮戰的個人提供有意義的救助。",
+        "該計畫的重點在於創造一個溫馨的空間，讓弱勢的社區成員能夠獲得必要的餐點和社會支持。透過將食物援助與社區參與相結合，該廚房旨在解決實質困難與情感脫節的問題。",
+        "當地領導人相信這項發展將促進社區內部更緊密的連結。隨著廚房對公眾開放，預計將會有關於該專案日常營運和社區影響的進一步更新。"
+      ],
+      "vocabulary": [
+        {
+          "term": "community",
+          "pos": "noun",
+          "collocations": "community kitchen; community support",
+          "meaning": "社區；社群",
+          "synonyms": [
+            "neighborhood; district",
+            "society; public"
+          ],
+          "family": "communal; communicate",
+          "sentence": "A new community kitchen has been established to tackle food poverty and isolation among residents."
+        },
+        {
+          "term": "poverty",
+          "pos": "noun",
+          "collocations": "food poverty; tackling poverty",
+          "meaning": "貧困；貧窮",
+          "synonyms": [
+            "destitution; hardship",
+            "privation; penury"
+          ],
+          "family": "poor; poorly",
+          "sentence": "A new community kitchen has been established to tackle food poverty and isolation among residents."
+        },
+        {
+          "term": "isolation",
+          "pos": "noun",
+          "collocations": "social isolation; feelings of isolation",
+          "meaning": "孤立；孤獨",
+          "synonyms": [
+            "loneliness; detachment",
+            "seclusion; separation"
+          ],
+          "family": "isolate; isolated",
+          "sentence": "A new community kitchen has been established to tackle food poverty and isolation among residents."
+        },
+        {
+          "term": "organizer",
+          "pos": "noun",
+          "collocations": "project organizer; community organizer",
+          "meaning": "組織者；主辦人",
+          "synonyms": [
+            "coordinator; planner",
+            "leader; promoter"
+          ],
+          "family": "organize; organized; organization",
+          "sentence": "Organizers hope the project will provide meaningful relief for individuals who are struggling with the increasing cost of living and loneliness."
+        },
+        {
+          "term": "relief",
+          "pos": "noun",
+          "collocations": "meaningful relief; financial relief",
+          "meaning": "救濟；救助；減輕",
+          "synonyms": [
+            "assistance; aid",
+            "support; alleviation"
+          ],
+          "family": "relieve; relieved",
+          "sentence": "Organizers hope the project will provide meaningful relief for individuals who are struggling with the increasing cost of living and loneliness."
+        },
+        {
+          "term": "initiative",
+          "pos": "noun",
+          "collocations": "new initiative; local initiative",
+          "meaning": "新計畫；倡議",
+          "synonyms": [
+            "project; program",
+            "campaign; enterprise"
+          ],
+          "family": "initiate; initial",
+          "sentence": "The initiative focuses on creating a welcoming space where vulnerable community members can access essential meals and social support."
+        },
+        {
+          "term": "vulnerable",
+          "pos": "adjective",
+          "collocations": "vulnerable members; vulnerable groups",
+          "meaning": "脆弱的；易受傷害的",
+          "synonyms": [
+            "susceptible; exposed",
+            "at-risk; weak"
+          ],
+          "family": "vulnerability; vulnerably",
+          "sentence": "The initiative focuses on creating a welcoming space where vulnerable community members can access essential meals and social support."
+        },
+        {
+          "term": "assistance",
+          "pos": "noun",
+          "collocations": "food assistance; financial assistance",
+          "meaning": "協助；援助",
+          "synonyms": [
+            "help; aid",
+            "support; backing"
+          ],
+          "family": "assist; assistant",
+          "sentence": "By combining food assistance with community engagement, the kitchen aims to address both physical hardship and emotional disconnection."
+        },
+        {
+          "term": "development",
+          "pos": "noun",
+          "collocations": "new development; positive development",
+          "meaning": "發展；進展",
+          "synonyms": [
+            "progress; advancement",
+            "growth; evolution"
+          ],
+          "family": "develop; developed",
+          "sentence": "Local leaders believe this development will foster stronger connections within the neighborhood."
+        },
+        {
+          "term": "operation",
+          "pos": "noun",
+          "collocations": "daily operation; business operation",
+          "meaning": "營運；運作",
+          "synonyms": [
+            "functioning; management",
+            "running; procedure"
+          ],
+          "family": "operate; operational; operator",
+          "sentence": "Further updates on the project's daily operations and community impact are expected as the kitchen opens its doors to the public."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Organizers hope the project will provide meaningful relief for individuals who are _____ with the increasing cost of living.",
+          "options": [
+            "struggle",
+            "struggling",
+            "struggled",
+            "struggles"
+          ],
+          "answer": "B",
+          "locator": "關代子句中的現在分詞用法",
+          "explanation": "空格前方的關代 who 指代先行詞 individuals，後面接現在分詞 struggling 來修飾主動進行的動作，表示「正在與……掙扎的人們」。因此應選現在分詞 struggling。"
+        },
+        {
+          "prompt": "The initiative focuses on _____ a welcoming space where vulnerable community members can access essential meals.",
+          "options": [
+            "create",
+            "created",
+            "to create",
+            "creating"
+          ],
+          "answer": "D",
+          "locator": "介系詞後方接動名詞",
+          "explanation": "片語 focus on 中的 on 是介系詞，其後方若接動詞，必須使用動名詞（V-ing）形態。因此正確答案為 creating。"
+        },
+        {
+          "prompt": "Local leaders believe this development will _____ stronger connections within the neighborhood.",
+          "options": [
+            "foster",
+            "fosters",
+            "fostering",
+            "fostered"
+          ],
+          "answer": "A",
+          "locator": "助動詞後的原形動詞",
+          "explanation": "句中 will 是助動詞，後方必須接原形動詞。選項中只有 foster 是原形動詞，故選 A。"
+        }
+      ],
+      "part6": {
+        "title": "Community Center Announcement",
+        "passage": "To all staff and volunteers, We are pleased to announce that our new community kitchen will open next month. This project aims to tackle food poverty and isolation. 【1】 We invite everyone to participate in preparing for the launch. Volunteers will assist in 【2】 essential meals and organizing community events. Please submit your availability by Friday so that we can finalize the schedule. We appreciate your continuous support and dedication to our neighborhood. 【3】 Further details regarding daily operations will be shared soon. Thank you for your hard work and commitment. 【4】 Sincerely, Community Center Management.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "However",
+              "Therefore",
+              "Instead",
+              "Otherwise"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"This project aims to tackle food poverty and isolation. 【1】 We invite everyone...\"",
+            "explanation": "前句提到專案旨在解決食物貧困與孤立問題，後句接著邀請大家參與籌備工作，前後為因果關係，因此填入表示「因此」的 Therefore 最為合適。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "prepare",
+              "prepared",
+              "preparing",
+              "preparation"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"Volunteers will assist in 【2】 essential meals...\"",
+            "explanation": "助動詞與介系詞組合 assist in 後方需要接動名詞，因此選 preparing。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "However",
+              "Instead",
+              "Furthermore",
+              "Otherwise"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"We appreciate your continuous support... 【3】 Further details regarding daily operations...\"",
+            "explanation": "此處是在補充更多資訊，表示「此外／進一步來說」，因此使用 Furthermore 最合適。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Sincerely",
+              "Suddenly",
+              "Hardly",
+              "Barely"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【4】 Sincerely, Community Center Management.\"",
+            "explanation": "信件結尾署名前通常會使用敬語 Sincerely（誠摯地），故選 A。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "What is the main purpose of the new community kitchen?",
+            "options": [
+              "To provide commercial catering services",
+              "To tackle food poverty and isolation",
+              "To sell groceries to local residents",
+              "To host private corporate parties"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"A new community kitchen has been established to tackle food poverty and isolation among residents.\"",
+            "explanation": "文章第一段明確指出，成立新的社區廚房是為了應對居民中的食物貧困與孤立問題。"
+          },
+          {
+            "prompt": "Who will benefit from the project, according to the organizers?",
+            "options": [
+              "International tourists",
+              "Corporate executives",
+              "Individuals struggling with living costs and loneliness",
+              "Professional chefs seeking employment"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"Organizers hope the project will provide meaningful relief for individuals who are struggling with the increasing cost of living and loneliness.\"",
+            "explanation": "組織者希望該專案能為那些正與不斷上漲的生活成本及孤獨感掙扎的個人提供有意義的幫助。"
+          },
+          {
+            "prompt": "What do local leaders believe the development will foster?",
+            "options": [
+              "Stronger connections within the neighborhood",
+              "Higher tax rates for local businesses",
+              "Increased traffic congestion",
+              "Lower property values"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Local leaders believe this development will foster stronger connections within the neighborhood.\"",
+            "explanation": "第三段提到，當地領導人相信這項發展將在鄰里之間建立更緊密的連結。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Government Faces First Political Wobble",
+      "summary": "根據報導，在延遲羅斯班克油田決策後，外界開始質疑政府是否具備處理艱難事務的決心。",
+      "english": [
+        "Following a notable political bounce for Burnham, observers are now asking whether the current government is experiencing its very first wobble. This question arises directly after a noticeable delay regarding the decision on the Rosebank oil field.",
+        "Such a delay has caused some commentators to wonder openly whether leaders truly possess the appetite required to tackle the most difficult and controversial matters.",
+        "As Laura Kuenssberg writes, the situation places the administration under fresh scrutiny as critics evaluate its ability to manage major policy choices."
+      ],
+      "translation": [
+        "在伯恩姆獲得顯著的政治聲望提升之後，觀察家們現在正質詢現任政府是否正在經歷第一次動搖。這個問題直接出現在關於羅斯班克油田決策的明顯延遲之後。",
+        "這樣的延遲讓一些評論員不禁公開質疑領導者是否真正具備處理最困難和最具爭議性事務所需的胃口。",
+        "正如蘿拉·庫恩斯伯格所寫，這情況讓政府行政部門面臨新的審視，批評者們正評估其管理重大政策選擇的能力。"
+      ],
+      "vocabulary": [
+        {
+          "term": "government",
+          "pos": "noun",
+          "collocations": "current government; government policy",
+          "meaning": "政府",
+          "synonyms": [
+            "administration; regime",
+            "cabinet; authority"
+          ],
+          "family": "govern; governmental",
+          "sentence": "Following a notable political bounce for Burnham, observers are now asking whether the current government is experiencing its very first wobble."
+        },
+        {
+          "term": "question",
+          "pos": "noun",
+          "collocations": "raise a question; key question",
+          "meaning": "問題；質疑",
+          "synonyms": [
+            "query; inquiry",
+            "doubt; issue"
+          ],
+          "family": "questionable; questioner",
+          "sentence": "This question arises directly after a noticeable delay regarding the decision on the Rosebank oil field."
+        },
+        {
+          "term": "delay",
+          "pos": "noun",
+          "collocations": "noticeable delay; cause a delay",
+          "meaning": "延遲；耽擱",
+          "synonyms": [
+            "postponement; deferral",
+            "lag; suspension"
+          ],
+          "family": "delayed; delaying",
+          "sentence": "This question arises directly after a noticeable delay regarding the decision on the Rosebank oil field."
+        },
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "make a decision; key decision",
+          "meaning": "決定；決策",
+          "synonyms": [
+            "resolution; choice",
+            "conclusion; ruling"
+          ],
+          "family": "decide; decisive",
+          "sentence": "This question arises directly after a noticeable delay regarding the decision on the Rosebank oil field."
+        },
+        {
+          "term": "commentator",
+          "pos": "noun",
+          "collocations": "political commentator; leading commentator",
+          "meaning": "評論員",
+          "synonyms": [
+            "analyst; pundit",
+            "observer; critic"
+          ],
+          "family": "comment; commentary",
+          "sentence": "Such a delay has caused some commentators to wonder openly whether leaders truly possess the appetite required to tackle the most difficult and controversial matters."
+        },
+        {
+          "term": "appetite",
+          "pos": "noun",
+          "collocations": "have the appetite; public appetite",
+          "meaning": "胃口；渴望；慾望",
+          "synonyms": [
+            "desire; craving",
+            "hunger; eagerness"
+          ],
+          "family": "appetizing; appetized",
+          "sentence": "Such a delay has caused some commentators to wonder openly whether leaders truly possess the appetite required to tackle the most difficult and controversial matters."
+        },
+        {
+          "term": "matter",
+          "pos": "noun",
+          "collocations": "controversial matter; important matter",
+          "meaning": "事情；事件；問題",
+          "synonyms": [
+            "issue; affair",
+            "subject; topic"
+          ],
+          "family": "mattered; mattering",
+          "sentence": "Such a delay has caused some commentators to wonder openly whether leaders truly possess the appetite required to tackle the most difficult and controversial matters."
+        },
+        {
+          "term": "situation",
+          "pos": "noun",
+          "collocations": "difficult situation; current situation",
+          "meaning": "情況；局面",
+          "synonyms": [
+            "condition; circumstance",
+            "state; plight"
+          ],
+          "family": "situational; situated",
+          "sentence": "As Laura Kuenssberg writes, the situation places the administration under fresh scrutiny as critics evaluate its ability to manage major policy choices."
+        },
+        {
+          "term": "administration",
+          "pos": "noun",
+          "collocations": "current administration; government administration",
+          "meaning": "行政部門；政府",
+          "synonyms": [
+            "government; regime",
+            "management; executive"
+          ],
+          "family": "administrate; administrative",
+          "sentence": "As Laura Kuenssberg writes, the situation places the administration under fresh scrutiny as critics evaluate its ability to manage major policy choices."
+        },
+        {
+          "term": "ability",
+          "pos": "noun",
+          "collocations": "ability to manage; proven ability",
+          "meaning": "能力",
+          "synonyms": [
+            "capability; capacity",
+            "competence; skill"
+          ],
+          "family": "able; ably",
+          "sentence": "As Laura Kuenssberg writes, the situation places the administration under fresh scrutiny as critics evaluate its ability to manage major policy choices."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Following a notable political bounce for Burnham, observers are now asking whether the current government is experiencing its very first wobble ____ the Rosebank oil field.",
+          "options": [
+            "for",
+            "regarding",
+            "until",
+            "between"
+          ],
+          "answer": "B",
+          "locator": "prepositional phrase regarding the decision",
+          "explanation": "空格處需要一個介系詞來連接「油田的決策」這個名詞片語。「regarding」意指「關於」，符合語意，用來引發相關的主題。"
+        },
+        {
+          "prompt": "Such a delay has caused some commentators to wonder openly ____ leaders truly possess the appetite required to tackle difficult matters.",
+          "options": [
+            "that",
+            "what",
+            "whether",
+            "which"
+          ],
+          "answer": "C",
+          "locator": "indirect question structure with whether",
+          "explanation": "動詞 wonder 後面接子句表示不確定的內容，應使用「whether（是否）」引導名詞子句，表達是否擁有處理艱難事務的胃口。"
+        },
+        {
+          "prompt": "As Laura Kuenssberg writes, the situation places the administration under fresh scrutiny as critics evaluate ____ ability to manage policy choices.",
+          "options": [
+            "it",
+            "its",
+            "itself",
+            "they"
+          ],
+          "answer": "B",
+          "locator": "possessive determiner its ability",
+          "explanation": "空格後接名詞 ability，因此前面需要所有格形容詞修飾。administration 為單數名詞，其所有格為 its。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Policy Decisions",
+        "passage": "To all department heads: As we navigate a period of intense public attention, we must ensure that every policy choice is handled with extreme care. 【1】 recent delays in major energy decisions have drawn media scrutiny, it is vital that our communication remains consistent. 【2】 you have any questions regarding pending projects, please contact the policy office immediately. We expect all teams to demonstrate a strong 【3】 to address difficult challenges professionally. Thank you for your continued dedication and cooperation in maintaining our 【4】 standards.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Because",
+              "Although",
+              "Unless",
+              "Until"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 recent delays in major energy decisions\"",
+            "explanation": "空格處連接因果關係的子句，意指「因為」近期的能源決策延誤引起了媒體審視，因此選 A。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "Should",
+              "Will",
+              "Do",
+              "Be"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【2】 you have any questions\"",
+            "explanation": "此為條件句的倒裝結構（省略 if），還原後為 If you have...，因此助動詞應選 Should。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "appetite",
+              "delay",
+              "bounce",
+              "wobble"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"demonstrate a strong 【3】 to address\"",
+            "explanation": "句意為展現出強烈的意願或胃口去應對困難挑戰，appetite 搭配 strong 符合商業書信慣用語。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "professional",
+              "professionally",
+              "profession",
+              "professions"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"maintaining our 【4】 standards\"",
+            "explanation": "空格修飾名詞 standards，需要形容詞，故選 professional（專業的）。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What event preceded the questions about the government's wobble?",
+            "options": [
+              "A major tax reform",
+              "A delay in the decision on the Rosebank oil field",
+              "A sudden change in leadership",
+              "An international trade agreement"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"a noticeable delay regarding the decision on the Rosebank oil field\"",
+            "explanation": "文章第一段明確指出，政府動搖的疑問是在關於羅斯班克油田決策的明顯延遲之後發生的。"
+          },
+          {
+            "prompt": "What do some commentators wonder about leaders?",
+            "options": [
+              "Whether they have the appetite to tackle difficult matters",
+              "Whether they will resign soon",
+              "Whether they support lower taxes",
+              "Whether they plan to visit oil fields"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"whether leaders truly possess the appetite required to tackle the most difficult and controversial matters\"",
+            "explanation": "第二段提到，評論員想知道領導者是否真正具備處理最艱難和最具爭議性事務所需的胃口。"
+          },
+          {
+            "prompt": "According to the text, what does Laura Kuenssberg's writing suggest about the administration?",
+            "options": [
+              "It is exempt from public criticism",
+              "It is facing fresh scrutiny regarding major policy choices",
+              "It has successfully resolved all energy issues",
+              "It is planning to announce immediate elections"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"places the administration under fresh scrutiny as critics evaluate its ability to manage major policy choices\"",
+            "explanation": "第三段指出，這種情況將政府行政部門置於新的審視之下，批評者正在評估其管理重大政策選擇的能力。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "OpenAI and Anthropic Issue Encryption Warning",
+      "summary": "OpenAI與Anthropic這兩家公司表示，他們在安全系統中發現了漏洞，並已向國家安全局（NSA）進行披露，進而促使美國發出加密警告。",
+      "english": [
+        "OpenAI and Anthropic recently stated that their discovery prompted a US encryption warning. The two firms explained that they identified weaknesses in security systems during their operations.",
+        "After discovering these potential vulnerabilities, both artificial intelligence companies promptly disclosed this critical information to the National Security Agency. Such technical findings highlight ongoing challenges within digital infrastructure.",
+        "The official warning serves as a reminder that robust defense measures remain essential for modern technology firms. Industry leaders continue to collaborate with government agencies to address emerging security threats effectively."
+      ],
+      "translation": [
+        "OpenAI與Anthropic最近表示，他們的發現促使美國發出加密警告。這兩家公司解釋說，他們在營運過程中識別出了安全系統中的弱點。",
+        "在發現這些潛在的漏洞之後，這兩家人工智慧公司立即將這些關鍵資訊披露給國家安全局。此類技術發現突顯了數位基礎設施中持續存在的挑戰。",
+        "這項官方警告提醒人們，強大的防禦措施對於現代科技公司來說依然至關重要。業界領袖持續與政府機構合作，以有效應對新興的安全威脅。"
+      ],
+      "vocabulary": [
+        {
+          "term": "discovery",
+          "pos": "noun",
+          "collocations": "recent discovery; scientific discovery",
+          "meaning": "發現",
+          "synonyms": [
+            "finding; breakthrough",
+            "exploration; detection"
+          ],
+          "family": "discover; discoverer",
+          "sentence": "OpenAI and Anthropic recently stated that their discovery prompted a US encryption warning."
+        },
+        {
+          "term": "prompted",
+          "pos": "verb",
+          "collocations": "prompted action; prompted response",
+          "meaning": "促使；激發",
+          "synonyms": [
+            "caused; triggered",
+            "motivated; stimulated"
+          ],
+          "family": "prompt; promptness",
+          "sentence": "OpenAI and Anthropic recently stated that their discovery prompted a US encryption warning."
+        },
+        {
+          "term": "warning",
+          "pos": "noun",
+          "collocations": "official warning; security warning",
+          "meaning": "警告",
+          "synonyms": [
+            "alert; notice",
+            "caution; signal"
+          ],
+          "family": "warn; warningly",
+          "sentence": "OpenAI and Anthropic recently stated that their discovery prompted a US encryption warning."
+        },
+        {
+          "term": "identified",
+          "pos": "verb",
+          "collocations": "identified weaknesses; identified problems",
+          "meaning": "識別出；確認",
+          "synonyms": [
+            "recognized; detected",
+            "pinpointed; located"
+          ],
+          "family": "identity; identification",
+          "sentence": "The two firms explained that they identified weaknesses in security systems during their operations."
+        },
+        {
+          "term": "weaknesses",
+          "pos": "noun",
+          "collocations": "security weaknesses; system weaknesses",
+          "meaning": "弱點；缺點",
+          "synonyms": [
+            "vulnerabilities; flaws",
+            "defects; shortcomings"
+          ],
+          "family": "weak; weakly",
+          "sentence": "The two firms explained that they identified weaknesses in security systems during their operations."
+        },
+        {
+          "term": "disclosed",
+          "pos": "verb",
+          "collocations": "disclosed information; publicly disclosed",
+          "meaning": "披露；透露",
+          "synonyms": [
+            "revealed; exposed",
+            "divulged; uncovered"
+          ],
+          "family": "disclosure; discloser",
+          "sentence": "After discovering these potential vulnerabilities, both artificial intelligence companies promptly disclosed this critical information to the National Security Agency."
+        },
+        {
+          "term": "challenges",
+          "pos": "noun",
+          "collocations": "ongoing challenges; major challenges",
+          "meaning": "挑戰",
+          "synonyms": [
+            "difficulties; obstacles",
+            "trials; problems"
+          ],
+          "family": "challenge; challenging",
+          "sentence": "Such technical findings highlight ongoing challenges within digital infrastructure."
+        },
+        {
+          "term": "defense",
+          "pos": "noun",
+          "collocations": "defense measures; national defense",
+          "meaning": "防禦；防衛",
+          "synonyms": [
+            "protection; security",
+            "guard; shielding"
+          ],
+          "family": "defend; defensive",
+          "sentence": "The official warning serves as a reminder that robust defense measures remain essential for modern technology firms."
+        },
+        {
+          "term": "essential",
+          "pos": "adjective",
+          "collocations": "essential for; strictly essential",
+          "meaning": "必要的；不可或缺的",
+          "synonyms": [
+            "crucial; vital",
+            "necessary; imperative"
+          ],
+          "family": "essentially; necessity",
+          "sentence": "The official warning serves as a reminder that robust defense measures remain essential for modern technology firms."
+        },
+        {
+          "term": "threats",
+          "pos": "noun",
+          "collocations": "security threats; potential threats",
+          "meaning": "威脅",
+          "synonyms": [
+            "dangers; risks",
+            "menaces; hazards"
+          ],
+          "family": "threaten; threatening",
+          "sentence": "Industry leaders continue to collaborate with government agencies to address emerging security threats effectively."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "OpenAI and Anthropic recently stated that their discovery ______ a US encryption warning.",
+          "options": [
+            "prompt",
+            "prompted",
+            "prompting",
+            "prompts"
+          ],
+          "answer": "B",
+          "locator": "Simple Past Tense Verb",
+          "explanation": "句意表示過去發生的動作，且主詞為 \"their discovery\"（單數），因此需要使用過去式動詞 \"prompted\"。"
+        },
+        {
+          "prompt": "The two firms explained that they identified weaknesses in security systems ______ their operations.",
+          "options": [
+            "during",
+            "while",
+            "for",
+            "because"
+          ],
+          "answer": "A",
+          "locator": "Preposition of Time",
+          "explanation": "空格後接名詞片語 \"their operations\"，表示在營運期間，應用介系詞 \"during\"；\"while\" 是連接詞，後需接子句。"
+        },
+        {
+          "prompt": "The official warning serves as a reminder that robust defense measures remain ______ for modern technology firms.",
+          "options": [
+            "essence",
+            "essentially",
+            "essential",
+            "essentials"
+          ],
+          "answer": "C",
+          "locator": "Adjective Complement",
+          "explanation": "系動詞 \"remain\" 後方需要形容詞作為主詞補語，選項中 \"essential\"（必要的）為形容詞，符合句型。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Security Update Announcement",
+        "passage": "To all staff members: Recent developments in the tech industry have highlighted the importance of robust cybersecurity. 【1】 OpenAI and Anthropic recently reported security weaknesses to government agencies. We must ensure our own systems remain secure. 【2】 Please review your account credentials and update your passwords immediately. Management will also conduct a training session 【3】 next week. Your cooperation is vital to maintaining our network integrity. Thank you for your continued dedication 【4】 keeping our data safe.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "Although",
+              "Specifically",
+              "Unless",
+              "Whether"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Recent developments\"槽",
+            "explanation": "空格處用來引入具體例子說明前面提到的資訊，\"Specifically\"（具體來說）最符合上下文邏輯。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "Therefore",
+              "However",
+              "Instead",
+              "Otherwise"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Please review your\"槽",
+            "explanation": "前句提及業界狀況與本公司需確保安全，因此「因此」員工應檢查帳號密碼，選 \"Therefore\"。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "scheduled",
+              "schedule",
+              "scheduling",
+              "schedule's"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"conduct a training session\"槽",
+            "explanation": "此處需要過去分詞 \"scheduled\" 作為後置定語，修飾 \"training session\"（預定於下週舉辦的培訓課程）。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "in",
+              "at",
+              "on",
+              "to"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"continued dedication\"槽",
+            "explanation": "片語 \"dedication in doing something\" 或 \"dedication to something\"，此處結合動名詞 \"keeping\"，介系詞使用 \"in\"。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "According to the passage, what did OpenAI and Anthropic identify?",
+            "options": [
+              "New financial markets",
+              "Weaknesses in security systems",
+              "Government policy changes",
+              "Digital infrastructure funding"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"identified weaknesses in security systems\"槽",
+            "explanation": "文章第一段明確指出兩家公司在安全系統中識別出了弱點（weaknesses in security systems）。"
+          },
+          {
+            "prompt": "To which organization did the two firms disclose their findings?",
+            "options": [
+              "National Security Agency",
+              "Department of Commerce",
+              "Federal Bureau of Investigation",
+              "Tech Industry Council"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"National Security Agency\"槽",
+            "explanation": "文章第二段指出，這兩家AI公司將關鍵資訊披露給了國家安全局（National Security Agency）。"
+          },
+          {
+            "prompt": "What does the official warning remind technology firms of?",
+            "options": [
+              "The need to lower operational costs",
+              "That robust defense measures remain essential",
+              "The importance of expanding overseas markets",
+              "That government funding is available"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"robust defense measures remain essential\"槽",
+            "explanation": "文章第三段提到，官方警告提醒現代科技公司強大的防禦措施依然至關重要。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-05": {
     "finance": {
       "title": "Nvidia Shares Tumble and US Markets Slide",
