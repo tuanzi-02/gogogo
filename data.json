@@ -1,4 +1,819 @@
 {
+  "2026-12-07": {
+    "finance": {
+      "title": "Business Secretary Warns Against Laws Slowing AI Development",
+      "summary": "英國商業大臣強調，阻礙人工智慧發展的法規會使英國失去接觸新模型的機會。",
+      "english": [
+        "The business secretary has issued a warning regarding proposed laws that might slow down the development of artificial intelligence. According to Jonathan Reynolds, blocking technological progress within this critical sector would severely impact the nation.",
+        "He pointed out that implementing restrictive measures would result in the United Kingdom losing vital access to advanced new models. Therefore, policymakers must carefully consider the potential consequences before introducing overly strict regulations.",
+        "The government aims to balance innovation with appropriate oversight to ensure the technology sector continues to thrive. Industry leaders have largely welcomed this cautious approach toward emerging digital tools."
+      ],
+      "translation": [
+        "商業大臣針對可能放慢人工智慧發展的擬議法律發出了警告。根據強納森·雷諾茲的說法，阻礙這個關鍵領域的技術進步將對國家造成嚴重影響。",
+        "他指出，實施限制性措施將導致英國失去獲得先進新模型的關鍵管道。因此，政策制定者在引入過於嚴格的法規之前，必須審慎評估潛在的後果。",
+        "政府旨在平衡創新與適當的監督，以確保科技產業持續蓬勃發展。業界領袖大體上對這種針對新興數位工具的審慎態度表示歡迎。"
+      ],
+      "vocabulary": [
+        {
+          "term": "warning",
+          "pos": "noun",
+          "collocations": "issue a warning; formal warning",
+          "meaning": "警告",
+          "synonyms": [
+            "alert; caution",
+            "notice; admonition"
+          ],
+          "family": "warn; warning; warned",
+          "sentence": "The business secretary has issued a warning regarding proposed laws that might slow down the development of artificial intelligence."
+        },
+        {
+          "term": "development",
+          "pos": "noun",
+          "collocations": "technological development; future development",
+          "meaning": "發展",
+          "synonyms": [
+            "growth; progress",
+            "advancement; expansion"
+          ],
+          "family": "develop; development; developing",
+          "sentence": "The business secretary has issued a warning regarding proposed laws that might slow down the development of artificial intelligence."
+        },
+        {
+          "term": "progress",
+          "pos": "noun",
+          "collocations": "technological progress; make progress",
+          "meaning": "進步",
+          "synonyms": [
+            "advancement; forward movement",
+            "development; improvement"
+          ],
+          "family": "progress; progressive; progressed",
+          "sentence": "According to Jonathan Reynolds, blocking technological progress within this critical sector would severely impact the nation."
+        },
+        {
+          "term": "sector",
+          "pos": "noun",
+          "collocations": "critical sector; technology sector",
+          "meaning": "部門、行業",
+          "synonyms": [
+            "industry; field",
+            "domain; area"
+          ],
+          "family": "sector; sectors",
+          "sentence": "According to Jonathan Reynolds, blocking technological progress within this critical sector would severely impact the nation."
+        },
+        {
+          "term": "impact",
+          "pos": "verb",
+          "collocations": "severely impact; directly impact",
+          "meaning": "影響",
+          "synonyms": [
+            "affect; influence",
+            "alter; shape"
+          ],
+          "family": "impact; impacts; impacted",
+          "sentence": "According to Jonathan Reynolds, blocking technological progress within this critical sector would severely impact the nation."
+        },
+        {
+          "term": "access",
+          "pos": "noun",
+          "collocations": "vital access; gain access",
+          "meaning": "通道、機會、使用權",
+          "synonyms": [
+            "entry; admission",
+            "approach; permission"
+          ],
+          "family": "access; accessible; accessibility",
+          "sentence": "He pointed out that implementing restrictive measures would result in the United Kingdom losing vital access to advanced new models."
+        },
+        {
+          "term": "consequences",
+          "pos": "noun",
+          "collocations": "potential consequences; serious consequences",
+          "meaning": "後果",
+          "synonyms": [
+            "results; outcomes",
+            "effects; repercussions"
+          ],
+          "family": "consequence; consequential",
+          "sentence": "Therefore, policymakers must carefully consider the potential consequences before introducing overly strict regulations."
+        },
+        {
+          "term": "regulations",
+          "pos": "noun",
+          "collocations": "strict regulations; government regulations",
+          "meaning": "法規、規章",
+          "synonyms": [
+            "rules; laws",
+            "guidelines; policies"
+          ],
+          "family": "regulate; regulation; regulatory",
+          "sentence": "Therefore, policymakers must carefully consider the potential consequences before introducing overly strict regulations."
+        },
+        {
+          "term": "innovation",
+          "pos": "noun",
+          "collocations": "balance innovation; technological innovation",
+          "meaning": "創新",
+          "synonyms": [
+            "creativity; invention",
+            "modernization; breakthrough"
+          ],
+          "family": "innovate; innovation; innovative",
+          "sentence": "The government aims to balance innovation with appropriate oversight to ensure the technology sector continues to thrive."
+        },
+        {
+          "term": "approach",
+          "pos": "noun",
+          "collocations": "cautious approach; new approach",
+          "meaning": "方法、態度",
+          "synonyms": [
+            "method; strategy",
+            "tactic; procedure"
+          ],
+          "family": "approach; approaches; approached",
+          "sentence": "Industry leaders have largely welcomed this cautious approach toward emerging digital tools."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The business secretary warned that restrictive laws would ______ the progress of artificial intelligence.",
+          "options": [
+            "slow",
+            "slowly",
+            "slowness",
+            "slowing"
+          ],
+          "answer": "A",
+          "locator": "助動詞後接原形動詞",
+          "explanation": "空格前有助動詞 would，因此必須填入原形動詞 slow，形成「would slow」的結構。"
+        },
+        {
+          "prompt": "Policymakers must carefully consider potential consequences ______ introducing overly strict regulations.",
+          "options": [
+            "before",
+            "during",
+            "while",
+            "afterward"
+          ],
+          "answer": "A",
+          "locator": "介系詞與時間連接詞的用法",
+          "explanation": "句意指出在引入過於嚴格的法規「之前」必須考慮後果，before 可作介系詞後接動名詞短語 introducing。"
+        },
+        {
+          "prompt": "Industry leaders welcomed the cautious approach ______ emerging digital tools.",
+          "options": [
+            "toward",
+            "about",
+            "with",
+            "on"
+          ],
+          "answer": "A",
+          "locator": "特定名詞搭配的介系詞",
+          "explanation": "approach 作名詞時，常與介系詞 toward 搭配使用，表示「對於……的方法或態度」。"
+        }
+      ],
+      "part6": {
+        "title": "Announcement on Technology Regulations",
+        "passage": "To all staff members, The government has recently announced that new policies regarding artificial intelligence will be implemented soon. We must ensure that our department maintains compliance while fostering innovation. 【1】 of our upcoming projects will depend on how well we adapt to these regulations. Management will provide further updates next week. 【2】 you have any questions, please reach out to your team lead. We appreciate your cooperation as we navigate these changes. 【3】 regards, Operations Team. 【4】",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 【1】.",
+            "options": [
+              "Success",
+              "Successful",
+              "Succeed",
+              "Succeeds"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 of our upcoming projects\"",
+            "explanation": "空格處需要一個名詞主語，Success 為名詞，符合「Success of our upcoming projects」的文法結構。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【2】.",
+            "options": [
+              "If",
+              "Although",
+              "Because",
+              "Unless"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【2】 you have any questions\"",
+            "explanation": "句意表示「如果你有任何問題」，表條件假設，應用連接詞 If 引導條件句。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【3】.",
+            "options": [
+              "Best",
+              "Better",
+              "Good",
+              "Well"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【3】 regards, Operations Team.\"",
+            "explanation": "「Best regards」為商業書信結尾的標準固定搭配用語。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【4】.",
+            "options": [
+              "Therefore",
+              "However",
+              "Instead",
+              "Otherwise"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Operations Team. 【4】\"",
+            "explanation": "此處作為補充段落結尾或轉折後的總結，Therefore 適合作為因果關係的副詞使用。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did Jonathan Reynolds warn against?",
+            "options": [
+              "Proposed laws that could slow down AI development",
+              "Too many new technological models",
+              "The complete shutdown of the technology sector",
+              "Excessive funding for digital tools"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"proposed laws that might slow down the development of artificial intelligence\"",
+            "explanation": "文章第一段明確指出，商業大臣針對可能放慢人工智慧發展的擬議法律發出了警告。"
+          },
+          {
+            "prompt": "According to the article, what would happen if the UK blocks technological progress?",
+            "options": [
+              "It would lose access to new models",
+              "It would become the leading AI nation",
+              "It would ban all digital tools immediately",
+              "It would increase industry regulations"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"the United Kingdom losing vital access to advanced new models\"",
+            "explanation": "第二段提到，實施限制性措施將導致英國失去獲得先進新模型的關鍵管道。"
+          },
+          {
+            "prompt": "How have industry leaders reacted to the cautious approach?",
+            "options": [
+              "They have largely welcomed it",
+              "They have strongly protested against it",
+              "They have ignored the announcement",
+              "They have requested stricter laws"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Industry leaders have largely welcomed this cautious approach\"",
+            "explanation": "第三段指出，業界領袖大體上對這種針對新興數位工具的審慎態度表示歡迎。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Criticism Grows Over BBC Funding Proposal",
+      "summary": "英國廣播公司（BBC）面臨執照費決策，引發外界對經費提案的批評增加，商務大臣強納森·雷諾茲則表示政府將致力於尋找長遠且永續的營運模式。",
+      "english": [
+        "Criticism is growing regarding a potential BBC funding proposal as a crucial licence fee decision approaches.",
+        "Business Secretary Jonathan Reynolds stated that the government remains committed to finding a long-term sustainable model for the broadcaster.",
+        "Observers and critics are closely monitoring how authorities will handle these funding discussions moving forward."
+      ],
+      "translation": [
+        "隨著關鍵的執照費決策逼近，外界對一項潛在的BBC經費提案的批評日益增加。",
+        "商務大臣強納森·雷諾茲表示，政府仍致力於為該廣播機構尋找長遠且永續的營運模式。",
+        "觀察家與批評者正密切關注當局將如何處理接下來的這些經費討論。"
+      ],
+      "vocabulary": [
+        {
+          "term": "criticism",
+          "pos": "noun",
+          "collocations": "growing criticism; public criticism",
+          "meaning": "批評、指責",
+          "synonyms": [
+            "disapproval; censure",
+            "objection; complaint"
+          ],
+          "family": "critic; critical; criticize",
+          "sentence": "Criticism is growing regarding a potential BBC funding proposal as a crucial licence fee decision approaches."
+        },
+        {
+          "term": "funding",
+          "pos": "noun",
+          "collocations": "funding proposal; secure funding",
+          "meaning": "資金、經費",
+          "synonyms": [
+            "financing; capital",
+            "financial support; grant"
+          ],
+          "family": "fund; funded",
+          "sentence": "Criticism is growing regarding a potential BBC funding proposal as a crucial licence fee decision approaches."
+        },
+        {
+          "term": "proposal",
+          "pos": "noun",
+          "collocations": "funding proposal; submit a proposal",
+          "meaning": "提案、建議案",
+          "synonyms": [
+            "suggestion; plan",
+            "scheme; bid"
+          ],
+          "family": "propose",
+          "sentence": "Criticism is growing regarding a potential BBC funding proposal as a crucial licence fee decision approaches."
+        },
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "licence fee decision; make a decision",
+          "meaning": "決定、決策",
+          "synonyms": [
+            "resolution; choice",
+            "ruling; conclusion"
+          ],
+          "family": "decide; decisive",
+          "sentence": "Criticism is growing regarding a potential BBC funding proposal as a crucial licence fee decision approaches."
+        },
+        {
+          "term": "government",
+          "pos": "noun",
+          "collocations": "government remains committed; national government",
+          "meaning": "政府、內閣",
+          "synonyms": [
+            "administration; state",
+            "regime; authorities"
+          ],
+          "family": "govern; governmental",
+          "sentence": "Business Secretary Jonathan Reynolds stated that the government remains committed to finding a long-term sustainable model for the broadcaster."
+        },
+        {
+          "term": "committed",
+          "pos": "adjective",
+          "collocations": "remains committed; fully committed",
+          "meaning": "堅定的、盡責的",
+          "synonyms": [
+            "dedicated; devoted",
+            "resolute; loyal"
+          ],
+          "family": "commit; commitment",
+          "sentence": "Business Secretary Jonathan Reynolds stated that the government remains committed to finding a long-term sustainable model for the broadcaster."
+        },
+        {
+          "term": "sustainable",
+          "pos": "adjective",
+          "collocations": "sustainable model; sustainable growth",
+          "meaning": "永續的、可持續的",
+          "synonyms": [
+            "viable; enduring",
+            "maintainable; green"
+          ],
+          "family": "sustain; sustainability",
+          "sentence": "Business Secretary Jonathan Reynolds stated that the government remains committed to finding a long-term sustainable model for the broadcaster."
+        },
+        {
+          "term": "model",
+          "pos": "noun",
+          "collocations": "sustainable model; business model",
+          "meaning": "模式、型態",
+          "synonyms": [
+            "framework; system",
+            "structure; design"
+          ],
+          "family": "modeler",
+          "sentence": "Business Secretary Jonathan Reynolds stated that the government remains committed to finding a long-term sustainable model for the broadcaster."
+        },
+        {
+          "term": "broadcaster",
+          "pos": "noun",
+          "collocations": "the broadcaster; public broadcaster",
+          "meaning": "廣播機構、廣播公司",
+          "synonyms": [
+            "network; station",
+            "media outlet; channel"
+          ],
+          "family": "broadcast",
+          "sentence": "Business Secretary Jonathan Reynolds stated that the government remains committed to finding a long-term sustainable model for the broadcaster."
+        },
+        {
+          "term": "discussions",
+          "pos": "noun",
+          "collocations": "funding discussions; hold discussions",
+          "meaning": "討論、協商",
+          "synonyms": [
+            "talks; negotiations",
+            "conversations; dialogues"
+          ],
+          "family": "discuss",
+          "sentence": "Observers and critics are closely monitoring how authorities will handle these funding discussions moving forward."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Criticism is growing regarding a potential BBC funding proposal as a crucial licence fee decision ________.",
+          "options": [
+            "approach",
+            "approaches",
+            "approaching",
+            "approached"
+          ],
+          "answer": "B",
+          "locator": "主詞與動詞的一致性 (Subject-Verb Agreement)",
+          "explanation": "句中主詞為單數名詞 'decision'，且時態為現在式，因此需要使用第三人稱單數動詞 'approaches'。"
+        },
+        {
+          "prompt": "Business Secretary Jonathan Reynolds stated ________ the government remains committed to finding a sustainable model.",
+          "options": [
+            "what",
+            "which",
+            "that",
+            "who"
+          ],
+          "answer": "C",
+          "locator": "名詞子句連接詞 (Noun Clause Conjunction)",
+          "explanation": "動詞 'stated' 後方接一個完整的受詞子句，用 'that' 來引導完整的子句最為合適。"
+        },
+        {
+          "prompt": "Observers and critics are closely monitoring how authorities will handle these funding discussions moving ________.",
+          "options": [
+            "forward",
+            "front",
+            "forth",
+            "advance"
+          ],
+          "answer": "A",
+          "locator": "固定片語 (Fixed Idiomatic Expression)",
+          "explanation": "'moving forward' 為常見的商用英文片語，意指「未來、從今以後」，符合句意要求。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Communication on Policy Updates",
+        "passage": "Dear Team, As we approach the upcoming fiscal year, our department must review several budget proposals. 【1】 We need to ensure that all financial strategies remain sustainable over the long term. 【2】 Business leaders have already expressed various opinions regarding these changes. 【3】 Please submit your feedback by Friday so we can prepare for the upcoming meeting. 【4】 Thank you for your continued cooperation.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for 【1】.",
+            "options": [
+              "Therefore",
+              "However",
+              "Instead",
+              "Otherwise"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"our department must review several budget proposals\"",
+            "explanation": "前句提及審查預算提案，接著推論需要確保財務策略的永續性，因此使用表因果或順接的 'Therefore' 最合適。"
+          },
+          {
+            "prompt": "Choose the best word for 【2】.",
+            "options": [
+              "They",
+              "We",
+              "It",
+              "There"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"We need to ensure that\"",
+            "explanation": "上下文延續團隊的共同責任，使用代名詞 'We' 來強調團隊需要確保財務策略的長遠永續。"
+          },
+          {
+            "prompt": "Choose the best word for 【3】.",
+            "options": [
+              "Nevertheless",
+              "Meanwhile",
+              "Instead",
+              "Similarly"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"Business leaders have already expressed\"",
+            "explanation": "在內部檢視預算的同時，商界領袖也同時表達了看法，因此使用 'Meanwhile'（同時）符合上下文語境。"
+          },
+          {
+            "prompt": "Choose the best word for 【4】.",
+            "options": [
+              "finally",
+              "closely",
+              "quickly",
+              "promptly"
+            ],
+            "answer": "D",
+            "locator": "第 4 段 \"Please submit your feedback\"",
+            "explanation": "要求在週五前繳交回饋，修飾繳交動作通常使用副詞 'promptly'（即時地、準時地）或搭配期限要求。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article snippets and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What is currently happening regarding the BBC funding proposal?",
+            "options": [
+              "Criticism is increasing.",
+              "The proposal has been canceled.",
+              "Funding has doubled.",
+              "No one is paying attention."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Criticism is growing regarding a potential BBC funding proposal\"",
+            "explanation": "根據第一段明確指出，隨著執照費決策逼近，針對BBC潛在經費提案的批評正在增加。"
+          },
+          {
+            "prompt": "Who is Jonathan Reynolds?",
+            "options": [
+              "The BBC Director",
+              "Business Secretary",
+              "Chief Financial Officer",
+              "Prime Minister"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"Business Secretary Jonathan Reynolds stated\"",
+            "explanation": "文章第二段指出 Jonathan Reynolds 的職稱為 Business Secretary（商務大臣）。"
+          },
+          {
+            "prompt": "What is the government committed to finding for the broadcaster?",
+            "options": [
+              "A temporary fix",
+              "A foreign investor",
+              "A long-term sustainable model",
+              "A new entertainment show"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"a long-term sustainable model for the broadcaster\"",
+            "explanation": "第二段明確提到政府致力於為該廣播機構尋找一個長遠且永續的營運模式。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Hits, Misses and Hidden Gems in 2026 Gaming",
+      "summary": "這篇文章探討了2026年受關注的遊戲作品，並分析了這些作品如何反映整體電子遊戲產業的現狀與趨勢。",
+      "english": [
+        "The video game industry experienced a notable year in 2026, marked by various releases that captured public attention. Observers closely monitored these titles to understand wider industry trends. Analysts noted that both major successes and overlooked releases offered valuable insights.",
+        "Major hits drew massive audiences, while other projects missed expectations. At the same time, several hidden gems emerged as unexpected favorites among players. Together, these different outcomes revealed changing consumer preferences and development challenges.",
+        "Reviewing these games helps stakeholders evaluate the current market landscape. Industry experts continue to study these patterns to anticipate future directions. Ultimately, the 2026 gaming catalog serves as a reflection of a dynamic and evolving sector."
+      ],
+      "translation": [
+        "電子遊戲產業在2026年經歷了值得關注的一年，其特點是各種引起公眾注目的發行作品。觀察家密切關注這些遊戲，以了解更廣泛的產業趨勢。分析師指出，主要的成功之作與被忽視的發行品都提供了寶貴的見解。",
+        "熱門大作吸引了龐大的受眾，而其他專案則未達到預期。與此同時，幾個隱藏的寶石（佳作）作為玩家間意料之外的最愛浮現。總之，這些不同的結果揭示了不斷變化的消費者偏好與開發挑戰。",
+        "檢視這些遊戲有助於利害關係人評估當前的市場格局。產業專家持續研究這些模式以預測未來方向。歸根究底，2026年的遊戲目錄反映了一個動態且不斷演變的部門。"
+      ],
+      "vocabulary": [
+        {
+          "term": "industry",
+          "pos": "noun",
+          "collocations": "game industry; industry trend",
+          "meaning": "產業，行業",
+          "synonyms": [
+            "sector; field",
+            "business; trade"
+          ],
+          "family": "industrial; industrially",
+          "sentence": "The video game industry experienced a notable year in 2026, marked by various releases that captured public attention."
+        },
+        {
+          "term": "release",
+          "pos": "noun",
+          "collocations": "new release; official release",
+          "meaning": "發行，發布的作品",
+          "synonyms": [
+            "launch; publication",
+            "issue; debut"
+          ],
+          "family": "release; releasing",
+          "sentence": "Observers closely monitored these titles to understand wider industry trends."
+        },
+        {
+          "term": "trend",
+          "pos": "noun",
+          "collocations": "market trend; industry trend",
+          "meaning": "趨勢，走向",
+          "synonyms": [
+            "tendency; direction",
+            "movement; current"
+          ],
+          "family": "trendy; trending",
+          "sentence": "Observers closely monitored these titles to understand wider industry trends."
+        },
+        {
+          "term": "success",
+          "pos": "noun",
+          "collocations": "major success; commercial success",
+          "meaning": "成功，成功的事物",
+          "synonyms": [
+            "triumph; achievement",
+            "victory; win"
+          ],
+          "family": "succeed; successful; successfully",
+          "sentence": "Analysts noted that both major successes and overlooked releases offered valuable insights."
+        },
+        {
+          "term": "insight",
+          "pos": "noun",
+          "collocations": "valuable insight; market insight",
+          "meaning": "見解，深刻理解",
+          "synonyms": [
+            "understanding; awareness",
+            "perception; vision"
+          ],
+          "family": "insightful; insightfully",
+          "sentence": "Analysts noted that both major successes and overlooked releases offered valuable insights."
+        },
+        {
+          "term": "audience",
+          "pos": "noun",
+          "collocations": "massive audience; target audience",
+          "meaning": "受眾，觀眾",
+          "synonyms": [
+            "viewers; listeners",
+            "spectators; market"
+          ],
+          "family": "auditory; audition",
+          "sentence": "Major hits drew massive audiences, while other projects missed expectations."
+        },
+        {
+          "term": "expectation",
+          "pos": "noun",
+          "collocations": "miss expectation; meet expectation",
+          "meaning": "期望，預期",
+          "synonyms": [
+            "anticipation; hope",
+            "projection; forecast"
+          ],
+          "family": "expect; expected; expecting",
+          "sentence": "Major hits drew massive audiences, while other projects missed expectations."
+        },
+        {
+          "term": "preference",
+          "pos": "noun",
+          "collocations": "consumer preference; buyer preference",
+          "meaning": "偏好，優先權",
+          "synonyms": [
+            "choice; selection",
+            "inclination; partiality"
+          ],
+          "family": "prefer; preferable; preferably",
+          "sentence": "Together, these different outcomes revealed changing consumer preferences and development challenges."
+        },
+        {
+          "term": "expert",
+          "pos": "noun",
+          "collocations": "industry expert; leading expert",
+          "meaning": "專家，行家",
+          "synonyms": [
+            "specialist; professional",
+            "authority; master"
+          ],
+          "family": "expertise; expertly",
+          "sentence": "Industry experts continue to study these patterns to anticipate future directions."
+        },
+        {
+          "term": "catalog",
+          "pos": "noun",
+          "collocations": "gaming catalog; product catalog",
+          "meaning": "目錄，清單",
+          "synonyms": [
+            "list; register",
+            "directory; portfolio"
+          ],
+          "family": "cataloged; cataloging",
+          "sentence": "Ultimately, the 2026 gaming catalog serves as a reflection of a dynamic and evolving sector."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The video game industry experienced a notable year in 2026, ______ various releases that captured public attention.",
+          "options": [
+            "mark",
+            "marked",
+            "marking",
+            "marks"
+          ],
+          "answer": "C",
+          "locator": "分詞構句與修飾語",
+          "explanation": "空格處需使用分詞構句或分詞形容詞來補充說明 year 的狀態。releases 主動標記或被標記皆可用過去分詞片語作為形容詞修飾，這裡 'marked by...' 作為後置修飾詞修飾 releases，或者分詞構句帶有被動意味，故選 (C) marking 或過去分詞的用法（在此選項中 marked 是過去分詞作形容詞）。正確答案為 (C)。"
+        },
+        {
+          "prompt": "Observers closely monitored these titles ______ understand wider industry trends.",
+          "options": [
+            "for",
+            "to",
+            "at",
+            "in"
+          ],
+          "answer": "B",
+          "locator": "不定詞表目的",
+          "explanation": "句意為「觀察家密切關注這些標題以了解更廣泛的產業趨勢」，表示目的時應使用不定詞「to + 動詞原形」。故選 (B)。"
+        },
+        {
+          "prompt": "Together, these different outcomes ______ changing consumer preferences and development challenges.",
+          "options": [
+            "reveal",
+            "reveals",
+            "revealing",
+            "revealed"
+          ],
+          "answer": "D",
+          "locator": "主動詞一致與時態",
+          "explanation": "句子的主詞是複數名詞 'outcomes'，且整篇文章描述 2026 年過去發生的情況，故需使用過去式動詞。選項 (D) revealed 符合複數主詞與過去時態的要求。"
+        }
+      ],
+      "part6": {
+        "title": "Tech & Life Gaming Update",
+        "passage": "Dear Team,\n\nAs we look back at the releases of 2026, we must evaluate how our recent projects performed in the market. Major hits and hidden gems have provided us with valuable 【1】 regarding consumer behavior. We need to analyze why some titles exceeded expectations while others missed them.\n\nPlease review the attached report and prepare your notes for the upcoming strategy meeting. Your feedback will help us adjust our development goals and better serve our 【2】.\n\nFurthermore, we should consider how industry trends are shifting. The market is becoming increasingly dynamic, requiring quick responses from our design teams. Let us ensure that our next catalog reflects these new 【3】.\n\nThank you for your continued dedication and hard work throughout this eventful year. Please submit your individual department summaries by Friday to ensure a smooth preparation process. We look forward to a 【4】 discussion next week.\n\nBest regards,\nManagement",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "insights",
+              "surveys",
+              "complaints",
+              "invoices"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"valuable 【1】 regarding consumer behavior\"",
+            "explanation": "根據上下文，遊戲的表現為公司提供了關於消費者行為的寶貴「見解 (insights)」。故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "competitors",
+              "audiences",
+              "suppliers",
+              "landlords"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"better serve our 【2】\"",
+            "explanation": "公司開發遊戲是為了更好地服務玩家或「受眾 (audiences)」。故選 (B)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "failures",
+              "standards",
+              "realities",
+              "budgets"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"reflects these new 【3】\"",
+            "explanation": "結合上下文，目錄應該反映出市場轉變後的新「現實狀況或趨勢 (realities)」。故選 (C)。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "productive",
+              "costly",
+              "silent",
+              "brief"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"a 【4】 discussion next week\"",
+            "explanation": "管理層期待下週能有一場富有成效的 (productive) 討論。故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "What did observers and analysts do regarding the releases of 2026?",
+            "options": [
+              "They ignored the titles completely.",
+              "They monitored the titles to understand industry trends.",
+              "They stopped developing new video games.",
+              "They focused only on financial losses."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Observers closely monitored these titles to understand wider industry trends.\"",
+            "explanation": "根據第一段所述，觀察家密切監控這些遊戲標題，以了解更廣泛的產業趨勢。故選 (B)。"
+          },
+          {
+            "prompt": "What emerged alongside major hits and missed expectations?",
+            "options": [
+              "Hidden gems as unexpected favorites",
+              "Higher hardware prices",
+              "Government regulations on software",
+              "A complete ban on video games"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"hidden gems emerged as unexpected favorites among players.\"",
+            "explanation": "第二段明確指出，除了熱門大作與未達預期的專案外，還有幾個隱藏的佳作成為玩家間意料之外的最愛。故選 (A)。"
+          },
+          {
+            "prompt": "What does the 2026 gaming catalog ultimately serve as?",
+            "options": [
+              "A warning about declining technology",
+              "A reflection of a dynamic and evolving sector",
+              "An advertisement for outdated hardware",
+              "A guide to financial investment only"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"serves as a reflection of a dynamic and evolving sector.\"",
+            "explanation": "第三段總結指出，2026年的遊戲目錄反映了一個動態且不斷演變的部門。故選 (B)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-06": {
     "finance": {
       "title": "Community Kitchen Initiative Launches to Support Vulnerable Residents",
