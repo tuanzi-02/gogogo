@@ -1,4 +1,819 @@
 {
+  "2026-12-08": {
+    "finance": {
+      "title": "Nvidia Legal Officer Testifies Regarding Executive Matters",
+      "summary": "Nvidia 首席法務長 Tim Teter 就執行長黃仁勳（Jensen Huang）的個人醜聞事件，於國會接受聽證會質詢，並表示得知該事件的感受「並不好」。",
+      "english": [
+        "A top lawyer for Nvidia recently testified before Congress about a personal affair involving Chief Executive Officer Jensen Huang. Tim Teter, who serves as the company's chief legal officer, answered questions from lawmakers regarding how the situation was managed internally. During the hearing, he stated that finding out about the matter was not good, acknowledging the stress it placed on the organization.",
+        "Corporate governance experts note that personal matters involving senior executives can quickly create legal and financial risks for publicly traded firms. Lawmakers questioned whether the semiconductor giant responded appropriately when the issue first came to light. The inquiry focused on whether board members were informed promptly and whether proper reporting procedures were followed by executive management.",
+        "Investors often monitor legal hearings closely because sudden leadership disruptions can impact stock performance and corporate reputation. Although the company continues to maintain a strong market position, regulatory scrutiny remains high. Legal representatives emphasized that the firm is committed to transparency and compliance as congressional committee members complete their review of the findings."
+      ],
+      "translation": [
+        "Nvidia 的一名頂級律師最近就涉及執行長黃仁勳（Jensen Huang）的個人醜聞案在國會出庭作證。擔任該公司首席法務長的 Tim Teter 回答了立法者的提問，說明內部如何處理此狀況。在聽證會期間，他表示得知此事「並不好」，並承認這給公司組織帶來了壓力。",
+        "公司治理專家指出，涉及高階主管的個人事件可能會迅速為上市公司帶來法律和財務風險。國會議員質問這家半導體巨擘在問題首次浮出水面時是否採取了適當的應對措施。調查重點在於董事會成員是否及時收到通報，以及管理高層是否遵循了適當的報告程序。",
+        "投資人通常會密切關注法律聽證會，因為突如其來的領導層變動可能會影響股票表現和企業聲譽。儘管該公司繼續維持強勁的市場地位，監管機構的審查依然嚴格。法律代表強調，隨著國會委員會成員完成對調查結果的審查，該公司將致力於保持透明度與合規性。"
+      ],
+      "vocabulary": [
+        {
+          "term": "testified",
+          "pos": "verb",
+          "collocations": "testified before Congress; testified under oath",
+          "meaning": "作證",
+          "synonyms": [
+            "gave evidence; gave testimony",
+            "swore under oath; affirmed"
+          ],
+          "family": "testify; testimony; testimonial",
+          "sentence": "A top lawyer for Nvidia recently testified before Congress about a personal affair involving Chief Executive Officer Jensen Huang."
+        },
+        {
+          "term": "lawmakers",
+          "pos": "noun",
+          "collocations": "questioned by lawmakers; influential lawmakers",
+          "meaning": "立法者，國會議員",
+          "synonyms": [
+            "legislators; parliamentarians",
+            "representatives; policy makers"
+          ],
+          "family": "lawmaker; lawmaking",
+          "sentence": "Tim Teter, who serves as the company's chief legal officer, answered questions from lawmakers regarding how the situation was managed internally."
+        },
+        {
+          "term": "hearing",
+          "pos": "noun",
+          "collocations": "congressional hearing; during the hearing",
+          "meaning": "聽證會",
+          "synonyms": [
+            "official inquiry; formal proceeding",
+            "investigative session; tribunal"
+          ],
+          "family": "hear; hearing",
+          "sentence": "During the hearing, he stated that finding out about the matter was not good, acknowledging the stress it placed on the organization."
+        },
+        {
+          "term": "governance",
+          "pos": "noun",
+          "collocations": "corporate governance; governance framework",
+          "meaning": "治理，管理",
+          "synonyms": [
+            "administration; management",
+            "oversight; direction"
+          ],
+          "family": "govern; governor; governmental",
+          "sentence": "Corporate governance experts note that personal matters involving senior executives can quickly create legal and financial risks for publicly traded firms."
+        },
+        {
+          "term": "inquiry",
+          "pos": "noun",
+          "collocations": "focused on the inquiry; official inquiry",
+          "meaning": "調查，質詢",
+          "synonyms": [
+            "investigation; examination",
+            "probe; scrutiny"
+          ],
+          "family": "inquire; inquiring; inquiringly",
+          "sentence": "The inquiry focused on whether board members were informed promptly and whether proper reporting procedures were followed by executive management."
+        },
+        {
+          "term": "procedures",
+          "pos": "noun",
+          "collocations": "reporting procedures; standard procedures",
+          "meaning": "程序，步驟",
+          "synonyms": [
+            "protocols; guidelines",
+            "processes; rules"
+          ],
+          "family": "proceed; procedural; procedurally",
+          "sentence": "The inquiry focused on whether board members were informed promptly and whether proper reporting procedures were followed by executive management."
+        },
+        {
+          "term": "disruptions",
+          "pos": "noun",
+          "collocations": "leadership disruptions; market disruptions",
+          "meaning": "動盪，中斷",
+          "synonyms": [
+            "disturbances; interruptions",
+            "upheavals; dislocations"
+          ],
+          "family": "disrupt; disruptive; disruption",
+          "sentence": "Investors often monitor legal hearings closely because sudden leadership disruptions can impact stock performance and corporate reputation."
+        },
+        {
+          "term": "scrutiny",
+          "pos": "noun",
+          "collocations": "regulatory scrutiny; under close scrutiny",
+          "meaning": "審查，監視",
+          "synonyms": [
+            "inspection; examination",
+            "analysis; oversight"
+          ],
+          "family": "scrutinize; scrutinizing",
+          "sentence": "Although the company continues to maintain a strong market position, regulatory scrutiny remains high."
+        },
+        {
+          "term": "transparency",
+          "pos": "noun",
+          "collocations": "committed to transparency; full transparency",
+          "meaning": "透明度",
+          "synonyms": [
+            "openness; clarity",
+            "candor; directness"
+          ],
+          "family": "transparent; transparently",
+          "sentence": "Legal representatives emphasized that the firm is committed to transparency and compliance as congressional committee members complete their review of the findings."
+        },
+        {
+          "term": "compliance",
+          "pos": "noun",
+          "collocations": "regulatory compliance; ensure compliance",
+          "meaning": "合規，順從",
+          "synonyms": [
+            "adherence; conformity",
+            "observance; obedience"
+          ],
+          "family": "comply; compliant; compliantly",
+          "sentence": "Legal representatives emphasized that the firm is committed to transparency and compliance as congressional committee members complete their review of the findings."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The corporate legal team insisted that all documents related to the inquiry _______ to the oversight committee by Friday.",
+          "options": [
+            "be submitted",
+            "submitting",
+            "submitted",
+            "were submit"
+          ],
+          "answer": "A",
+          "locator": "Subjunctive mood following the demand verb 'insisted that'",
+          "explanation": "動詞 insist 表示「堅持要求」，後接的答案子句須使用虛擬語氣，保留原形動詞（(should) + be submitted）。故正確答案為 (A)。"
+        },
+        {
+          "prompt": "Because the chief executive's statement was rather ambiguous, board members were _______ about the potential legal implications.",
+          "options": [
+            "uncertain",
+            "uncertainty",
+            "uncertainly",
+            "uncertainness"
+          ],
+          "answer": "A",
+          "locator": "Predicate adjective following the linking verb 'were'",
+          "explanation": "在連繫動詞 were 之後，需要形容詞作補語說明主詞的狀態。 (A) uncertain（不確定的）為形容詞，符合句意與語法。"
+        },
+        {
+          "prompt": "Mr. Teter completed his testimony before Congress, _______ the importance of maintaining strict ethical standards.",
+          "options": [
+            "emphasized",
+            "emphasizing",
+            "emphasize",
+            "emphasizer"
+          ],
+          "answer": "B",
+          "locator": "Participle phrase expressing an accompanying action",
+          "explanation": "主要句構完整，此處使用分詞片語修飾前句主詞 Mr. Teter 所作出的主動動作，故選現在分詞 (B) emphasizing。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Communication Regarding Executive Oversight",
+        "passage": "To All Department Heads,\n\nIn light of recent news coverage concerning high-level administrative reviews, we are writing to clarify our company's position on executive standards. Our legal division has completed a thorough evaluation of our current policies. We wish to reassure all employees that our organization remains fully committed to ethical conduct and corporate governance 【1】.\n\nMoving forward, all compliance officers will be required to attend an updated training seminar next month. This session will outline new guidelines regarding disclosure 【2】 and board reporting. Management believes that clear protocols are essential to protect our firm's market integrity. 【3】.\n\nWe encourage team leaders to address any questions from external partners with discretion. If you receive press inquiries, please direct them immediately to the public relations team 【4】.\n\nThank you for your continued dedication.\n\nSincerely,\nOffice of General Counsel",
+        "questions": [
+          {
+            "prompt": "Select the best phrase to complete blank 【1】.",
+            "options": [
+              "at all levels",
+              "without any cost",
+              "for past records",
+              "in former years"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"ethical conduct and corporate governance 【1】\"",
+            "explanation": "語境表達公司在「各個層級」都致力於道德行為與公司治理，(A) at all levels（在所有層級）最符合上下文文意。"
+          },
+          {
+            "prompt": "Select the best phrase to complete blank 【2】.",
+            "options": [
+              "procedures",
+              "products",
+              "shipments",
+              "discounts"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"guidelines regarding disclosure 【2】\"",
+            "explanation": "此處指資訊揭露的「程序/流程」，與 context 中的合規政策相符，故選 (A) procedures。"
+          },
+          {
+            "prompt": "Select the best sentence to complete blank 【3】.",
+            "options": [
+              "Additional details on the schedule will be distributed shortly.",
+              "We have canceled all upcoming product launches this season.",
+              "Our headquarters will be relocated to a foreign city next week.",
+              "Lawmakers have refused to inspect any business operations."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"This session will outline new guidelines... 【3】\"",
+            "explanation": "前文提及下個月將舉辦培訓研討會，接續說明「訓練時程的詳細資訊很快就會發放」最具邏輯性，故選 (A)。"
+          },
+          {
+            "prompt": "Select the best phrase to complete blank 【4】.",
+            "options": [
+              "without delay",
+              "by accident",
+              "on purpose",
+              "out of order"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"direct them immediately to the public relations team 【4】\"",
+            "explanation": "媒體詢問應「毫不延誤地」轉交公關團隊，(A) without delay（毫不延誤）搭配前面的 immediately 能更加強調及時處理。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the three-paragraph English news article provided above.",
+        "questions": [
+          {
+            "prompt": "Why did Tim Teter appear before Congress recently?",
+            "options": [
+              "To testify about a personal affair involving CEO Jensen Huang",
+              "To negotiate a new semiconductor supply agreement",
+              "To announce his resignation from Nvidia's legal department",
+              "To present quarterly financial results to board members"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"testified before Congress about a personal affair involving Chief Executive Officer Jensen Huang\"",
+            "explanation": "文章第一段明確指出 Tim Teter 前往國會作證，是為了回應涉及執行長黃仁勳的個人醜聞事件，故選 (A)。"
+          },
+          {
+            "prompt": "What primary risk do personal matters involving senior executives pose, according to experts?",
+            "options": [
+              "They can quickly create legal and financial risks for public firms.",
+              "They always lead to an immediate decrease in product manufacturing.",
+              "They force lawmakers to cancel all regulatory compliance reviews.",
+              "They guarantee a permanent suspension of stock trading."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"personal matters involving senior executives can quickly create legal and financial risks for publicly traded firms\"",
+            "explanation": "文章第二段說明公司治理專家指出，高階主管的個人事件會迅速為上市公司帶來法律和財務風險，故選 (A)。"
+          },
+          {
+            "prompt": "Why do investors pay close attention to legal hearings of this nature?",
+            "options": [
+              "Leadership disruptions can affect stock performance and reputation.",
+              "Hearings provide free vouchers for company semiconductor products.",
+              "Congressional committees fix stock prices during official investigations.",
+              "Legal representatives distribute quarterly dividend payments at hearings."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"sudden leadership disruptions can impact stock performance and corporate reputation\"",
+            "explanation": "文章第三段指出投資人密切關注聽證會，是因為突如其來的領導層變動會影響股票表現與企業聲譽，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "UK Plans Age Restrictions on Major Online Platforms",
+      "summary": "英國政府計劃自5月26日起禁止16歲以下青少年使用特定社群媒體。官方估計約有200項網路服務符合相關標準，其中包括YouTube、Facebook、Instagram、Snapchat及TikTok等主流平台。",
+      "english": [
+        "The UK government has announced that a new policy restricting social media access for individuals under the age of 16 will take effect on 26 May. Under this regulation, younger internet users will face legal prohibitions regarding account creation and general usage across designated interactive networks.",
+        "Official estimates suggest that approximately 200 online services could meet the established criteria for this nationwide restriction. Prominent platforms such as YouTube, Facebook, Instagram, Snapchat, and TikTok are among the digital services expected to fall within the scope of the upcoming measure.",
+        "Government authorities intend to evaluate various digital communication platforms to determine whether their features satisfy the official standards for inclusion. Further procedural updates are anticipated as regulatory agencies prepare for the planned implementation date later in May."
+      ],
+      "translation": [
+        "英國政府已宣布，針對16歲以下個人的社群媒體使用限制新政策將於5月26日正式生效。依據該項法規，年齡較輕的網路使用者在指定互動網路中建立帳號與日常使用方面將面臨法定禁令。",
+        "官方估計顯示，全英國約有200項線上服務可能符合此次限制的既定標準。知名平台如YouTube、Facebook、Instagram、Snapchat以及TikTok，皆名列預計納入這項即將上路措施範圍的數位服務之中。",
+        "政府主管機關打算評估各類數位通訊平台，以判定其功能是否符合納入管制的官方標準。隨著監管機構為5月稍後的預定實施日期預作準備，外界預計後續將有更多程序上的最新進展。"
+      ],
+      "vocabulary": [
+        {
+          "term": "policy",
+          "pos": "n.",
+          "collocations": "new policy; implement a policy",
+          "meaning": "政策，方針",
+          "synonyms": [
+            "strategy; rule",
+            "guideline; plan"
+          ],
+          "family": "policy; policies",
+          "sentence": "The UK government has announced that a new policy restricting social media access for individuals under the age of 16 will take effect on 26 May."
+        },
+        {
+          "term": "access",
+          "pos": "n.",
+          "collocations": "social media access; gain access",
+          "meaning": "使用權，存取權限",
+          "synonyms": [
+            "entry; admission",
+            "admittance; approach"
+          ],
+          "family": "access; accessible; accessibility",
+          "sentence": "The UK government has announced that a new policy restricting social media access for individuals under the age of 16 will take effect on 26 May."
+        },
+        {
+          "term": "estimates",
+          "pos": "n.",
+          "collocations": "official estimates; initial estimates",
+          "meaning": "估計，估算數據",
+          "synonyms": [
+            "projections; assessments",
+            "calculations; approximations"
+          ],
+          "family": "estimate; estimates; estimated; estimation",
+          "sentence": "Official estimates suggest that approximately 200 online services could meet the established criteria for this nationwide restriction."
+        },
+        {
+          "term": "criteria",
+          "pos": "n.",
+          "collocations": "meet the criteria; established criteria",
+          "meaning": "標準，準則",
+          "synonyms": [
+            "standards; benchmarks",
+            "requirements; specifications"
+          ],
+          "family": "criterion; criteria",
+          "sentence": "Official estimates suggest that approximately 200 online services could meet the established criteria for this nationwide restriction."
+        },
+        {
+          "term": "prominent",
+          "pos": "adj.",
+          "collocations": "prominent platforms; prominent role",
+          "meaning": "知名的，顯著的",
+          "synonyms": [
+            "notable; leading",
+            "distinguished; famous"
+          ],
+          "family": "prominent; prominently; prominence",
+          "sentence": "Prominent platforms such as YouTube, Facebook, Instagram, Snapchat, and TikTok are among the digital services expected to fall within the scope of the upcoming measure."
+        },
+        {
+          "term": "scope",
+          "pos": "n.",
+          "collocations": "within the scope; expand the scope",
+          "meaning": "範圍，領域",
+          "synonyms": [
+            "range; extent",
+            "reach; compass"
+          ],
+          "family": "scope; scopes",
+          "sentence": "Prominent platforms such as YouTube, Facebook, Instagram, Snapchat, and TikTok are among the digital services expected to fall within the scope of the upcoming measure."
+        },
+        {
+          "term": "authorities",
+          "pos": "n.",
+          "collocations": "government authorities; regulatory authorities",
+          "meaning": "當局，官方主管機關",
+          "synonyms": [
+            "officials; administrators",
+            "regulators; agencies"
+          ],
+          "family": "authority; authorities; authorize; authorization",
+          "sentence": "Government authorities intend to evaluate various digital communication platforms to determine whether their features satisfy the official standards for inclusion."
+        },
+        {
+          "term": "evaluate",
+          "pos": "v.",
+          "collocations": "evaluate platforms; evaluate performance",
+          "meaning": "評估，評價",
+          "synonyms": [
+            "assess; analyze",
+            "review; appraise"
+          ],
+          "family": "evaluate; evaluated; evaluation; evaluative",
+          "sentence": "Government authorities intend to evaluate various digital communication platforms to determine whether their features satisfy the official standards for inclusion."
+        },
+        {
+          "term": "standards",
+          "pos": "n.",
+          "collocations": "official standards; high standards",
+          "meaning": "標準，規範",
+          "synonyms": [
+            "criteria; rules",
+            "guidelines; measures"
+          ],
+          "family": "standard; standards; standardize; standardization",
+          "sentence": "Government authorities intend to evaluate various digital communication platforms to determine whether their features satisfy the official standards for inclusion."
+        },
+        {
+          "term": "implementation",
+          "pos": "n.",
+          "collocations": "planned implementation; full implementation",
+          "meaning": "實施，執行",
+          "synonyms": [
+            "execution; application",
+            "enactment; enforcement"
+          ],
+          "family": "implement; implemented; implementation",
+          "sentence": "Further procedural updates are anticipated as regulatory agencies prepare for the planned implementation date later in May."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The UK government announced that the nationwide prohibition on certain online platforms will take effect _______ 26 May.",
+          "options": [
+            "at",
+            "on",
+            "in",
+            "by"
+          ],
+          "answer": "B",
+          "locator": "具體日期介系詞用法：_______ 26 May",
+          "explanation": "在特定具體日期（如 26 May）之前，應使用時間介系詞 on。at 用於特定時刻，in 用於月份或年份，故選 (B)。"
+        },
+        {
+          "prompt": "Government analysts _______ that roughly 200 digital services will fall under the newly drafted guidelines.",
+          "options": [
+            "estimate",
+            "estimation",
+            "estimated",
+            "estimable"
+          ],
+          "answer": "A",
+          "locator": "主詞動詞一致性與現在式述敘：analysts _______ that roughly 200 digital services will fall",
+          "explanation": "此處需要一個及物動詞擔任主要子句之謂語動詞。主詞 Government analysts 為複數名詞，後方接將來式子句，陳述現階段之評估，故選現在式複數動詞 (A) estimate。"
+        },
+        {
+          "prompt": "The committee members met yesterday to determine _______ digital communication platforms satisfy the official standards.",
+          "options": [
+            "whether",
+            "despite",
+            "during",
+            "regarding"
+          ],
+          "answer": "A",
+          "locator": "名詞子句連接詞：determine _______ digital communication platforms satisfy the official standards",
+          "explanation": "動詞 determine 後方需要名詞子句作為受詞。空格後是完整的句子（主詞＋動詞＋受詞），只有從屬連接詞 whether（是否）能引導名詞子句。(B)、(C)、(D) 皆為介系詞，無法接完整子句。"
+        }
+      ],
+      "part6": {
+        "title": "Advisory Notice: Upcoming Online Platform Regulations",
+        "passage": "To: All Compliance Officers\nFrom: Legal Affairs Department\nDate: 15 March\nSubject: Preparing for Upcoming Digital Regulations\n\nAs recently reported, UK authorities have confirmed a nationwide policy restricting access for users under the age of 16 starting on 26 May. Our legal team is actively assessing how this rule impacts our affiliated networks. 【1】.\n\nPreliminary reports indicate that around 200 services could meet the criteria for this measure. Major networks such as YouTube and Instagram are among those expected to be subject to the ban. Therefore, our developers must verify whether our system requirements comply 【2】 official guidelines.\n\nWe encourage all department leads to attend a briefing next Tuesday. During this meeting, our technical staff will present solutions to help our products remain fully 【3】 before May. Please review the attached document and submit your questions prior to the session. 【4】.",
+        "questions": [
+          {
+            "prompt": "Which sentence best fits blank 【1】?",
+            "options": [
+              "We must monitor ongoing government criteria to ensure timely compliance.",
+              "Consequently, our office will permanently close all active accounts tomorrow.",
+              "Our revenue for the previous fiscal quarter increased substantially.",
+              "A general holiday has been declared for all office workers next week."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Our legal team is actively assessing how this rule impacts our affiliated networks. 【1】.\"",
+            "explanation": "前句提到法務團隊正積極評估新規定對相關網路的影響，接續說明「我們必須密切留意政府標準以確保及時合規」最為連貫合理。(B)、(C)、(D) 皆與法規評估主題無關。"
+          },
+          {
+            "prompt": "Choose the best option for blank 【2】.",
+            "options": [
+              "with",
+              "from",
+              "for",
+              "against"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"comply 【2】 official guidelines\"",
+            "explanation": "動詞 comply 後固定與介系詞 with 搭配，意為「遵守、符合（規定或標準）」，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best option for blank 【3】.",
+            "options": [
+              "compliant",
+              "compliance",
+              "comply",
+              "compliantly"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"remain fully 【3】 before May\"",
+            "explanation": "連綴動詞 remain 後方需接形容詞作為主詞補語，副詞 fully 修飾該形容詞，故應選形容詞 (A) compliant（合規的）。"
+          },
+          {
+            "prompt": "Which sentence best fits blank 【4】?",
+            "options": [
+              "Early preparation will ensure that our operations transition smoothly.",
+              "The meeting has been cancelled due to poor weather conditions.",
+              "No further legal advice will be required from your team this year.",
+              "The policy changes have already been reversed by parliament."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Please review the attached document and submit your questions prior to the session. 【4】.\"",
+            "explanation": "第3段結尾呼籲主管審閱文件並提問，結論句提出「提早準備將確保我們的運作順利過渡」最為貼切。(B)、(C)、(D) 均與前文鼓勵參與會議與提早因應的語意矛盾。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "When is the new policy restricting social media access scheduled to begin?",
+            "options": [
+              "On 15 March",
+              "On 20 May",
+              "On 26 May",
+              "On 16 June"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"will take effect on 26 May\"",
+            "explanation": "根據第1段內文，限制社群媒體使用的政策將於5月26日（26 May）正式生效，故選 (C)。"
+          },
+          {
+            "prompt": "According to official estimates, approximately how many online services could be subject to the restriction?",
+            "options": [
+              "16",
+              "26",
+              "100",
+              "200"
+            ],
+            "answer": "D",
+            "locator": "第 2 段 \"approximately 200 online services could meet the established criteria\"",
+            "explanation": "第2段明確指出，官方估計約有 200 項線上服務可能符合此次限制的標準，故選 (D)。"
+          },
+          {
+            "prompt": "Which platform is mentioned as one of the services expected to fall under the restriction?",
+            "options": [
+              "TikTok",
+              "LinkedIn",
+              "Pinterest",
+              "WhatsApp"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Prominent platforms such as YouTube, Facebook, Instagram, Snapchat, and TikTok\"",
+            "explanation": "第2段列出預期受限制的知名平台包含 YouTube、Facebook、Instagram、Snapchat 以及 TikTok，選項中僅有 (A) TikTok 名列其中。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "UK Proposes Social Media Restrictions for Minors",
+      "summary": "英國政府提議針對16歲以下青少年實施社交媒體禁令，相關議題涵蓋生效時間、適用範圍及年齡驗證機制。",
+      "english": [
+        "Government officials in the United Kingdom are currently discussing a proposed social media ban for individuals under sixteen years of age. Public interest has grown rapidly as parents, educators, and technology companies seek clear answers regarding how these restrictions will be implemented. Key questions focus on when the regulation will officially take effect, which online platforms will be included, and how service providers plan to conduct mandatory age checks for new and existing users.",
+        "Policy planners are carefully evaluating different enforcement methods to ensure compliance across all major digital networks. While supporters argue that strict regulations are necessary to protect young people from potential online harm, technology executives emphasize the practical difficulties of verifying user ages without violating digital privacy. Industry representatives have requested detailed guidance from regulators so that businesses can prepare their technical systems and operations well in advance of the start date.",
+        "As parliament prepares to review the proposed measures, legal experts and safety advocates continue to debate the potential impact of the policy. The upcoming legislative discussions are expected to address critical operational details, including potential financial penalties for non-compliant platforms and specific exemption criteria. Stakeholders from various sectors remain eager to observe how the government balances public safety requirements with technical feasibility."
+      ],
+      "translation": [
+        "英國政府官員目前正在討論針對十六歲以下未成年人實施社交媒體禁令的提案。隨著家長、教育工作者和科技公司尋求有關這些限制將如何執行的明確答案，公眾關注度快速上升。關鍵問題集中在該法規何時正式生效、哪些線上平台將被納入，以及服務提供者計劃如何對新舊使用者進行強制性年齡檢查。",
+        "政策規劃者正仔細評估不同的執行方法，以確保所有主要數位網路都能合規。雖然支持者認為嚴格的法規對於保護年輕人免受潛在的網路傷害至關重要，但科技高管則強調了在不違反數位隱私的情況下驗證使用者年齡的實際困難。產業代表已要求監管機構提供詳細的指導方針，以便企業能在生效日期前提前做好技術系統和營運的準備。",
+        "隨著國會準備審查擬議的措施，法律專家和安全倡議者繼續就該政策的潛在影響進行辯論。即將進行的立法討論預計將解決關鍵的營運細節，包括對不合規平台的潛在財務罰款和具體的豁免標準。來自各個領域的利益相關者仍急於觀察政府如何在公共安全要求與技術可行性之間取得平衡。"
+      ],
+      "vocabulary": [
+        {
+          "term": "compliance",
+          "pos": "n.",
+          "collocations": "ensure compliance; full compliance",
+          "meaning": "合規；順從",
+          "synonyms": [
+            "adherence; conformity",
+            "observance; obedience"
+          ],
+          "family": "comply; compliant; compliantly",
+          "sentence": "Policy planners are carefully evaluating different enforcement methods to ensure compliance across all major digital networks."
+        },
+        {
+          "term": "evaluating",
+          "pos": "v.",
+          "collocations": "evaluating methods; evaluating performance",
+          "meaning": "評估；鑑定",
+          "synonyms": [
+            "assessing; analyzing",
+            "appraising; reviewing"
+          ],
+          "family": "evaluate; evaluation; evaluative",
+          "sentence": "Policy planners are carefully evaluating different enforcement methods to ensure compliance across all major digital networks."
+        },
+        {
+          "term": "implemented",
+          "pos": "v.",
+          "collocations": "fully implemented; successfully implemented",
+          "meaning": "實施；貫徹",
+          "synonyms": [
+            "executed; applied",
+            "enforced; enacted"
+          ],
+          "family": "implement; implementation; implementer",
+          "sentence": "Public interest has grown rapidly as parents, educators, and technology companies seek clear answers regarding how these restrictions will be implemented."
+        },
+        {
+          "term": "mandatory",
+          "pos": "adj.",
+          "collocations": "mandatory age checks; mandatory training",
+          "meaning": "強制的；義務的",
+          "synonyms": [
+            "compulsory; obligatory",
+            "required; binding"
+          ],
+          "family": "mandate; mandatorily",
+          "sentence": "Key questions focus on when the regulation will officially take effect, which online platforms will be included, and how service providers plan to conduct mandatory age checks for new and existing users."
+        },
+        {
+          "term": "guidance",
+          "pos": "n.",
+          "collocations": "detailed guidance; official guidance",
+          "meaning": "指導；指引",
+          "synonyms": [
+            "instruction; direction",
+            "advice; counsel"
+          ],
+          "family": "guide; guided; guiding",
+          "sentence": "Industry representatives have requested detailed guidance from regulators so that businesses can prepare their technical systems and operations well in advance of the start date."
+        },
+        {
+          "term": "legislative",
+          "pos": "adj.",
+          "collocations": "legislative discussions; legislative process",
+          "meaning": "立法的；法律的",
+          "synonyms": [
+            "lawmaking; congressional",
+            "statutory; parliamentary"
+          ],
+          "family": "legislate; legislation; legislator",
+          "sentence": "The upcoming legislative discussions are expected to address critical operational details, including potential financial penalties for non-compliant platforms and specific exemption criteria."
+        },
+        {
+          "term": "feasibility",
+          "pos": "n.",
+          "collocations": "technical feasibility; economic feasibility",
+          "meaning": "可行性",
+          "synonyms": [
+            "viability; practicability",
+            "workability; usefulness"
+          ],
+          "family": "feasible; feasibly",
+          "sentence": "Stakeholders from various sectors remain eager to observe how the government balances public safety requirements with technical feasibility."
+        },
+        {
+          "term": "exemption",
+          "pos": "n.",
+          "collocations": "exemption criteria; tax exemption",
+          "meaning": "豁免；免除",
+          "synonyms": [
+            "immunity; exception",
+            "exclusion; dispensation"
+          ],
+          "family": "exempt; exemptive",
+          "sentence": "The upcoming legislative discussions are expected to address critical operational details, including potential financial penalties for non-compliant platforms and specific exemption criteria."
+        },
+        {
+          "term": "penalties",
+          "pos": "n.",
+          "collocations": "financial penalties; severe penalties",
+          "meaning": "罰款；處罰",
+          "synonyms": [
+            "fines; sanctions",
+            "punishments; forfeits"
+          ],
+          "family": "penalize; penal; penalizing",
+          "sentence": "The upcoming legislative discussions are expected to address critical operational details, including potential financial penalties for non-compliant platforms and specific exemption criteria."
+        },
+        {
+          "term": "stakeholders",
+          "pos": "n.",
+          "collocations": "key stakeholders; industry stakeholders",
+          "meaning": "利益相關者",
+          "synonyms": [
+            "investors; partners",
+            "participants; shareowners"
+          ],
+          "family": "stakeholding",
+          "sentence": "Stakeholders from various sectors remain eager to observe how the government balances public safety requirements with technical feasibility."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Technology companies must updated their verification systems promptly to ensure _______ with new governmental regulations.",
+          "options": [
+            "comply",
+            "compliant",
+            "compliance",
+            "compliantly"
+          ],
+          "answer": "C",
+          "locator": "Grammar Structure: Preposition + Noun Object (ensure + noun)",
+          "explanation": "動詞 ensure 後面需要接名詞作為受詞。選項 (C) compliance 為名詞「合規」，符合文法與句意。其餘選項 (A) 動詞、(B) 形容詞、(D) 副詞均不符合受詞位置需求。"
+        },
+        {
+          "prompt": "The board of directors is currently _______ several proposals aimed at improving online safety for minor users.",
+          "options": [
+            "evaluates",
+            "evaluated",
+            "evaluating",
+            "evaluation"
+          ],
+          "answer": "C",
+          "locator": "Grammar Structure: Present Continuous Tense (is + present participle)",
+          "explanation": "句中 is 與 currently 暗示正在進行的動作，後方應接現在分詞構成現在進行式。因此正確答案為 (C) evaluating。選項 (A) 為單數現在式動詞，(B) 為過去分詞，(D) 為名詞。"
+        },
+        {
+          "prompt": "Regulators stated that age verification will become _______ for all active digital network accounts next year.",
+          "options": [
+            "mandatory",
+            "mandate",
+            "mandatorily",
+            "mandating"
+          ],
+          "answer": "A",
+          "locator": "Grammar Structure: Linking Verb + Adjective Complement (become + adjective)",
+          "explanation": "連繫動詞 become 後面需要接形容詞作為主詞補語。選項 (A) mandatory 為形容詞，意為「強制的」，符合句意。選項 (B) 為名詞/動詞，(C) 為副詞，(D) 為分詞/動詞。"
+        }
+      ],
+      "part6": {
+        "title": "Corporate Announcement: Compliance Preparation for Digital Age Limits",
+        "passage": "To All Engineering and Legal Department Heads,\n\nIn light of recent government discussions regarding age restrictions for online platforms, our company must take proactive steps to prepare. We are initiating an internal system audit to determine necessary platform updates 【1】 ensuring full user privacy.\n\nOur primary objective is to develop automated age verification protocols. Regulatory guidelines are expected to be published soon, and our teams must remain flexible. 【2】 Additionally, our legal counsel will review the current drafted proposals to assess potential operational risks. 【3】\n\nAll team leaders are required to attend a briefing session on Friday afternoon. During this meeting, we will distribute updated project schedules and clear action items. 【4】 Your full cooperation is essential as we work toward maintaining high safety and regulatory standards.\n\nSincerely,\n\nDirector of Regulatory Operations",
+        "questions": [
+          {
+            "prompt": "Choose the best option to complete blank 【1】.",
+            "options": [
+              "while",
+              "unless",
+              "because",
+              "despite"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"determine necessary platform updates 【1】 ensuring full user privacy\"",
+            "explanation": "此處需要連接詞表示「同時」進行兩件事，while 接 V-ing 結構表示「在…的同時」。句意為「確定必要的平台更新，同時確保完整的使用者隱私」。選項 (B) 除非、(C) 因為、(D) 儘管，皆不符合語意邏輯。"
+          },
+          {
+            "prompt": "Choose the best option to complete blank 【2】.",
+            "options": [
+              "We must be ready to adapt our technical infrastructure once official rules are finalized.",
+              "Our revenue from digital advertising has increased significantly over the past quarter.",
+              "Employees are encouraged to submit their annual vacation requests before next week.",
+              "The hardware maintenance team will complete server upgrades by late Tuesday evening."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Regulatory guidelines are expected to be published soon, and our teams must remain flexible.\"",
+            "explanation": "前句提到監管指導方針預計很快公布且團隊須保持彈性，因此選項 (A)「一旦官方規則確定，我們必須準備好調整我們的技術基礎設施」銜接最為連貫與恰當。"
+          },
+          {
+            "prompt": "Choose the best option to complete blank 【3】.",
+            "options": [
+              "Evaluating these legal compliance factors early will prevent unexpected platform downtime.",
+              "These building renovation costs will be covered under the annual facilities budget.",
+              "Marketing teams have already launched the new promotional campaign for international clients.",
+              "Customer service inquiries regarding refund policies have decreased dramatically."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Additionally, our legal counsel will review the current drafted proposals to assess potential operational risks.\"",
+            "explanation": "前句提到法律顧問將審查草案提案以評估潛在營運風險，選項 (A)「提早評估這些法律合規因素將可避免意外的平台停機時間」承接了法律與營運層面的討論。"
+          },
+          {
+            "prompt": "Choose the best option to complete blank 【4】.",
+            "options": [
+              "Detailed instructions regarding technical workflow changes will also be provided.",
+              "The company cafeteria will offer expanded lunch options starting next Monday morning.",
+              "Outdoor parking passes can be renewed through the human resources portal.",
+              "Flight reservations for the annual industry convention have been confirmed."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"During this meeting, we will distribute updated project schedules and clear action items.\"",
+            "explanation": "前句提到會議中將發放更新的專案時程與行動項目，選項 (A)「亦將提供有關技術工作流程變更的詳細說明」直接補充說明會議中將提供的具體資料，極為合拍。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Answer the questions based on the English news text provided in this lesson.",
+        "questions": [
+          {
+            "prompt": "Which group of users is specifically targeted by the proposed government restriction?",
+            "options": [
+              "Senior citizens using public online services",
+              "Individuals under sixteen years of age",
+              "Commercial software developers in technology firms",
+              "University students enrolled in computer science programs"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Government officials in the United Kingdom are currently discussing a proposed social media ban for individuals under sixteen years of age.\"",
+            "explanation": "第一段明確指出政府正討論針對「十六歲以下未成年人（individuals under sixteen years of age）」的社交媒體禁令。因此選項 (B) 為正確答案。"
+          },
+          {
+            "prompt": "What concern do technology executives express regarding user age verification?",
+            "options": [
+              "It could lead to severe unexpected increases in electricity prices.",
+              "It might compromise digital privacy while attempting to verify ages.",
+              "It will force companies to shut down all international operations.",
+              "It causes hardware manufacturing delays for mobile device suppliers."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"technology executives emphasize the practical difficulties of verifying user ages without violating digital privacy.\"",
+            "explanation": "第二段指出科技高管強調要在不違反「數位隱私（violating digital privacy）」的情況下驗證使用者年齡存有實際困難。因此選項 (B) 正確。"
+          },
+          {
+            "prompt": "What topic is expected to be addressed during the upcoming legislative discussions?",
+            "options": [
+              "Financial penalties for non-compliant platforms",
+              "Tax cuts for international technology investors",
+              "Free mobile phone distribution programs for schools",
+              "Mandatory physical health examinations for software engineers"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"The upcoming legislative discussions are expected to address critical operational details, including potential financial penalties for non-compliant platforms and specific exemption criteria.\"",
+            "explanation": "第三段提及即將發生的立法討論預計將涵蓋關鍵營運細節，包含針對不合規平台的「財務罰款（financial penalties for non-compliant platforms）」。因此選項 (A) 正確。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-07": {
     "finance": {
       "title": "Business Secretary Warns Against Laws Slowing AI Development",
