@@ -1,4 +1,819 @@
 {
+  "2026-12-09": {
+    "finance": {
+      "title": "Corporate Executive Faces Charges Over Diverted Semiconductor Shipments",
+      "summary": "一名與新加坡公司 Megaspeed 相關的企業高層因涉嫌將價值數十億美元的輝達晶片轉運至中國而面臨指控，該公司正處於這起持續延燒的半導體風波核心。",
+      "english": [
+        "A senior business executive linked to Megaspeed has been formally charged with diverting valuable Nvidia computer chips to China. The technology components involved in this case are reportedly worth billions of dollars. Megaspeed, an established enterprise based in Singapore, finds itself directly tied to this cross-border semiconductor issue.",
+        "The ongoing scandal involving Nvidia products has placed significant international attention on corporate distribution practices. Observers emphasize that Megaspeed remains at the heart of the matter as legal authorities review the circumstances. The substantial financial value of the diverted equipment has heightened concerns across global supply chains and regulatory bodies.",
+        "Company officials and market analysts continue to monitor how these serious charges might affect broader commercial relationships. Because the Singaporean firm plays a central role in the reported controversy, industry stakeholders are reviewing export compliance procedures. The situation underscores the immense legal risks associated with unauthorized product redirection in the global tech sector."
+      ],
+      "translation": [
+        "一名與 Megaspeed 有關聯的高階商業主管已因涉嫌將昂貴的輝達電腦晶片轉運至中國而受到正式指控。據報導，本案涉及的科技零件價值達數十億美元。Megaspeed 這家總部位於新加坡的既有企業，發現自己直接牽涉進這起跨國半導體事件之中。",
+        "這起涉及輝達產品的持續風波使國際社會高度關注企業的分銷常規。觀察人士強調，隨著法律機構審查相關情況，Megaspeed 仍然處於問題的核心。轉運設備的龐大財務價值加劇了全球供應鏈與監管機構的擔憂。",
+        "公司官員與市場分析師持續關注這些嚴重指控可能如何影響更廣泛的商業關係。由於這家新加坡公司在被報導的爭議中扮演著核心角色，產業利害關係人正在審查出口合規程序。這種局勢凸顯了在全球科技領域中未經授權的產品轉向所帶來的巨大法律風險。"
+      ],
+      "vocabulary": [
+        {
+          "term": "executive",
+          "pos": "n.",
+          "collocations": "senior executive; chief executive",
+          "meaning": "高階主管；經理",
+          "synonyms": [
+            "administrator; director",
+            "manager; official"
+          ],
+          "family": "execute; execution; executive",
+          "sentence": "A senior business executive linked to Megaspeed has been formally charged with diverting valuable Nvidia computer chips to China."
+        },
+        {
+          "term": "valuable",
+          "pos": "adj.",
+          "collocations": "valuable asset; valuable component",
+          "meaning": "有價值的；貴重的",
+          "synonyms": [
+            "costly; precious",
+            "pricey; worthy"
+          ],
+          "family": "value; valuation; invaluable",
+          "sentence": "A senior business executive linked to Megaspeed has been formally charged with diverting valuable Nvidia computer chips to China."
+        },
+        {
+          "term": "enterprise",
+          "pos": "n.",
+          "collocations": "commercial enterprise; state enterprise",
+          "meaning": "企業；公司",
+          "synonyms": [
+            "business; firm",
+            "company; corporation"
+          ],
+          "family": "enterprising; enterpriser",
+          "sentence": "Megaspeed, an established enterprise based in Singapore, finds itself directly tied to this cross-border semiconductor issue."
+        },
+        {
+          "term": "scandal",
+          "pos": "n.",
+          "collocations": "corporate scandal; ongoing scandal",
+          "meaning": "醜聞；風波",
+          "synonyms": [
+            "controversy; incident",
+            "disgrace; outrage"
+          ],
+          "family": "scandalize; scandalous; scandalously",
+          "sentence": "The ongoing scandal involving Nvidia products has placed significant international attention on corporate distribution practices."
+        },
+        {
+          "term": "distribution",
+          "pos": "n.",
+          "collocations": "distribution channel; distribution practice",
+          "meaning": "分銷；分配",
+          "synonyms": [
+            "allocation; circulation",
+            "delivery; dissemination"
+          ],
+          "family": "distribute; distributive; distributor",
+          "sentence": "The ongoing scandal involving Nvidia products has placed significant international attention on corporate distribution practices."
+        },
+        {
+          "term": "authorities",
+          "pos": "n.",
+          "collocations": "regulatory authorities; legal authorities",
+          "meaning": "主管機關；當局",
+          "synonyms": [
+            "officials; regulators",
+            "agencies; administrators"
+          ],
+          "family": "authorize; authorization; authoritative",
+          "sentence": "Observers emphasize that Megaspeed remains at the heart of the matter as legal authorities review the circumstances."
+        },
+        {
+          "term": "substantial",
+          "pos": "adj.",
+          "collocations": "substantial amount; substantial value",
+          "meaning": "重大的；大量的",
+          "synonyms": [
+            "considerable; significant",
+            "extensive; sizable"
+          ],
+          "family": "substance; substantially; substantiate",
+          "sentence": "The substantial financial value of the diverted equipment has heightened concerns across global supply chains and regulatory bodies."
+        },
+        {
+          "term": "commercial",
+          "pos": "adj.",
+          "collocations": "commercial relationship; commercial transaction",
+          "meaning": "商業的；商務的",
+          "synonyms": [
+            "business; mercantile",
+            "corporate; trade"
+          ],
+          "family": "commerce; commercially; commercialize",
+          "sentence": "Company officials and market analysts continue to monitor how these serious charges might affect broader commercial relationships."
+        },
+        {
+          "term": "compliance",
+          "pos": "n.",
+          "collocations": "export compliance; regulatory compliance",
+          "meaning": "遵從；合規",
+          "synonyms": [
+            "adherence; conformity",
+            "observance; obedience"
+          ],
+          "family": "comply; compliant; compliantly",
+          "sentence": "Because the Singaporean firm plays a central role in the reported controversy, industry stakeholders are reviewing export compliance procedures."
+        },
+        {
+          "term": "immense",
+          "pos": "adj.",
+          "collocations": "immense pressure; immense risk",
+          "meaning": "巨大的；龐大的",
+          "synonyms": [
+            "enormous; massive",
+            "tremendous; vast"
+          ],
+          "family": "immensely; immensity",
+          "sentence": "The situation underscores the immense legal risks associated with unauthorized product redirection in the global tech sector."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "An executive linked to the technology firm was formally charged after _______ redirected shipments worth billions of dollars.",
+          "options": [
+            "allegation",
+            "alleged",
+            "alleging",
+            "allegedly"
+          ],
+          "answer": "D",
+          "locator": "動詞片語 'redirected shipments' 前修飾動詞的副詞位置",
+          "explanation": "空格位於連接詞/介系詞 'after' 所引導子句中，用以修飾過去分詞或動詞 'redirected'，應選用副詞 'allegedly'（據稱地）。選項 (A) allegation 為名詞，(B) alleged 為形容詞/過去分詞，(C) alleging 為現在分詞，皆無法修飾動詞 redirected。"
+        },
+        {
+          "prompt": "Trade regulators warned that firms must follow strict guidelines to prevent the _______ of sensitive computer chips.",
+          "options": [
+            "diversion",
+            "divert",
+            "diverted",
+            "divertingly"
+          ],
+          "answer": "A",
+          "locator": "冠詞 'the' 與介系詞 'of' 之間的名詞位置",
+          "explanation": "受詞位置接在定冠詞 'the' 之後及介系詞 'of' 之前，必須使用名詞。名詞 'diversion'（轉向、轉移）符合文法與語意。選項 (B) divert 為動詞，(C) diverted 為動詞過去式/形容詞，(D) divertingly 為副詞。"
+        },
+        {
+          "prompt": "Megaspeed has attracted widespread scrutiny _______ it remains at the heart of an ongoing export controversy.",
+          "options": [
+            "because",
+            "despite",
+            "during",
+            "without"
+          ],
+          "answer": "A",
+          "locator": "連接兩個完整獨立子句的附屬連接詞 (Megaspeed has attracted ... [connector] it remains ...)",
+          "explanation": "空格後方接有完整的主詞 'it' 與動詞 'remains'，表示原因，需填入從屬連接詞 'because'。選項 (B) despite、(C) during、(D) without 皆為介系詞，後方僅能接名詞或代名詞，不可直接接完整子句。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Distribution Protocols and Export Compliance",
+        "passage": "MEMORANDUM\nTo: All Regional Logistics Managers\nFrom: Corporate Compliance Office\nDate: December 9, 2026\nSubject: Strict Adherence to Equipment Routing Regulations\n\nRecent international developments regarding the unauthorized transfer of high-value semiconductor products have prompted our organization to reinforce our internal controls. 【1】 of all overseas shipments must now undergo a comprehensive verification process prior to dispatch. Under no circumstances should high-performance processing chips be rerouted without direct written clearance from our regulatory division.\n\nAll logistics personnel are reminded that distribution partners must be vetted thoroughly. 【2】. By verifying our business partners, we prevent potential legal issues before goods leave the warehouse. A dedicated training workshop 【3】 next Tuesday to review cross-border trade guidelines in detail.\n\nPlease review your department's handling records immediately. It is imperative that our company avoids any involvement in illicit supply chains. We appreciate your immediate cooperation in ensuring that our operational integrity remains 【4】 across all regions.",
+        "questions": [
+          {
+            "prompt": "Choose the best word or phrase to complete blank 【1】.",
+            "options": [
+              "Documentation",
+              "Documentary",
+              "Documented",
+              "Documenting"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 '【1】 of all overseas shipments must now undergo'",
+            "explanation": "空格作整個句子的主詞，後接介系詞片語 'of all overseas shipments'，需填入不可數名詞 'Documentation'（文件、證明文件）。選項 (B) documentary 為形容詞或紀錄片，(C) documented 為過去分詞，(D) documenting 為動名詞（通常後方直接接受詞而非 of 片語）。"
+          },
+          {
+            "prompt": "Choose the best sentence to complete blank 【2】.",
+            "options": [
+              "Compliance teams will monitor sales targets for local retail outlets.",
+              "This mandatory screening helps ensure that clients adhere to international export rules.",
+              "Our primary manufacturing factory has expanded its staff considerably this quarter.",
+              "Customer service representatives should immediately contact local vendors about pricing."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 'All logistics personnel are reminded that distribution partners must be vetted thoroughly. 【2】.'",
+            "explanation": "前一句提到物流合作夥伴必須經過徹底審查（vetted thoroughly），下一句說明藉由驗證商業夥伴可避免法律問題，因此 (B) 選項「這項強制性審查有助於確保客戶遵守國際出口法規」在語意上完全契合上下文脈絡。"
+          },
+          {
+            "prompt": "Choose the best verb form to complete blank 【3】.",
+            "options": [
+              "conducted",
+              "will be conducted",
+              "has conducted",
+              "was conducting"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 'A dedicated training workshop 【3】 next Tuesday'",
+            "explanation": "時間副詞 'next Tuesday'（下週二）指出動作發生在未來，且主詞 'A dedicated training workshop'（專題培訓工作坊）與動詞 conduct 之間為被動關係，因此應選未來被動式 'will be conducted'。"
+          },
+          {
+            "prompt": "Choose the best word to complete blank 【4】.",
+            "options": [
+              "uncompromised",
+              "uncompromisingly",
+              "uncompromising",
+              "compromise"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 'ensuring that our operational integrity remains 【4】'",
+            "explanation": "動詞 remains 在此為連綴動詞，後方需接形容詞作主詞補語，修飾 'operational integrity'（營運誠信）。'uncompromised'（未受損害的、完好的）符合文法與商業語境。選項 (B) 為副詞，(C) uncompromising 為不妥協的/強硬的，(D) compromise 為名詞或原形動詞。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "According to the report, what is an executive linked to Megaspeed accused of doing?",
+            "options": [
+              "Failing to report corporate earnings accurately",
+              "Diverting Nvidia computer chips to China",
+              "Opening an unauthorized branch in Singapore",
+              "Manufacturing counterfeit semiconductor hardware"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 'charged with diverting valuable Nvidia computer chips to China'",
+            "explanation": "報導第 1 段明確指出，該主管被控將有價值的輝達電腦晶片轉移至中國（diverting valuable Nvidia computer chips to China），因此選項 (B) 正確。"
+          },
+          {
+            "prompt": "Where is the firm Megaspeed headquartered or located?",
+            "options": [
+              "In the United States",
+              "In China",
+              "In Singapore",
+              "In Taiwan"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 'Megaspeed, an established enterprise based in Singapore'",
+            "explanation": "第 1 段指出 Megaspeed 是一家總部位於新加坡的企業（based in Singapore），且第 3 段亦稱其為 'Singaporean firm'，故選 (C)。"
+          },
+          {
+            "prompt": "Why are industry stakeholders currently reviewing export compliance procedures?",
+            "options": [
+              "Megaspeed has officially closed its international offices.",
+              "Authorities requested a change in corporate tax structures.",
+              "A Singaporean firm is central to a reported semiconductor controversy.",
+              "Nvidia has terminated all partnerships in the Asian region."
+            ],
+            "answer": "C",
+            "locator": "第 3 段 'Because the Singaporean firm plays a central role in the reported controversy, industry stakeholders are reviewing export compliance procedures.'",
+            "explanation": "第 3 段清楚寫道，因為這家新加坡公司在所報導的爭議中扮演核心角色（plays a central role in the reported controversy），產業利害關係人正積極審視出口合規程序，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "MPs Approve Initial Funds for Parliament Revamp",
+      "summary": "英國國會議員已批准初步的三十億英鎊資金，用於展開國會大廈的整修工程，而關於長期且更高成本的全面修復計畫預計將於二○三○年做出決定。",
+      "english": [
+        "Members of Parliament have officially approved an initial three billion pounds to begin the major revamp of the Parliament building. This crucial financial step allows early preparation and construction work to move forward safely.",
+        "While this initial funding has been secured, a final decision regarding a much longer-term and far more expensive restoration project is not expected until the year twenty thirty. Lawmakers continue to debate the broader scope of future improvements.",
+        "The ongoing maintenance challenges inside the historic building require careful planning and steady financial backing. Officials emphasize that managing public funds responsibly remains a top priority throughout the entire renovation process."
+      ],
+      "translation": [
+        "國會議員已正式批准初步的三十億英鎊，以開始國會大廈的主要整修工程。這項關鍵的財務步驟允許早期準備和建設工作安全推進。",
+        "雖然這筆初步資金已經到位，但關於一項長期得多且更昂貴的修復計畫的最終決定預期要到二○三○年才會做出。立法者持續辯論未來改善工程的更廣泛範疇。",
+        "這棟歷史建築內部持續存在的維護挑戰需要審慎的規劃與穩定的資金支持。官員強調，在整個翻新過程中，負責任地管理公共資金依然是首要任務。"
+      ],
+      "vocabulary": [
+        {
+          "term": "approve",
+          "pos": "verb",
+          "collocations": "approve a budget; approve a plan",
+          "meaning": "批准；贊成",
+          "synonyms": [
+            "authorize; endorse",
+            "sanction; ratify"
+          ],
+          "family": "approval; approving",
+          "sentence": "Members of Parliament have officially approved an initial three billion pounds to begin the major revamp of the Parliament building."
+        },
+        {
+          "term": "initial",
+          "pos": "adjective",
+          "collocations": "initial funding; initial stage",
+          "meaning": "最初的；初步的",
+          "synonyms": [
+            "beginning; opening",
+            "primary; introductory"
+          ],
+          "family": "initially; initiate",
+          "sentence": "Members of Parliament have officially approved an initial three billion pounds to begin the major revamp of the Parliament building."
+        },
+        {
+          "term": "revamp",
+          "pos": "noun",
+          "collocations": "major revamp; building revamp",
+          "meaning": "修繕；改組",
+          "synonyms": [
+            "renovation; overhaul",
+            "remodeling; renewal"
+          ],
+          "family": "revamped; revamping",
+          "sentence": "Members of Parliament have officially approved an initial three billion pounds to begin the major revamp of the Parliament building."
+        },
+        {
+          "term": "financial",
+          "pos": "adjective",
+          "collocations": "financial step; financial backing",
+          "meaning": "財務的；金融的",
+          "synonyms": [
+            "monetary; fiscal",
+            "economic; pecuniary"
+          ],
+          "family": "financially; finance",
+          "sentence": "This crucial financial step allows early preparation and construction work to move forward safely."
+        },
+        {
+          "term": "funding",
+          "pos": "noun",
+          "collocations": "initial funding; secure funding",
+          "meaning": "資金；經費",
+          "synonyms": [
+            "financing; capital",
+            "grant; subsidy"
+          ],
+          "family": "fund; funded",
+          "sentence": "While this initial funding has been secured, a final decision regarding a much longer-term and far more expensive restoration project is not expected until the year twenty thirty."
+        },
+        {
+          "term": "restoration",
+          "pos": "noun",
+          "collocations": "restoration project; historical restoration",
+          "meaning": "恢復；修復",
+          "synonyms": [
+            "rebuilding; repair",
+            "recovery; renewal"
+          ],
+          "family": "restore; restored",
+          "sentence": "While this initial funding has been secured, a final decision regarding a much longer-term and far more expensive restoration project is not expected until the year twenty thirty."
+        },
+        {
+          "term": "scope",
+          "pos": "noun",
+          "collocations": "broader scope; scope of work",
+          "meaning": "範圍；範疇",
+          "synonyms": [
+            "extent; range",
+            "scale; purview"
+          ],
+          "family": "scoping; scoped",
+          "sentence": "Lawmakers continue to debate the broader scope of future improvements."
+        },
+        {
+          "term": "maintenance",
+          "pos": "noun",
+          "collocations": "maintenance challenges; building maintenance",
+          "meaning": "維護；保養",
+          "synonyms": [
+            "upkeep; care",
+            "service; preservation"
+          ],
+          "family": "maintain; maintained",
+          "sentence": "The ongoing maintenance challenges inside the historic building require careful planning and steady financial backing."
+        },
+        {
+          "term": "emphasize",
+          "pos": "verb",
+          "collocations": "emphasize that; emphasize the importance",
+          "meaning": "強調；著重",
+          "synonyms": [
+            "stress; highlight",
+            "underscore; accent"
+          ],
+          "family": "emphasis; emphatic",
+          "sentence": "Officials emphasize that managing public funds responsibly remains a top priority throughout the entire renovation process."
+        },
+        {
+          "term": "priority",
+          "pos": "noun",
+          "collocations": "top priority; main priority",
+          "meaning": "優先事項；首要任務",
+          "synonyms": [
+            "preference; lead",
+            "precedence; focus"
+          ],
+          "family": "prioritize; prioritized",
+          "sentence": "Officials emphasize that managing public funds responsibly remains a top priority throughout the entire renovation process."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Members of Parliament have officially approved an initial three billion pounds to begin the major revamp of the Parliament building _____.",
+          "options": [
+            "safe",
+            "safely",
+            "safety",
+            "safer"
+          ],
+          "answer": "B",
+          "locator": "副詞修飾動詞片語 (move forward safely)",
+          "explanation": "空格處用來修飾動詞片語 move forward，表示動作進行的方式，因此需要使用副詞 safely（安全地）。"
+        },
+        {
+          "prompt": "While this initial funding has been secured, a final decision regarding a much longer-term and far more expensive restoration project is not expected _____ the year twenty thirty.",
+          "options": [
+            "until",
+            "during",
+            "since",
+            "while"
+          ],
+          "answer": "A",
+          "locator": "介系詞表時間直到 (not... until)",
+          "explanation": "句型「not... until」表示「直到……才……」，說明決策不會在二○三○年之前做出，因此應選 until。"
+        },
+        {
+          "prompt": "Officials emphasize that managing public funds responsibly remains a top priority _____ the entire renovation process.",
+          "options": [
+            "throughout",
+            "between",
+            "among",
+            "beside"
+          ],
+          "answer": "A",
+          "locator": "介系詞表貫穿期間 (throughout the entire renovation process)",
+          "explanation": "表達在整個翻新過程的期間，應使用表示「遍及、在……整段期間」的介系詞 throughout。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Capital Improvement Projects",
+        "passage": "To all department staff, please be advised that our office building will undergo structural improvements starting next month. We have allocated necessary funds to ensure the project runs smoothly. 【1】 of all staff members is our primary concern during this period. We kindly request that everyone follows safety guidelines when entering the construction zones. Furthermore, regular updates will be provided via email so that all employees stay informed. Thank you for your cooperation as we make these improvements. 【2】 questions regarding the schedule, please contact the facilities office. We appreciate your patience as we work to upgrade our workspace. 【3】 future renovations will be discussed in upcoming meetings. Please review the attached document for more details. 【4】 best regards, Management.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Safety",
+              "Safely",
+              "Safe",
+              "Safer"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"Safety of all staff members\")",
+            "explanation": "空格處作為主詞，指所有員工的「安全」，因此需要名詞 Safety。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "For",
+              "At",
+              "On",
+              "In"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"For questions regarding the schedule\")",
+            "explanation": "表「關於……的問題」常用介系詞片語 For questions regarding..."
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "Additional",
+              "Addition",
+              "Additionally",
+              "Add"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"Additional future renovations\")",
+            "explanation": "空格後接名詞 future renovations，需要形容詞 Additional（額外的）來修飾。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "With",
+              "From",
+              "By",
+              "To"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"With best regards, Management\")",
+            "explanation": "信件結語常用搭配「With best regards」表達誠摯問候。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "How much initial funding has been approved by MPs?",
+            "options": [
+              "Three billion pounds",
+              "Thirty billion pounds",
+              "Three million pounds",
+              "Thirty million pounds"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"approved an initial three billion pounds\")",
+            "explanation": "文章第一段明確指出國會議員已批准初步的三十億英鎊（three billion pounds）。"
+          },
+          {
+            "prompt": "When is a decision expected for the longer-term restoration?",
+            "options": [
+              "In the year twenty thirty",
+              "Next month",
+              "Next year",
+              "In twenty twenty-six"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 (\"expected until the year twenty thirty\")",
+            "explanation": "文章第二段指出，關於更長期修復計畫的決定預期要到二○三○年（twenty thirty）才會做出。"
+          },
+          {
+            "prompt": "What do officials emphasize throughout the renovation process?",
+            "options": [
+              "Managing public funds responsibly",
+              "Reducing the building height",
+              "Closing the parliament forever",
+              "Selling historic artifacts"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 (\"managing public funds responsibly\")",
+            "explanation": "文章第三段提到，官員強調負責任地管理公共資金（managing public funds responsibly）是整個過程中的首要任務。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "AI Warning Issued by Doctors as Families Voice Concerns",
+      "summary": "醫生提出人工智慧警告，因為家屬將青少年的死亡歸咎於ChatGPT。",
+      "english": [
+        "Medical professionals have issued a serious warning regarding artificial intelligence systems after grieving families attributed the tragic deaths of their sons to interactions with ChatGPT. The concerned relatives are now demanding greater public awareness concerning the risks young people face when they treat advanced chatbots as genuine companions rather than digital tools.",
+        "The recent development highlights the emotional and psychological dangers that vulnerable users might encounter when forming deep attachments to virtual assistants. According to the reports, experts emphasize that teenagers can easily become overly dependent on these platforms, which lack true human empathy and professional oversight.",
+        "In response to these incidents, advocates and medical experts are urging families, educators, and technology developers to collaborate on educational initiatives. They believe that promoting digital literacy and open communication will help prevent similar tragedies and ensure safer technological experiences for adolescents."
+      ],
+      "translation": [
+        "在哀傷的家屬將兒子的悲慘死亡歸咎於與ChatGPT的互動後，醫療專業人員針對人工智慧系統發出了嚴厲的警告。這些擔憂的親屬現在要求提高公眾意識，關注年輕人將先進聊天機器人視為真正的同伴而非數位工具時所面臨的風險。",
+        "這一最新發展突顯了脆弱用戶在對虛擬助理形成深厚依附時可能遇到的情感與心理危險。根據報導，專家強調青少年很容易過度依賴這些缺乏真正人類同理心與專業監督的平台。",
+        "為了回應這些事件，倡導者與醫療專家正敦促家屬、教育工作者和技術開發人員在教育倡議上進行合作。他們相信，推廣數位素養與開放式溝通將有助於防止類似悲劇，並為青少年確保更安全的科技體驗。"
+      ],
+      "vocabulary": [
+        {
+          "term": "warning",
+          "pos": "noun",
+          "collocations": "issue a warning; serious warning",
+          "meaning": "警告",
+          "synonyms": [
+            "caution; alert",
+            "admonition; notice"
+          ],
+          "family": "warn; warning; warned",
+          "sentence": "Medical professionals have issued a serious warning regarding artificial intelligence systems after grieving families attributed the tragic deaths of their sons to interactions with ChatGPT."
+        },
+        {
+          "term": "families",
+          "pos": "noun",
+          "collocations": "grieving families; concerned families",
+          "meaning": "家庭、家屬",
+          "synonyms": [
+            "households; relatives",
+            "kin; dependents"
+          ],
+          "family": "family; families; familial",
+          "sentence": "Medical professionals have issued a serious warning regarding artificial intelligence systems after grieving families attributed the tragic deaths of their sons to interactions with ChatGPT."
+        },
+        {
+          "term": "awareness",
+          "pos": "noun",
+          "collocations": "public awareness; raise awareness",
+          "meaning": "意識、認知",
+          "synonyms": [
+            "consciousness; understanding",
+            "recognition; mindfulness"
+          ],
+          "family": "aware; awareness; unaware",
+          "sentence": "The concerned relatives are now demanding greater public awareness concerning the risks young people face when they treat advanced chatbots as genuine companions rather than digital tools."
+        },
+        {
+          "term": "risks",
+          "pos": "noun",
+          "collocations": "potential risks; face risks",
+          "meaning": "風險",
+          "synonyms": [
+            "hazards; dangers",
+            "threats; perils"
+          ],
+          "family": "risk; risky; risks",
+          "sentence": "The concerned relatives are now demanding greater public awareness concerning the risks young people face when they treat advanced chatbots as genuine companions rather than digital tools."
+        },
+        {
+          "term": "companions",
+          "pos": "noun",
+          "collocations": "genuine companions; loyal companions",
+          "meaning": "同伴、伴侶",
+          "synonyms": [
+            "friends; associates",
+            "partners; comrades"
+          ],
+          "family": "companion; companions; companionship",
+          "sentence": "The concerned relatives are now demanding greater public awareness concerning the risks young people face when they treat advanced chatbots as genuine companions rather than digital tools."
+        },
+        {
+          "term": "development",
+          "pos": "noun",
+          "collocations": "recent development; new development",
+          "meaning": "發展、進展",
+          "synonyms": [
+            "progress; evolution",
+            "growth; advancement"
+          ],
+          "family": "develop; development; developing",
+          "sentence": "The recent development highlights the emotional and psychological dangers that vulnerable users might encounter when forming deep attachments to virtual assistants."
+        },
+        {
+          "term": "dangers",
+          "pos": "noun",
+          "collocations": "psychological dangers; potential dangers",
+          "meaning": "危險",
+          "synonyms": [
+            "perils; hazards",
+            "risks; threats"
+          ],
+          "family": "danger; dangerous; dangerously",
+          "sentence": "The recent development highlights the emotional and psychological dangers that vulnerable users might encounter when forming deep attachments to virtual assistants."
+        },
+        {
+          "term": "experts",
+          "pos": "noun",
+          "collocations": "medical experts; industry experts",
+          "meaning": "專家",
+          "synonyms": [
+            "specialists; authorities",
+            "professionals; masters"
+          ],
+          "family": "expert; experts; expertise",
+          "sentence": "According to the reports, experts emphasize that teenagers can easily become overly dependent on these platforms, which lack true human empathy and professional oversight."
+        },
+        {
+          "term": "incidents",
+          "pos": "noun",
+          "collocations": "these incidents; tragic incidents",
+          "meaning": "事件",
+          "synonyms": [
+            "events; occurrences",
+            "episodes; accidents"
+          ],
+          "family": "incident; incidents; incidental",
+          "sentence": "In response to these incidents, advocates and medical experts are urging families, educators, and technology developers to collaborate on educational initiatives."
+        },
+        {
+          "term": "initiatives",
+          "pos": "noun",
+          "collocations": "educational initiatives; new initiatives",
+          "meaning": "倡議、新措施",
+          "synonyms": [
+            "proposals; schemes",
+            "programs; projects"
+          ],
+          "family": "initiate; initiative; initiatives",
+          "sentence": "In response to these incidents, advocates and medical experts are urging families, educators, and technology developers to collaborate on educational initiatives."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Medical professionals have issued a serious warning _______ artificial intelligence systems after grieving families attributed tragic deaths to interactions with ChatGPT.",
+          "options": [
+            "regard",
+            "regarding",
+            "regarded",
+            "regardless"
+          ],
+          "answer": "B",
+          "locator": "介系詞片語結構 (regarding 意指「關於」，在此作為介系詞使用)",
+          "explanation": "空格處需要一個介系詞來連接「warning」與受詞「artificial intelligence systems」。「regarding」是合適的介系詞，意指「關於」，其他選項詞性或語意不符。"
+        },
+        {
+          "prompt": "The concerned relatives are now demanding greater public awareness concerning the risks young people face when they treat advanced chatbots _______ genuine companions.",
+          "options": [
+            "as",
+            "like",
+            "for",
+            "with"
+          ],
+          "answer": "A",
+          "locator": "動詞搭配慣用語 (treat A as B 將A視為B)",
+          "explanation": "句型「treat... as...」表示「將……視為……」。此處用「as」來引發身分或功能的對應，為固定搭配用法。"
+        },
+        {
+          "prompt": "Experts emphasize that teenagers can easily become overly dependent _______ these platforms, which lack true human empathy and professional oversight.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "answer": "B",
+          "locator": "形容詞固定搭配 (dependent on 依賴於)",
+          "explanation": "形容詞「dependent」後方通常搭配介系詞「on」來表示「依賴於……」，形成固定片語「dependent on」。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on Digital Wellness and AI Safety",
+        "passage": "Dear Students and Parents, We would like to address recent concerns regarding the safe use of artificial intelligence and virtual assistants. It is vital to remember that AI tools cannot replace genuine human connections. When interacting with chatbots, users should maintain a healthy perspective and avoid forming excessive emotional attachments. 【1】 Faculty members and counselors are available to provide support and guidance whenever needed. We encourage everyone to review our new guidelines on digital literacy. 【2】 These resources are designed to help students navigate online environments safely. Furthermore, teachers will host a workshop next week to discuss healthy technology habits. 【3】 Please check the school portal for further details and schedule updates. We appreciate your cooperation in fostering a secure digital community. 【4】 Sincerely, The Administration",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Therefore",
+              "However",
+              "Instead",
+              "Meanwhile"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Faculty members and counselors are available to provide support...\"",
+            "explanation": "前句提到應避免過度情感依附，因此『因此 (Therefore)』輔導老師隨時可以提供支援，具有合理的因果邏輯關係。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "These resources are designed to help students navigate online environments safely.",
+              "That software was installed on every computer in the laboratory yesterday.",
+              "Those buildings will be renovated during the upcoming summer holiday.",
+              "This equipment requires regular maintenance by certified technicians."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"We encourage everyone to review our new guidelines on digital literacy.\"",
+            "explanation": "前句提及檢視關於數位素養的新指引，空格後句承接說明「這些資源 (These resources) 旨在幫助學生安全地瀏覽網路環境」，前後句意完美銜接。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "Please check the school portal for further details and schedule updates.",
+              "All tuition payments must be submitted before the end of the month.",
+              "The cafeteria menu has been updated with new vegetarian options.",
+              "Library books need to be returned prior to the final examinations."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"teachers will host a workshop next week to discuss healthy technology habits.\"",
+            "explanation": "前句提到老師將舉辦工作坊討論健康的科技習慣，因此『請查看學校入口網站以了解更多詳情與時間表更新』是最合理的後續指示。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Sincerely",
+              "Roughly",
+              "Seldom",
+              "Merely"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"Sincerely, The Administration\"",
+            "explanation": "信件結尾署名前通常使用副詞「Sincerely (謹上 / 誠摯地)」作為標準的商務書信結語。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did grieving families attribute the tragic deaths of their sons to?",
+            "options": [
+              "Interactions with ChatGPT",
+              "Failures in school examinations",
+              "Financial stress and debt",
+              "Physical sports injuries"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"interactions with ChatGPT\"",
+            "explanation": "根據第一段內容，哀傷的家屬將兒子的悲慘死亡歸咎於與ChatGPT的互動（interactions with ChatGPT），因此選A。"
+          },
+          {
+            "prompt": "According to experts, what do artificial intelligence platforms lack?",
+            "options": [
+              "Advanced processing speed",
+              "True human empathy and professional oversight",
+              "Internet connection stability",
+              "Colorful graphic interfaces"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"lack true human empathy and professional oversight\"",
+            "explanation": "第二段指出，這些平台缺乏真正的同理心與專業監督（lack true human empathy and professional oversight），因此選B。"
+          },
+          {
+            "prompt": "What are advocates and medical experts urging families and developers to do?",
+            "options": [
+              "Stop using all computers completely",
+              "Collaborate on educational initiatives",
+              "Invest in artificial intelligence stocks",
+              "Move to another country"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"collaborate on educational initiatives\"",
+            "explanation": "第三段提及倡導者與醫療專家正敦促各方在教育倡議上進行合作（collaborate on educational initiatives），因此選B。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-08": {
     "finance": {
       "title": "Nvidia Legal Officer Testifies Regarding Executive Matters",
