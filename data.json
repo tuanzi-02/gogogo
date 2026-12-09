@@ -1,4 +1,819 @@
 {
+  "2026-12-10": {
+    "finance": {
+      "title": "Nvidia Adjusts CEO Compensation and Warns of Potential Fines",
+      "summary": "晶片巨頭輝達在執行長黃仁勳的行為引發多項調查後，將其薪資降至1美元，並警告可能面臨潛在罰款。",
+      "english": [
+        "Technology company Nvidia has reduced the base salary of its chief executive, Jensen Huang, to just one dollar. This financial adjustment follows an alleged spy scandal involving operations in China, which has raised serious questions among regulators and investors. The executive's conduct has prompted several investigations into the corporation's overall business activities.",
+        "In addition to the salary cut, Nvidia officially warned shareholders about the possibility of potential fines resulting from these ongoing regulatory inquiries. Management acknowledged that scrutinizing conduct across international markets could lead to severe penalties if non-compliance is established by legal authorities.",
+        "The ongoing investigations are expected to impact the organization's legal strategy and internal governance moving forward. Financial analysts note that addressing compliance concerns and managing potential fines will remain critical priorities for the executive team until all official reviews are completed."
+      ],
+      "translation": [
+        "科技公司輝達已將其執行長黃仁勳的底薪降至僅一美元。在此財務調整之前，發生了一起涉及中國業務的涉嫌間諜醜聞，引發了監管機構與投資者的嚴重關切。該執行長 的行為已引發對該企業整體業務活動的多項調查。",
+        "除了減薪之外，輝達還正式向股東發出警告，指出這些持續進行的監管調查可能會帶來潛在罰款。管理層承認，若法律當局確認存在不合規行為，對跨國市場行為的審查可能會導致嚴重的處罰。",
+        "預計持續進行的調查將影響該機構未來的法律策略與內部治理。金融分析師指出，在所有正式審查完成之前，解決合規疑慮並管理潛在罰款仍將是管理團隊的關鍵優先事項。"
+      ],
+      "vocabulary": [
+        {
+          "term": "conduct",
+          "pos": "noun",
+          "collocations": "executive conduct; improper conduct",
+          "meaning": "行為；舉止",
+          "synonyms": [
+            "behavior; demeanor",
+            "actions; performance"
+          ],
+          "family": "conduct; conductor; conducting",
+          "sentence": "The executive's conduct has prompted several investigations into the corporation's overall business activities."
+        },
+        {
+          "term": "investigations",
+          "pos": "noun",
+          "collocations": "ongoing investigations; regulatory investigations",
+          "meaning": "調查",
+          "synonyms": [
+            "inquiries; probes",
+            "examinations; inspections"
+          ],
+          "family": "investigate; investigator; investigative",
+          "sentence": "The executive's conduct has prompted several investigations into the corporation's overall business activities."
+        },
+        {
+          "term": "salary",
+          "pos": "noun",
+          "collocations": "base salary; salary cut",
+          "meaning": "薪資",
+          "synonyms": [
+            "pay; earnings",
+            "compensation; remuneration"
+          ],
+          "family": "salaried; salaries",
+          "sentence": "Technology company Nvidia has reduced the base salary of its chief executive, Jensen Huang, to just one dollar."
+        },
+        {
+          "term": "fines",
+          "pos": "noun",
+          "collocations": "potential fines; financial fines",
+          "meaning": "罰款",
+          "synonyms": [
+            "penalties; sanctions",
+            "charges; fees"
+          ],
+          "family": "fine; fined; fining",
+          "sentence": "In addition to the salary cut, Nvidia officially warned shareholders about the possibility of potential fines resulting from these ongoing regulatory inquiries."
+        },
+        {
+          "term": "scandal",
+          "pos": "noun",
+          "collocations": "spy scandal; corporate scandal",
+          "meaning": "醜聞",
+          "synonyms": [
+            "controversy; outrage",
+            "disgrace; shame"
+          ],
+          "family": "scandalous; scandalize; scandalously",
+          "sentence": "This financial adjustment follows an alleged spy scandal involving operations in China, which has raised serious questions among regulators and investors."
+        },
+        {
+          "term": "shareholders",
+          "pos": "noun",
+          "collocations": "corporate shareholders; notify shareholders",
+          "meaning": "股東",
+          "synonyms": [
+            "stockholders; investors",
+            "stakeholders; owners"
+          ],
+          "family": "shareholding; shares",
+          "sentence": "In addition to the salary cut, Nvidia officially warned shareholders about the possibility of potential fines resulting from these ongoing regulatory inquiries."
+        },
+        {
+          "term": "regulatory",
+          "pos": "adjective",
+          "collocations": "regulatory inquiries; regulatory compliance",
+          "meaning": "監管的；法規的",
+          "synonyms": [
+            "supervisory; administrative",
+            "governmental; statutory"
+          ],
+          "family": "regulate; regulation; regulator",
+          "sentence": "In addition to the salary cut, Nvidia officially warned shareholders about the possibility of potential fines resulting from these ongoing regulatory inquiries."
+        },
+        {
+          "term": "governance",
+          "pos": "noun",
+          "collocations": "internal governance; corporate governance",
+          "meaning": "治理；管理",
+          "synonyms": [
+            "management; oversight",
+            "administration; direction"
+          ],
+          "family": "govern; governor; governmental",
+          "sentence": "The ongoing investigations are expected to impact the organization's legal strategy and internal governance moving forward."
+        },
+        {
+          "term": "compliance",
+          "pos": "noun",
+          "collocations": "compliance concerns; regulatory compliance",
+          "meaning": "合規；遵從",
+          "synonyms": [
+            "conformity; adherence",
+            "observance; agreement"
+          ],
+          "family": "comply; compliant; complying",
+          "sentence": "Financial analysts note that addressing compliance concerns and managing potential fines will remain critical priorities for the executive team until all official reviews are completed."
+        },
+        {
+          "term": "priorities",
+          "pos": "noun",
+          "collocations": "critical priorities; top priorities",
+          "meaning": "優先事項",
+          "synonyms": [
+            "precedences; preferences",
+            "focuses; main concerns"
+          ],
+          "family": "prioritize; priority; prioritization",
+          "sentence": "Financial analysts note that addressing compliance concerns and managing potential fines will remain critical priorities for the executive team until all official reviews are completed."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The executive team pledged to cooperatively address all concerns __________ by government authorities.",
+          "options": [
+            "raising",
+            "raised",
+            "raise",
+            "will raise"
+          ],
+          "answer": "B",
+          "locator": "Passive reduced relative clause modifying 'concerns' (concerns [which were] raised by government authorities)",
+          "explanation": "此處為過去分詞作後位修飾語，修飾名詞 concerns。完整子句原為 concerns which were raised by...，省略關係代名詞與 be 動詞後留下過去分詞 raised。選項 (B) 為正確答案。"
+        },
+        {
+          "prompt": "Due to recent events, the board of directors __________ reduced the chief executive's annual pay to one dollar.",
+          "options": [
+            "official",
+            "officially",
+            "officialize",
+            "officialdom"
+          ],
+          "answer": "B",
+          "locator": "Adverb modifying the main action verb 'reduced'",
+          "explanation": "此處需要一個副詞來修飾主要的過去式動詞 reduced。選項 (B) officially（正式地）為副詞，符合語法與句意。選項 (A) 為形容詞，(C) 為動詞，(D) 為名詞。"
+        },
+        {
+          "prompt": "Management warned shareholders that ongoing inquiries could __________ severe financial penalties.",
+          "options": [
+            "result in",
+            "result from",
+            "resulting to",
+            "results in"
+          ],
+          "answer": "A",
+          "locator": "Modal auxiliary verb 'could' followed by base verb phrase 'result in'",
+          "explanation": "情態助動詞 could 後面須接原形動詞。片語 result in 表示「導致；帶來」，後面接結果（severe financial penalties）。因此選項 (A) result in 為正確答案。result from 意為「起因於」，與句意不符。"
+        }
+      ],
+      "part6": {
+        "title": "Corporate Governance Notice",
+        "passage": "Dear Shareholders,\n\nWe are writing to provide an important update regarding recent regulatory developments. Following inquiries into executive conduct, the company has taken proactive measures to maintain operational integrity. Effective immediately, executive pay has been restructured, and the board 【1】 official oversight procedures across all international divisions.\n\nFurthermore, the leadership team is actively preparing for potential consequences arising from ongoing reviews. We have informed relevant financial authorities that potential fines 【2】 if regulatory non-compliance is confirmed. Management remains fully committed to cooperating with external auditors.\n\n【3】 Work is underway to review existing compliance protocols and enforce stricter supervisory standards. Moving forward, strengthening internal governance 【4】 our highest strategic priority.\n\nThank you for your continued confidence in our organization.\n\nSincerely,\nThe Board of Directors",
+        "questions": [
+          {
+            "prompt": "Choose the best option to fill in blank 【1】.",
+            "options": [
+              "has enhanced",
+              "enhancement",
+              "enhancingly",
+              "to enhance"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 'and the board 【1】 official oversight procedures'",
+            "explanation": "對應主詞 the board，後續需要主要動詞。句意為「董事會已強化官方監督程序」，使用現在完成式 has enhanced 描述已經發生的動作，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best option to fill in blank 【2】.",
+            "options": [
+              "may be imposed",
+              "was imposing",
+              "have imposed",
+              "to impose"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 'that potential fines 【2】 if regulatory non-compliance is confirmed.'",
+            "explanation": "主詞是 potential fines（潛在罰款），被動接受處罰。情態助動詞 may 搭配被動語態 be imposed（可能被處以）最符合句意與文法，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill in blank 【3】.",
+            "options": [
+              "Additional legal counsel has been retained to assist with the ongoing inquiries.",
+              "All retail stores will close early next weekend for staff training.",
+              "Product prices will increase significantly in the next fiscal quarter.",
+              "The company plans to launch a new consumer marketing campaign soon."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 'Work is underway to review existing compliance protocols...'",
+            "explanation": "此段落討論合規與法律審查。選項 (A)「已聘請額外法律顧問協助持續進行的調查」符合上下文脈絡。其他選項與法律調查無關。"
+          },
+          {
+            "prompt": "Choose the best option to fill in blank 【4】.",
+            "options": [
+              "will remain",
+              "remained",
+              "has remained",
+              "remains to"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 'Moving forward, strengthening internal governance 【4】 our highest strategic priority.'",
+            "explanation": "句首有時間副詞 Moving forward（展望未來），指示未來時間，動詞應用未來式 will remain（將保持為），故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news article to answer the questions.",
+        "questions": [
+          {
+            "prompt": "What financial action did Nvidia take regarding its chief executive?",
+            "options": [
+              "It increased his performance bonuses.",
+              "It reduced his base salary to one dollar.",
+              "It granted him additional corporate stock options.",
+              "It suspended all salary payments permanently."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 'Technology company Nvidia has reduced the base salary of its chief executive, Jensen Huang, to just one dollar.'",
+            "explanation": "文章第一段明確指出，輝達公司已將其執行長黃仁勳的底薪削減至僅一美元。因此選項 (B) 為正確答案。"
+          },
+          {
+            "prompt": "What did Nvidia warn shareholders about in its official statement?",
+            "options": [
+              "The possibility of potential fines.",
+              "A complete shutdown of European offices.",
+              "A decrease in consumer demand for electronics.",
+              "An immediate resignation of the entire board."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 'In addition to the salary cut, Nvidia officially warned shareholders about the possibility of potential fines resulting from these ongoing regulatory inquiries.'",
+            "explanation": "文章第二段說明，輝達官方向股東發出警告，指持續進行的監管調查可能會帶來潛在罰款。因此選項 (A) 為正確答案。"
+          },
+          {
+            "prompt": "According to financial analysts, what is expected to remain a critical priority for management?",
+            "options": [
+              "Expanding physical retail stores.",
+              "Addressing compliance concerns and managing potential fines.",
+              "Launching new consumer products in international markets.",
+              "Replacing all internal financial auditing tools."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 'Financial analysts note that addressing compliance concerns and managing potential fines will remain critical priorities for the executive team until all official reviews are completed.'",
+            "explanation": "文章第三段提及，金融分析師指出，在所有官方審查完成前，解決合規疑慮及管理潛在罰款仍是管理團隊的關鍵優先事項。因此選項 (B) 為正確答案。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Maternity Care Overhaul Announced",
+      "summary": "英國政府宣佈投入七千萬英鎊改革產科護理，為每位孕婦配置專屬助產士，但民間團體質疑這些提案無法提升安全性。",
+      "english": [
+        "Following recent public scandals, officials have announced a major overhaul of maternity care services across the region. A total investment of seventy million pounds has been committed to restructure the system and ensure better support for expecting mothers.",
+        "As part of this new initiative, a designated midwife will be assigned to every woman going through maternity care. Authorities hope this dedicated approach will address past failures and improve overall standards within the medical sector.",
+        "However, various campaign groups argue that the current proposals fall short of making maternity care genuinely safer. Critics point out that the announced plans lack sufficient measures to protect patients from recurring risks and systemic issues."
+      ],
+      "translation": [
+        "繼近期的公眾醜聞後，官方宣佈對全區的產科護理服務進行重大改革。總計七千萬英鎊的投資已被投入，以重組該系統並確保給予準媽媽們更好的支持。",
+        "作為這項新計畫的一部分，指定助產士將指派給每位接受產科護理的女性。當局希望這種專屬的做法能解決過去的失誤並提高醫療部門的整體標準。",
+        "然而，各個倡議團體主張目前的提案並未真正讓產科護理更安全。批評者指出，宣佈的計畫缺乏足夠的措施來保護病人免受重複出現的風險與系統性問題的侵害。"
+      ],
+      "vocabulary": [
+        {
+          "term": "scandals",
+          "pos": "noun",
+          "collocations": "public scandals; political scandals",
+          "meaning": "醜聞",
+          "synonyms": [
+            "controversies; disgraces",
+            "outrages; affairs"
+          ],
+          "family": "scandal; scandalous; scandalize",
+          "sentence": "Following recent public scandals, officials have announced a major overhaul of maternity care services across the region."
+        },
+        {
+          "term": "overhaul",
+          "pos": "noun",
+          "collocations": "major overhaul; complete overhaul",
+          "meaning": "全面檢修；徹底改革",
+          "synonyms": [
+            "restructuring; reorganization",
+            "revamp; renovation"
+          ],
+          "family": "overhaul",
+          "sentence": "Following recent public scandals, officials have announced a major overhaul of maternity care services across the region."
+        },
+        {
+          "term": "investment",
+          "pos": "noun",
+          "collocations": "total investment; foreign investment",
+          "meaning": "投資",
+          "synonyms": [
+            "funding; expenditure",
+            "capital; financing"
+          ],
+          "family": "invest; investment; investor",
+          "sentence": "A total investment of seventy million pounds has been committed to restructure the system and ensure better support for expecting mothers."
+        },
+        {
+          "term": "restructure",
+          "pos": "verb",
+          "collocations": "restructure the system; restructure the company",
+          "meaning": "重組；重建",
+          "synonyms": [
+            "reorganize; reshape",
+            "remodel; rearrange"
+          ],
+          "family": "structure; restructure; structural",
+          "sentence": "A total investment of seventy million pounds has been committed to restructure the system and ensure better support for expecting mothers."
+        },
+        {
+          "term": "initiative",
+          "pos": "noun",
+          "collocations": "new initiative; policy initiative",
+          "meaning": "新計畫；倡議",
+          "synonyms": [
+            "proposal; scheme",
+            "enterprise; program"
+          ],
+          "family": "initiate; initiative; initiator",
+          "sentence": "As part of this new initiative, a designated midwife will be assigned to every woman going through maternity care."
+        },
+        {
+          "term": "designated",
+          "pos": "adjective",
+          "collocations": "designated midwife; designated area",
+          "meaning": "指定的",
+          "synonyms": [
+            "assigned; appointed",
+            "allocated; specified"
+          ],
+          "family": "designate; designation; designated",
+          "sentence": "As part of this new initiative, a designated midwife will be assigned to every woman going through maternity care."
+        },
+        {
+          "term": "authorities",
+          "pos": "noun",
+          "collocations": "local authorities; health authorities",
+          "meaning": "當局；官方",
+          "synonyms": [
+            "officials; administration",
+            "government; management"
+          ],
+          "family": "authoritative; authority; authorize",
+          "sentence": "Authorities hope this dedicated approach will address past failures and improve overall standards within the medical sector."
+        },
+        {
+          "term": "campaign",
+          "pos": "noun",
+          "collocations": "campaign groups; election campaign",
+          "meaning": "活動；運動",
+          "synonyms": [
+            "movement; drive",
+            "effort; crusade"
+          ],
+          "family": "campaign; campaigner",
+          "sentence": "However, various campaign groups argue that the current proposals fall short of making maternity care genuinely safer."
+        },
+        {
+          "term": "proposals",
+          "pos": "noun",
+          "collocations": "current proposals; policy proposals",
+          "meaning": "提案；建議",
+          "synonyms": [
+            "suggestions; submissions",
+            "plans; motions"
+          ],
+          "family": "propose; proposal",
+          "sentence": "However, various campaign groups argue that the current proposals fall short of making maternity care genuinely safer."
+        },
+        {
+          "term": "critics",
+          "pos": "noun",
+          "collocations": "outspoken critics; sharp critics",
+          "meaning": "批評者",
+          "synonyms": [
+            "opponents; detractors",
+            "skeptics; reviewers"
+          ],
+          "family": "critic; criticize; criticism; critical",
+          "sentence": "Critics point out that the announced plans lack sufficient measures to protect patients from recurring risks and systemic issues."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "A total investment of seventy million pounds has been committed to restructure the system and ensure better support for expecting ______.",
+          "options": [
+            "mother",
+            "mothers",
+            "motherly",
+            "motherhood"
+          ],
+          "answer": "B",
+          "locator": "名詞複數與所有格結構",
+          "explanation": "句意指「確保給予準媽媽們更好的支持」。expecting mothers 為複數名詞，泛指孕婦們，故選複數名詞 (B) mothers。"
+        },
+        {
+          "prompt": "As part of this new initiative, a designated midwife will be assigned ______ every woman going through maternity care.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          "answer": "A",
+          "locator": "被動語態搭配介系詞",
+          "explanation": "在被動語態中，assign sth/sb to sb 表示「指派某人給某人」。此處表達助產士被指派給每位女性，因此搭配介系詞 to，答案為 (A)。"
+        },
+        {
+          "prompt": "However, various campaign groups argue that the current proposals fall short of making maternity care ______ safer.",
+          "options": [
+            "genuineness",
+            "genuine",
+            "genuinely",
+            "more genuine"
+          ],
+          "answer": "C",
+          "locator": "副詞修飾形容詞",
+          "explanation": "空格後方的 safer 是形容詞比較級，前面需要副詞來修飾，表示程度。genuine 的副詞形式為 genuinely（真正地），故選 (C)。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Healthcare Reform Update",
+        "passage": "To all staff members, please be advised that the health department has announced a major overhaul of maternity care services. 【1】 of seventy million pounds is now committed to improving safety standards across the board. As part of this reform, a designated midwife will be assigned 【2】 every expectant mother. 【3】, several campaign groups have raised concerns, arguing that the proposals fall short of expectations. Management expects that all staff will review these developments and prepare for upcoming training sessions. If you have any questions regarding these changes, please contact the administrative office 【4】 Friday.",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 【1】.",
+            "options": [
+              "Invest",
+              "Investment",
+              "Investing",
+              "Invested"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【1】 of seventy million pounds\"",
+            "explanation": "空格處需要一個名詞作主語，結合上下文金額 seventy million pounds，investment（投資）為正確名詞，故選 (B)。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【2】.",
+            "options": [
+              "to",
+              "on",
+              "by",
+              "in"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"assigned 【2】 every expectant mother\"",
+            "explanation": "動詞 assign 常與介系詞 to 搭配（被指派給某人），故選 (A)。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【3】.",
+            "options": [
+              "Therefore",
+              "Furthermore",
+              "However",
+              "Instead"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"【3】, several campaign groups have raised concerns\"",
+            "explanation": "前句提及官方投入資金改革，後句提及民間團體提出疑慮，前後語氣轉折，因此使用 However（然而），故選 (C)。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【4】.",
+            "options": [
+              "by",
+              "until",
+              "during",
+              "since"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"contact the administrative office 【4】 Friday\"",
+            "explanation": "by 用於表示「在……之前（截止期限）」，符合「在星期五之前聯絡行政辦公室」的語意，故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What triggered the recent announcement regarding maternity care?",
+            "options": [
+              "A series of public scandals",
+              "A successful medical conference",
+              "An increase in newborn babies",
+              "A demand from medical workers"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Following recent public scandals, officials have announced a major overhaul\"",
+            "explanation": "文章第一段明確指出，官方宣佈全面改革是「繼近期的公眾醜聞之後 (Following recent public scandals)」，故選 (A)。"
+          },
+          {
+            "prompt": "How much financial investment has been committed to the maternity care overhaul?",
+            "options": [
+              "Seventy thousand pounds",
+              "Seventy million pounds",
+              "Seventy billion pounds",
+              "Seven million pounds"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"A total investment of seventy million pounds has been committed\"",
+            "explanation": "文章第一段提到總計投資金額為「七千萬英鎊 (seventy million pounds)」，故選 (B)。"
+          },
+          {
+            "prompt": "What is the primary concern raised by campaign groups about the new proposals?",
+            "options": [
+              "They cost too much money.",
+              "They require too many midwives.",
+              "They fail to make maternity care genuinely safer.",
+              "They delay medical treatments too long."
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"campaign groups argue that the current proposals fall short of making maternity care genuinely safer\"",
+            "explanation": "文章第三段指出，倡議團體認為目前的提案「未能使產科護理真正變得更安全 (fall short of making maternity care genuinely safer)」，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Hargreaves Lansdown Cyber-Attack Compromises Personal Data",
+      "summary": "英國金融企業哈格里夫斯蘭斯登（Hargreaves Lansdown）遭受網路攻擊，導致國民保險號碼、帳戶資訊、姓名以及出生日期等個人資料外洩。",
+      "english": [
+        "A recent cyber-attack on Hargreaves Lansdown resulted in the theft of National Insurance numbers and account information. Security experts confirmed that the breach exposed sensitive data belonging to multiple clients.",
+        "The incident also compromised other essential personal information, including names and dates of birth. The organization is currently reviewing its digital security measures to prevent future unauthorized access.",
+        "Affected individuals have been advised to monitor their financial accounts closely for any suspicious activity. Further investigations are underway to determine the exact scope of the security compromise."
+      ],
+      "translation": [
+        "最近對哈格里夫斯蘭斯登（Hargreaves Lansdown）的網路攻擊導致國民保險號碼和帳戶資訊被竊取。安全專家證實，此次漏洞暴露了屬於多位客戶的敏感資料。",
+        "該事件還洩漏了其他必要的個人資訊，包括姓名和出生日期。該組織目前正在審查其數位安全措施，以防止未來未授權的存取。",
+        "受影響的個人已被建議密切監控其財務帳戶是否有任何可疑活動。進一步的調查正在進行中，以確定安全受損的確切範圍。"
+      ],
+      "vocabulary": [
+        {
+          "term": "cyber-attack",
+          "pos": "noun",
+          "collocations": "launch a cyber-attack; prevent a cyber-attack",
+          "meaning": "網路攻擊",
+          "synonyms": [
+            "digital assault; online attack",
+            "hacker intrusion; electronic breach"
+          ],
+          "family": "cyber-attack",
+          "sentence": "A recent cyber-attack on Hargreaves Lansdown resulted in the theft of National Insurance numbers and account information."
+        },
+        {
+          "term": "theft",
+          "pos": "noun",
+          "collocations": "identity theft; prevent theft",
+          "meaning": "竊取，盜竊",
+          "synonyms": [
+            "stealing; robbery",
+            "burglary; pilferage"
+          ],
+          "family": "thief; thieve; theft",
+          "sentence": "A recent cyber-attack on Hargreaves Lansdown resulted in the theft of National Insurance numbers and account information."
+        },
+        {
+          "term": "information",
+          "pos": "noun",
+          "collocations": "account information; personal information",
+          "meaning": "資訊，資料",
+          "synonyms": [
+            "data; details",
+            "facts; intelligence"
+          ],
+          "family": "inform; informative; information",
+          "sentence": "A recent cyber-attack on Hargreaves Lansdown resulted in the theft of National Insurance numbers and account information."
+        },
+        {
+          "term": "confirm",
+          "pos": "verb",
+          "collocations": "confirm details; confirm appointment",
+          "meaning": "證實，確認",
+          "synonyms": [
+            "verify; validate",
+            "affirm; corroborate"
+          ],
+          "family": "confirmation; confirmed; confirming",
+          "sentence": "Security experts confirmed that the breach exposed sensitive data belonging to multiple clients."
+        },
+        {
+          "term": "expose",
+          "pos": "verb",
+          "collocations": "expose data; expose risks",
+          "meaning": "暴露，揭露",
+          "synonyms": [
+            "reveal; disclose",
+            "uncover; display"
+          ],
+          "family": "exposure; exposed; exposing",
+          "sentence": "Security experts confirmed that the breach exposed sensitive data belonging to multiple clients."
+        },
+        {
+          "term": "incident",
+          "pos": "noun",
+          "collocations": "security incident; report an incident",
+          "meaning": "事件，事故",
+          "synonyms": [
+            "event; occurrence",
+            "episode; situation"
+          ],
+          "family": "incidental; incidence; incident",
+          "sentence": "The incident also compromised other essential personal information, including names and dates of birth."
+        },
+        {
+          "term": "compromise",
+          "pos": "verb",
+          "collocations": "compromise security; compromise data",
+          "meaning": "危及，損害，洩漏",
+          "synonyms": [
+            "undermine; jeopardize",
+            "weaken; endanger"
+          ],
+          "family": "compromised; compromising; compromise",
+          "sentence": "The incident also compromised other essential personal information, including names and dates of birth."
+        },
+        {
+          "term": "measure",
+          "pos": "noun",
+          "collocations": "security measure; take measures",
+          "meaning": "措施，方法",
+          "synonyms": [
+            "action; step",
+            "policy; precaution"
+          ],
+          "family": "measurement; measured; measure",
+          "sentence": "The organization is currently reviewing its digital security measures to prevent future unauthorized access."
+        },
+        {
+          "term": "monitor",
+          "pos": "verb",
+          "collocations": "monitor accounts; monitor closely",
+          "meaning": "監控，監測",
+          "synonyms": [
+            "observe; track",
+            "watch; supervise"
+          ],
+          "family": "monitoring; monitored; monitor",
+          "sentence": "Affected individuals have been advised to monitor their financial accounts closely for any suspicious activity."
+        },
+        {
+          "term": "investigation",
+          "pos": "noun",
+          "collocations": "further investigation; conduct an investigation",
+          "meaning": "調查",
+          "synonyms": [
+            "probe; inquiry",
+            "examination; scrutiny"
+          ],
+          "family": "investigate; investigating; investigation",
+          "sentence": "Further investigations are underway to determine the exact scope of the security compromise."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Security experts confirmed that the breach exposed sensitive data _______ to multiple clients.",
+          "options": [
+            "belong",
+            "belongs",
+            "belonging",
+            "belonged"
+          ],
+          "answer": "C",
+          "locator": "分詞片語修飾名詞",
+          "explanation": "空格處需要一個分詞片語來後置修飾前面的名詞 \"sensitive data\"。data 與 belong 之間是主動關係（屬於），因此使用現在分詞 \"belonging\"。"
+        },
+        {
+          "prompt": "Affected individuals have been advised _______ their financial accounts closely.",
+          "options": [
+            "monitor",
+            "to monitor",
+            "monitoring",
+            "monitored"
+          ],
+          "answer": "B",
+          "locator": "be advised to 原形動詞",
+          "explanation": "片語 \"be advised to do sth\" 意為「被建議做某事」，因此空格處應填入不定詞 \"to monitor\"。"
+        },
+        {
+          "prompt": "Further investigations are underway _______ the exact scope of the breach.",
+          "options": [
+            "determine",
+            "determined",
+            "determining",
+            "to determine"
+          ],
+          "answer": "D",
+          "locator": "不定詞表示目的",
+          "explanation": "句意表達調查正在進行中「為了」確定漏洞的確切範圍，此處用不定詞 \"to determine\" 表目的。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on Client Data Security",
+        "passage": "Dear Clients, We are writing to inform you about a recent security incident. 【1】 our ongoing review, we discovered that certain account details were compromised. Please be assured that we are taking immediate steps 【2】 our digital infrastructure. We strongly recommend that you 【3】 your financial records regularly for any unusual activities. Should you have any questions, our support team is ready to 【4】 assistance.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "During",
+              "While",
+              "On",
+              "In"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 our ongoing review\"",
+            "explanation": "空格後接名詞片語 \"our ongoing review\"，表示在審查期間，因此使用介系詞 \"During\"。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "strengthen",
+              "to strengthen",
+              "strengthening",
+              "strengthened"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"taking immediate steps 【2】 our digital infrastructure\"",
+            "explanation": "「採取步驟去加強」表目的，應使用不定詞 \"to strengthen\"。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "check",
+              "checks",
+              "checked",
+              "checking"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"recommend that you 【3】 your financial records\"",
+            "explanation": "在 \"recommend that S (should) + 原形動詞\" 的句型中，動詞需使用原形 \"check\"。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "provide",
+              "provide with",
+              "providing",
+              "provided"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"is ready to 【4】 assistance\"",
+            "explanation": "片語 \"be ready to do sth\" 後接原形動詞，因此選 \"provide\"。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What types of information were reported stolen in the cyber-attack?",
+            "options": [
+              "Medical records and passwords",
+              "National Insurance numbers and account information",
+              "Vehicle registration and home addresses",
+              "Employment history and tax returns"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"resulted in the theft of National Insurance numbers and account information\"",
+            "explanation": "文章第一段明確指出，網路攻擊導致國民保險號碼和帳戶資訊被竊取。"
+          },
+          {
+            "prompt": "What else was compromised in the incident according to the text?",
+            "options": [
+              "Names and dates of birth",
+              "Credit card expiration dates",
+              "Office phone numbers",
+              "Employee performance reviews"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"including names and dates of birth\"",
+            "explanation": "文章第二段指出該事件還洩漏了其他個人資訊，包括姓名和出生日期。"
+          },
+          {
+            "prompt": "What has been recommended to affected individuals?",
+            "options": [
+              "To close all their accounts immediately",
+              "To change their employment status",
+              "To monitor their financial accounts closely",
+              "To contact the police directly"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"monitor their financial accounts closely\"",
+            "explanation": "文章第三段提到，受影響的個人已被建議密切監控其財務帳戶。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-09": {
     "finance": {
       "title": "Corporate Executive Faces Charges Over Diverted Semiconductor Shipments",
