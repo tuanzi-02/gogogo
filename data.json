@@ -1,4 +1,819 @@
 {
+  "2026-12-11": {
+    "finance": {
+      "title": "Nvidia Plans Sales Model Overhaul",
+      "summary": "輝達執行長黃仁勳表示，由於走私疑慮與國家安全擔憂，該公司將改革晶片銷售模式。",
+      "english": [
+        "Chief executive Huang told lawmakers that the firm will overhaul its chip sales model. This decision comes shortly after he admitted that artificial intelligence chips were smuggled into China.",
+        "The recent smuggling revelations have created serious concerns regarding national security among United States officials. Lawmakers are closely monitoring how the technology reaches restricted markets.",
+        "Nvidia hopes that changing the sales approach will address these growing security fears. Further details about the new framework are expected to be announced soon."
+      ],
+      "translation": [
+        "執行長黃告訴議員，該公司將徹底改革其晶片銷售模式。此決定是在他承認人工智慧晶片被走私到中國後不久作出的。",
+        "最近的走私揭露引起了美國官方對國家安全的嚴重擔憂。議員們正在密切監控該技術如何到達受限制的市場。",
+        "輝達希望改變銷售方法能解決這些不斷增長的安全恐懼。關於新框架的更多細節預計將很快公布。"
+      ],
+      "vocabulary": [
+        {
+          "term": "chief",
+          "pos": "noun",
+          "collocations": "chief executive; chief officer",
+          "meaning": "首領、主管",
+          "synonyms": [
+            "leader; head",
+            "director; manager"
+          ],
+          "family": "chiefly; chief",
+          "sentence": "Chief executive Huang told lawmakers that the firm will overhaul its chip sales model."
+        },
+        {
+          "term": "executive",
+          "pos": "noun",
+          "collocations": "executive officer; top executive",
+          "meaning": "行政人員、高階主管",
+          "synonyms": [
+            "manager; director",
+            "administrator; officer"
+          ],
+          "family": "execute; executive",
+          "sentence": "Chief executive Huang told lawmakers that the firm will overhaul its chip sales model."
+        },
+        {
+          "term": "firm",
+          "pos": "noun",
+          "collocations": "law firm; private firm",
+          "meaning": "公司、企業",
+          "synonyms": [
+            "company; corporation",
+            "business; enterprise"
+          ],
+          "family": "firmly; firmness",
+          "sentence": "Chief executive Huang told lawmakers that the firm will overhaul its chip sales model."
+        },
+        {
+          "term": "overhaul",
+          "pos": "verb",
+          "collocations": "overhaul a system; overhaul a model",
+          "meaning": "徹底檢查、改革",
+          "synonyms": [
+            "revamp; reorganize",
+            "update; reform"
+          ],
+          "family": "overhaul",
+          "sentence": "Chief executive Huang told lawmakers that the firm will overhaul its chip sales model."
+        },
+        {
+          "term": "model",
+          "pos": "noun",
+          "collocations": "sales model; business model",
+          "meaning": "型號、模式",
+          "synonyms": [
+            "system; framework",
+            "pattern; design"
+          ],
+          "family": "model; modeling",
+          "sentence": "Chief executive Huang told lawmakers that the firm will overhaul its chip sales model."
+        },
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "make a decision; final decision",
+          "meaning": "決定、決策",
+          "synonyms": [
+            "resolution; conclusion",
+            "choice; judgment"
+          ],
+          "family": "decide; decisive",
+          "sentence": "This decision comes shortly after he admitted that artificial intelligence chips were smuggled into China."
+        },
+        {
+          "term": "artificial",
+          "pos": "adjective",
+          "collocations": "artificial intelligence; artificial material",
+          "meaning": "人工的、人造的",
+          "synonyms": [
+            "synthetic; man-made",
+            "fake; imitation"
+          ],
+          "family": "artificially; artificiality",
+          "sentence": "This decision comes shortly after he admitted that artificial intelligence chips were smuggled into China."
+        },
+        {
+          "term": "security",
+          "pos": "noun",
+          "collocations": "national security; security system",
+          "meaning": "安全、保全",
+          "synonyms": [
+            "safety; protection",
+            "defense; safeguard"
+          ],
+          "family": "secure; securely",
+          "sentence": "The recent smuggling revelations have created serious concerns regarding national security among United States officials."
+        },
+        {
+          "term": "approach",
+          "pos": "noun",
+          "collocations": "new approach; sales approach",
+          "meaning": "方法、途徑",
+          "synonyms": [
+            "method; strategy",
+            "system; technique"
+          ],
+          "family": "approach; approachable",
+          "sentence": "Nvidia hopes that changing the sales approach will address these growing security fears."
+        },
+        {
+          "term": "framework",
+          "pos": "noun",
+          "collocations": "new framework; legal framework",
+          "meaning": "框架、結構",
+          "synonyms": [
+            "structure; system",
+            "outline; skeleton"
+          ],
+          "family": "framework",
+          "sentence": "Further details about the new framework are expected to be announced soon."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Chief executive Huang told lawmakers that the firm will _____ its chip sales model next quarter.",
+          "options": [
+            "A) overhaul",
+            "B) overhauls",
+            "C) overhauled",
+            "D) overhauling"
+          ],
+          "answer": "A",
+          "locator": "助動詞 will 後方需接原形動詞",
+          "explanation": "句中 will 為助動詞，其後必須接原形動詞，故選 (A) overhaul。"
+        },
+        {
+          "prompt": "The recent smuggling revelations have created serious concerns _____ national security.",
+          "options": [
+            "A) in",
+            "B) on",
+            "C) regarding",
+            "D) at"
+          ],
+          "answer": "C",
+          "locator": "介系詞與分詞用法",
+          "explanation": "空格處需要一個介系詞來連接 concerns 與 national security，regarding（關於）在此語意最為通順，故選 (C)。"
+        },
+        {
+          "prompt": "Nvidia hopes that changing the sales approach will address _____ growing security fears.",
+          "options": [
+            "A) these",
+            "B) this",
+            "C) that",
+            "D) it"
+          ],
+          "answer": "A",
+          "locator": "指示代名詞與複數名詞搭配",
+          "explanation": "空格後方的名詞 fears 為複數形，因此需要使用複數指示代名詞 these，故選 (A)。"
+        }
+      ],
+      "part6": {
+        "title": "Memo on Corporate Compliance",
+        "passage": "To all staff members: As you know, maintaining national security is a top priority for our company. Recently, we must 【1】 our sales procedures to prevent any unauthorized shipments. Every department head should review their current protocols. Please ensure that all client orders comply strictly with government regulations. We will host a mandatory briefing session to discuss these updates. Your cooperation is greatly appreciated as we implement this new 【2】. If you have any questions, please contact the compliance office. We thank you for your prompt attention to this matter. Best regards, Management. 【3】 we move forward, let us maintain high ethical standards. Thank you for your continued dedication and 【4】.",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 1.",
+            "options": [
+              "A) review",
+              "B) overhaul",
+              "C) neglect",
+              "D) delay"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"we must 【1】 our sales procedures\"",
+            "explanation": "根據上下文，公司必須「徹底改革 (overhaul)」銷售程序以防止未授權的出貨，故選 (B)。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 2.",
+            "options": [
+              "A) model",
+              "B) product",
+              "C) shipment",
+              "D) law"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"implement this new 【2】\"",
+            "explanation": "前文提到改變銷售模式，此處指落實這項新「模式 (model)」，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 3.",
+            "options": [
+              "A) Before",
+              "B) As",
+              "C) Unless",
+              "D) Although"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"【3】 we move forward\"",
+            "explanation": "表示「隨著」我們向前邁進，應使用連接詞 As，故選 (B)。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 4.",
+            "options": [
+              "A) confusion",
+              "B) error",
+              "C) support",
+              "D) delay"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"continued dedication and 【4】\"",
+            "explanation": "結合 dedication（奉獻），此處需要正面的名詞，即「支持 (support)」，故選 (C)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "What did Huang admit to lawmakers?",
+            "options": [
+              "A) Sales dropped significantly",
+              "B) AI chips were smuggled into China",
+              "C) New offices opened abroad",
+              "D) Production was halted entirely"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"he admitted that artificial intelligence chips were smuggled into China\"",
+            "explanation": "文章第一段明確指出黃承認人工智慧晶片被走私到中國，故選 (B)。"
+          },
+          {
+            "prompt": "Why are United States officials concerned?",
+            "options": [
+              "A) Due to national security issues from smuggling",
+              "B) Because of high manufacturing costs",
+              "C) Due to a lack of trained engineers",
+              "D) Because of delayed shipping schedules"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"created serious concerns regarding national security\"",
+            "explanation": "第二段指出走私揭露引發了對國家安全的嚴重擔憂，故選 (A)。"
+          },
+          {
+            "prompt": "What does Nvidia plan to do next?",
+            "options": [
+              "A) Cancel all foreign contracts",
+              "B) Halt chip production",
+              "C) Overhaul its chip sales model",
+              "D) Sue the lawmakers"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"the firm will overhaul its chip sales model\"",
+            "explanation": "文章提到公司將改革其晶片銷售模式，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Government Tightens Visa Rules While Protecting Construction Roles",
+      "summary": "最新簽證規定進一步收緊，預計使32項職位的招募難度增加，但與營建相關的工作免於重大變動，獲得有效保護。",
+      "english": [
+        "Officials have decided to introduce stricter visa requirements that will affect dozens of employment categories across the nation. Under the newly adjusted policy, employers will encounter greater difficulty when trying to hire overseas staff for 32 designated roles. The decision represents another step by policymakers to regulate labor inflows and manage current immigration pathways.",
+        "Despite the wider restrictions, the administration has decided that occupations linked to construction will be shielded from major changes. Industry leaders had voiced concern about workforce capacity, so authorities chose to exempt these specific positions from the harshest adjustments. As a result, firms operating in the building sector will retain relatively flexible conditions for their ongoing projects.",
+        "Labor analysts note that the targeted adjustments will require affected organizations to revise their recruitment plans quickly. While building companies can maintain stability under the policy exception, companies depending on the other 32 roles must adapt to the new framework. Observers will monitor how these contrasting rules impact overall economic output in the coming quarters."
+      ],
+      "translation": [
+        "官員已決定推行更嚴格的簽證要求，這將影響全國數十個就業類別。在最新調整的政策下，雇主在嘗試為32個指定職位招募海外員工時將面臨更大困難。這項決定代表決策者在規範勞動力流入及管理現行移民途徑方面又邁出了一步。",
+        "儘管限制範圍擴大，政府仍決定與營建相關的職業將免受重大變動的衝擊。業界領袖先前對勞動力缺口表示擔憂，因此主管機關選擇讓這些特定職位免於最嚴格的調整。因此，在建築領域營運的企業將能為其進行中的專案保留相對靈活的條件。",
+        "勞動力分析師指出，這些具針對性的調整將要求受影響的機構迅速修改其招募計畫。雖然建築公司在政策例外下得以維持穩定，但依賴其餘32個職位的公司則必須適應新的體制架構。觀察人士將持續關注這些截然不同的規定在未來幾季對整體經濟產出的影響。"
+      ],
+      "vocabulary": [
+        {
+          "term": "stricter",
+          "pos": "adj.",
+          "collocations": "stricter requirements; stricter regulations",
+          "meaning": "更嚴格的",
+          "synonyms": [
+            "more stringent; more rigorous",
+            "tighter; firmer"
+          ],
+          "family": "strict; strictly; strictness",
+          "sentence": "Officials have decided to introduce stricter visa requirements that will affect dozens of employment categories across the nation."
+        },
+        {
+          "term": "encounter",
+          "pos": "v.",
+          "collocations": "encounter difficulty; encounter opposition",
+          "meaning": "遇到，面臨",
+          "synonyms": [
+            "face; experience",
+            "confront; run into"
+          ],
+          "family": "encounter; encounterable",
+          "sentence": "Under the newly adjusted policy, employers will encounter greater difficulty when trying to hire overseas staff for 32 designated roles."
+        },
+        {
+          "term": "designated",
+          "pos": "adj.",
+          "collocations": "designated roles; designated areas",
+          "meaning": "指定的，選定的",
+          "synonyms": [
+            "specified; appointed",
+            "assigned; selected"
+          ],
+          "family": "designate; designation; designator",
+          "sentence": "Under the newly adjusted policy, employers will encounter greater difficulty when trying to hire overseas staff for 32 designated roles."
+        },
+        {
+          "term": "regulate",
+          "pos": "v.",
+          "collocations": "regulate labor; regulate industries",
+          "meaning": "規範，管制",
+          "synonyms": [
+            "control; govern",
+            "monitor; supervise"
+          ],
+          "family": "regulation; regulatory; regulator",
+          "sentence": "The decision represents another step by policymakers to regulate labor inflows and manage current immigration pathways."
+        },
+        {
+          "term": "shielded",
+          "pos": "v.",
+          "collocations": "shielded from; adequately shielded",
+          "meaning": "保護，庇護",
+          "synonyms": [
+            "protected; guarded",
+            "sheltered; safeguarded"
+          ],
+          "family": "shield; shieldable",
+          "sentence": "Despite the wider restrictions, the administration has decided that occupations linked to construction will be shielded from major changes."
+        },
+        {
+          "term": "exempt",
+          "pos": "v.",
+          "collocations": "exempt positions; exempt individuals",
+          "meaning": "免除，豁免",
+          "synonyms": [
+            "excuse; release",
+            "spare; exclude"
+          ],
+          "family": "exemption; exemptive",
+          "sentence": "Industry leaders had voiced concern about workforce capacity, so authorities chose to exempt these specific positions from the harshest adjustments."
+        },
+        {
+          "term": "flexible",
+          "pos": "adj.",
+          "collocations": "flexible conditions; flexible schedule",
+          "meaning": "靈活的，彈性的",
+          "synonyms": [
+            "adaptable; adjustable",
+            "pliable; versatile"
+          ],
+          "family": "flexibility; flexibly",
+          "sentence": "As a result, firms operating in the building sector will retain relatively flexible conditions for their ongoing projects."
+        },
+        {
+          "term": "recruitment",
+          "pos": "n.",
+          "collocations": "recruitment plans; recruitment process",
+          "meaning": "招募，招聘",
+          "synonyms": [
+            "hiring; staffing",
+            "enlistment; sourcing"
+          ],
+          "family": "recruit; recruiter",
+          "sentence": "Labor analysts note that the targeted adjustments will require affected organizations to revise their recruitment plans quickly."
+        },
+        {
+          "term": "framework",
+          "pos": "n.",
+          "collocations": "new framework; legal framework",
+          "meaning": "體制，架構",
+          "synonyms": [
+            "system; structure",
+            "scheme; model"
+          ],
+          "family": "frame; framing",
+          "sentence": "While building companies can maintain stability under the policy exception, companies depending on the other 32 roles must adapt to the new framework."
+        },
+        {
+          "term": "contrasting",
+          "pos": "adj.",
+          "collocations": "contrasting rules; contrasting opinions",
+          "meaning": "截然不同的，對比鮮明的",
+          "synonyms": [
+            "differing; opposing",
+            "divergent; conflicting"
+          ],
+          "family": "contrast; contrastingly",
+          "sentence": "Observers will monitor how these contrasting rules impact overall economic output in the coming quarters."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Because the ministry updated the guidelines, human resources managers must review their hiring criteria ______ than before.",
+          "options": [
+            "careful",
+            "carefully",
+            "more carefully",
+            "most careful"
+          ],
+          "answer": "C",
+          "locator": "than before",
+          "explanation": "句中出現比較級結構 than before，且空格是用來修飾動詞 review，因此需要副詞的比較級型態 more carefully。選項 (A) 為原級形容詞，(B) 為原級副詞，(D) 為最高級形容詞，皆不符文法。"
+        },
+        {
+          "prompt": "Construction enterprises are relieved that their primary occupations were ______ from the newly announced employment barriers.",
+          "options": [
+            "exempted",
+            "exemption",
+            "exempting",
+            "exempts"
+          ],
+          "answer": "A",
+          "locator": "were ______ from",
+          "explanation": "空格位於 be 動詞 were 之後，與介系詞 from 搭配，表達被動語態「被豁免於……」，因此需要填入過去分詞 exempted。選項 (B) 為名詞，(C) 為現在分詞，(D) 為第三人稱單數動詞。"
+        },
+        {
+          "prompt": "Any company that ______ foreign labor for the designated roles will encounter tighter verification procedures.",
+          "options": [
+            "seeks",
+            "seeking",
+            "seek",
+            "are seeking"
+          ],
+          "answer": "A",
+          "locator": "Any company that",
+          "explanation": "關係代名詞 that 引導的關係子句修飾先行詞單數名詞 Any company，因此子句中的動詞必須使用單數形式 seeks。選項 (B) 為分詞缺乏主動詞，(C) 為複數形動詞，(D) 為複數動詞片語。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Human Resources Update on Work Permits",
+        "passage": "To: All Department Directors\nFrom: Talent Acquisition Office\nDate: December 11, 2026\nSubject: Recent Policy Revisions\n\nWe are issuing this advisory regarding the latest government announcement on employment permits. Stricter standards will soon apply across various sectors, making overseas hiring significantly more complex. 【1】 However, the administration confirmed that positions related to construction are completely protected from the new constraints.\n\nFor our civil engineering projects, this exemption means that current hiring timelines will not be disrupted. We will continue to process applications for site personnel under existing guidelines. 【2】 This stability allows our project leads to maintain operations without unexpected staffing shortages.\n\nIn contrast, departments seeking talent in the 32 non-exempt categories must prepare for stricter rules. Candidates applying for these roles will 【3】 heightened administrative assessments. Our department is currently preparing an updated compliance manual to guide team leaders through these new requirements.\n\nWe encourage all hiring managers to attend an information session next Tuesday. 【4】 We appreciate your cooperation as we navigate these changing labor regulations.",
+        "questions": [
+          {
+            "prompt": "Choose the best option to complete blank 【1】.",
+            "options": [
+              "In particular, 32 distinct roles will experience increased recruitment difficulties.",
+              "Our overall revenue increased remarkably during the third quarter.",
+              "The building schedule has already been delayed due to bad weather.",
+              "Consequently, all international travel has been permanently banned."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Stricter standards will soon apply across various sectors\"",
+            "explanation": "前句提及海外招募將更為複雜，後句以 However 轉折指出營建職位獲得保護，因此中間填入具體說明有 32 個特定職位將面臨招募困難的 (A) 最為連貫合理。其他選項偏離政府簽證政策主題。"
+          },
+          {
+            "prompt": "Choose the best option to complete blank 【2】.",
+            "options": [
+              "consequently",
+              "nevertheless",
+              "furthermore",
+              "similarly"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"We will continue to process applications\"",
+            "explanation": "前句說明營建工程申請流程不受影響將依循原規定，後句進一步補充說明「此外，這項穩定性有助專案負責人避免缺工」，屬遞進補充關係，故選 furthermore (C)。"
+          },
+          {
+            "prompt": "Choose the best option to complete blank 【3】.",
+            "options": [
+              "face",
+              "facing",
+              "faced",
+              "faces"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"will 【3】 heightened administrative assessments\"",
+            "explanation": "空格前面為助動詞 will，後方需接原形動詞構成未來式，因此正確答案為原形動詞 face (A)。"
+          },
+          {
+            "prompt": "Choose the best option to complete blank 【4】.",
+            "options": [
+              "Please submit your resignation letter directly to the director.",
+              "Registration details and a link to the briefing will follow shortly.",
+              "The company cafeteria will be closed for renovation next week.",
+              "All overseas suppliers must reduce their prices immediately."
+            ],
+            "answer": "B",
+            "locator": "第 4 段 \"attend an information session next Tuesday\"",
+            "explanation": "前文邀請經理人參加下週二的說明會，因此後續銜接提供「報名資訊與簡報連結隨後附上」的 (B) 最合乎邏輯。其他選項與說明會完全無關。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "According to the report, what change will employers face regarding the 32 designated roles?",
+            "options": [
+              "They will be completely prohibited from employing international workers.",
+              "They will encounter greater obstacles when recruiting overseas staff.",
+              "They must increase salaries for existing construction employees.",
+              "They are required to terminate all active foreign worker contracts."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"employers will encounter greater difficulty when trying to hire overseas staff for 32 designated roles\"",
+            "explanation": "第一段明確指出，新政策下雇主在為32個指定職位招募海外員工時將面臨更大困難 (encounter greater difficulty / obstacles)，故選 (B)。"
+          },
+          {
+            "prompt": "Why are construction-related occupations treated differently under the new rules?",
+            "options": [
+              "Officials decided to shield them after concerns were raised regarding workforce capacity.",
+              "The sector has fully eliminated its need for overseas specialists.",
+              "Building companies have already reduced their total number of active projects.",
+              "The administration plans to shut down all civil construction developments."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Industry leaders had voiced concern about workforce capacity, so authorities chose to exempt these specific positions\"",
+            "explanation": "第二段提到，業界領袖對勞動力容量（缺工問題）表達擔憂，主管機關因而決定保護營建相關職業，使其免於最嚴格的限制，故選 (A)。"
+          },
+          {
+            "prompt": "What are organizations affected by the restrictions expected to do?",
+            "options": [
+              "Cancel all operations across the entire building industry.",
+              "Promptly adjust their recruitment strategies.",
+              "Discontinue all existing public policy research.",
+              "Appeal to the courts to overturn all visa standards."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"will require affected organizations to revise their recruitment plans quickly\"",
+            "explanation": "第三段指出，勞動力分析師表示受影響的機構必須迅速修改其招募計畫 (revise their recruitment plans quickly / promptly adjust recruitment strategies)，故選 (B)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Debate Over Australian Copyright Rules for Artificial Intelligence",
+      "summary": "人工智慧公司希望澳洲修改版權法規，但當地藝術家強烈反對，擔憂法律保障遭削弱恐使澳洲在國際上遭到孤立。",
+      "english": [
+        "Artificial intelligence enterprises are currently urging Australia to update its copyright laws to accommodate new technological developments. Representatives from the tech sector argue that modern legal frameworks should better reflect how digital tools process data. However, the proposal has encountered immediate resistance from creators across the nation.",
+        "Artists are strongly protesting against the suggested legal adjustments, expressing deep concern over their creative rights. They fear that relaxing existing regulations could significantly weaken copyright protection. According to these creative workers, diminishing their legal safeguards would create severe disadvantages for local talent trying to protect original content.",
+        "Furthermore, critics warn of broader international consequences if the country decides to implement these regulatory modifications. Opponents caution that lowering intellectual property standards might damage the nation's global reputation, turning it into an isolated state. As discussions continue, officials must carefully weigh technological advancement against the fundamental rights of content creators."
+      ],
+      "translation": [
+        "人工智慧企業目前正敦促澳洲更新其版權法律，以配合新的技術發展。科技界的代表認為，現代法律架構應當更好地反映數位工具處理數據的方式。然而，這項提議遭到了全國創作者的立即抵制。",
+        "藝術家們強烈抗議這些被提出的法規調整，對他們的創作權利表達了深切擔憂。他們擔心放寬現行規範可能會大幅削弱版權保護。據這些創作工作者所述，減少他們的法律保障將使試圖保護原創內容的在地人才陷入極大劣勢。",
+        "此外，批評人士警告，若該國決定實施這些法規修改，將會產生更廣泛的國際影響。反對者告誡，降低智慧財產權標準可能會損害該國的全球聲譽，使其成為孤立的國家。隨著討論持續進行，官員們必須在技術進步與內容創作者的基本權利之間謹慎權衡。"
+      ],
+      "vocabulary": [
+        {
+          "term": "enterprises",
+          "pos": "n.",
+          "collocations": "commercial enterprises; state-owned enterprises",
+          "meaning": "企業；公司",
+          "synonyms": [
+            "companies; firms",
+            "corporations; businesses"
+          ],
+          "family": "enterprise; enterprising",
+          "sentence": "Artificial intelligence enterprises are currently urging Australia to update its copyright laws to accommodate new technological developments."
+        },
+        {
+          "term": "accommodate",
+          "pos": "v.",
+          "collocations": "accommodate changes; accommodate needs",
+          "meaning": "順應；迎合；容納",
+          "synonyms": [
+            "adapt to; adjust to",
+            "fit; cater to"
+          ],
+          "family": "accommodating; accommodation",
+          "sentence": "Artificial intelligence enterprises are currently urging Australia to update its copyright laws to accommodate new technological developments."
+        },
+        {
+          "term": "frameworks",
+          "pos": "n.",
+          "collocations": "regulatory frameworks; legal frameworks",
+          "meaning": "框架；體系；架構",
+          "synonyms": [
+            "structures; systems",
+            "guidelines; schemes"
+          ],
+          "family": "framework; frame",
+          "sentence": "Representatives from the tech sector argue that modern legal frameworks should better reflect how digital tools process data."
+        },
+        {
+          "term": "resistance",
+          "pos": "n.",
+          "collocations": "encounter resistance; strong resistance",
+          "meaning": "抵制；反對",
+          "synonyms": [
+            "opposition; objection",
+            "defiance; reluctance"
+          ],
+          "family": "resist; resistant; resistible",
+          "sentence": "However, the proposal has encountered immediate resistance from creators across the nation."
+        },
+        {
+          "term": "protesting",
+          "pos": "v.",
+          "collocations": "protesting against; publicly protesting",
+          "meaning": "抗議；反對",
+          "synonyms": [
+            "objecting; opposing",
+            "demonstrating; challenging"
+          ],
+          "family": "protest; protester",
+          "sentence": "Artists are strongly protesting against the suggested legal adjustments, expressing deep concern over their creative rights."
+        },
+        {
+          "term": "regulations",
+          "pos": "n.",
+          "collocations": "safety regulations; government regulations",
+          "meaning": "法規；條例；規範",
+          "synonyms": [
+            "rules; standards",
+            "policies; directives"
+          ],
+          "family": "regulate; regulatory; regulator",
+          "sentence": "They fear that relaxing existing regulations could significantly weaken copyright protection."
+        },
+        {
+          "term": "safeguards",
+          "pos": "n.",
+          "collocations": "procedural safeguards; environmental safeguards",
+          "meaning": "保護措施；防衛機制",
+          "synonyms": [
+            "protections; precautions",
+            "defenses; shields"
+          ],
+          "family": "safeguard; safeguarding",
+          "sentence": "According to these creative workers, diminishing their legal safeguards would create severe disadvantages for local talent trying to protect original content."
+        },
+        {
+          "term": "consequences",
+          "pos": "n.",
+          "collocations": "unintended consequences; serious consequences",
+          "meaning": "後果；結果",
+          "synonyms": [
+            "outcomes; results",
+            "repercussions; effects"
+          ],
+          "family": "consequent; consequently",
+          "sentence": "Furthermore, critics warn of broader international consequences if the country decides to implement these regulatory modifications."
+        },
+        {
+          "term": "isolated",
+          "pos": "adj.",
+          "collocations": "isolated community; feel isolated",
+          "meaning": "孤立的；偏遠的",
+          "synonyms": [
+            "separated; detached",
+            "remote; secluded"
+          ],
+          "family": "isolate; isolation",
+          "sentence": "Opponents caution that lowering intellectual property standards might damage the nation's global reputation, turning it into an isolated state."
+        },
+        {
+          "term": "advancement",
+          "pos": "n.",
+          "collocations": "career advancement; technological advancement",
+          "meaning": "前進；進展；推動",
+          "synonyms": [
+            "progress; development",
+            "growth; breakthrough"
+          ],
+          "family": "advance; advanced; advancing",
+          "sentence": "As discussions continue, officials must carefully weigh technological advancement against the fundamental rights of content creators."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Artificial intelligence companies have requested that lawmakers _______ existing intellectual property statutes to suit modern tech operations.",
+          "options": [
+            "modify",
+            "modified",
+            "modifies",
+            "modification"
+          ],
+          "answer": "A",
+          "locator": "Subjunctive mood after verbs of request: have requested that lawmakers _______",
+          "explanation": "動詞 request 搭配 that 子句時，從屬子句需使用假設語氣（mandative subjunctive），省略 should 而直接接原形動詞。因此正確答案為 (A) modify。"
+        },
+        {
+          "prompt": "The legal department stated that any proposed revisions must _______ balance copyright security with digital innovation.",
+          "options": [
+            "careful",
+            "carefully",
+            "carefulness",
+            "caring"
+          ],
+          "answer": "B",
+          "locator": "Adverb modifying the verb: must _______ balance",
+          "explanation": "空格位於情態助動詞 must 與主要動詞 balance 之間，需要副詞來修飾動詞 balance。因此應選副詞 (B) carefully。"
+        },
+        {
+          "prompt": "Independent creators expressed serious concern _______ the potential reduction of statutory protections for creative works.",
+          "options": [
+            "regarding",
+            "regard",
+            "regards",
+            "regarded"
+          ],
+          "answer": "A",
+          "locator": "Preposition indicating subject matter: serious concern _______ the potential reduction",
+          "explanation": "空格需填入介系詞以連接受詞 the potential reduction，表示「關於／對於……的擔憂」。regarding 為常見商業英文介系詞，相當於 about 或 concerning，故選 (A)。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Industry Policy Consultation",
+        "passage": "To: All Department Heads\nFrom: Regulatory Affairs Division\nDate: December 11, 2026\nSubject: Consultation on Copyright Standards\n\nOur advisory group is currently preparing a submission regarding intellectual property frameworks. Policymakers are examining how legal systems can best respond to the rapid expansion of artificial intelligence tools. 【1】 seeking input from industry partners to ensure all perspectives are addressed.\n\nSeveral digital enterprises believe that current laws restrict technological progress. 【2】 , creators argue that lowering protective standards would cause lasting harm to content owners. They are concerned that weak safeguards will leave local creators vulnerable in competitive markets.\n\nOur objective is to maintain a constructive position during this policy review. We believe that legal reforms should support modern efficiency without 【3】 creator safeguards. 【4】 . Please review the attached document and submit your comments by Friday afternoon.",
+        "questions": [
+          {
+            "prompt": "Choose the best word or phrase to complete blank 【1】.",
+            "options": [
+              "They are",
+              "It was",
+              "There have",
+              "Which is"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Policymakers are examining how legal systems can best respond... 【1】 seeking input\"",
+            "explanation": "前句的主詞為複數名詞 Policymakers（決策者），此處需要一個對應的複數主詞與進行式助動詞 They are 來銜接後方的 seeking input，形成完整句子。"
+          },
+          {
+            "prompt": "Choose the best transition word or phrase to complete blank 【2】.",
+            "options": [
+              "In contrast",
+              "For example",
+              "As a result",
+              "In addition"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Several digital enterprises believe that... 【2】 , creators argue that lowering protective standards would cause lasting harm\"",
+            "explanation": "前一句提到數位企業認為現行法律限制科技發展，後一句則提到創作者主張降低標準會帶來傷害，兩者觀點呈現強烈對比，因此選擇轉折連接詞 (A) In contrast（相反地）。"
+          },
+          {
+            "prompt": "Choose the best word or phrase to complete blank 【3】.",
+            "options": [
+              "compromise",
+              "compromising",
+              "compromised",
+              "compromises"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"support modern efficiency without 【3】 creator safeguards\"",
+            "explanation": "介系詞 without 後方須接名詞或動名詞（V-ing）。因此正確答案為動名詞 (B) compromising。"
+          },
+          {
+            "prompt": "Choose the best sentence to complete blank 【4】.",
+            "options": [
+              "Our drafted recommendations aim to reflect this precise balance.",
+              "Consequently, the entire budget for next year will be cancelled immediately.",
+              "We have decided to shut down all domestic operations before the deadline.",
+              "Creative artists have refused to attend any future stakeholder conferences."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"We believe that legal reforms should support modern efficiency without 【3】 creator safeguards. 【4】 . Please review the attached document\"",
+            "explanation": "前一句說明立場是要兼顧效率與創作者保障，後一句則請主管們檢視附加文件。選項 (A)「我們草擬的建議旨在反映此一精確平衡」能自然銜接上下文。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What do artificial intelligence companies want Australia to do?",
+            "options": [
+              "Revise its copyright statutes",
+              "Establish new digital tax systems",
+              "Cancel all public creative subsidies",
+              "Ban imported computing software"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"urging Australia to update its copyright laws\"",
+            "explanation": "文章第 1 段明確指出人工智慧企業敦促澳洲更新版權法（update its copyright laws），與選項 (A) Revise its copyright statutes 意思相同。"
+          },
+          {
+            "prompt": "Why are creative workers protesting the proposed adjustments?",
+            "options": [
+              "They fear the changes could weaken protection for their work.",
+              "They want tech firms to relocate their research centers.",
+              "They are demanding mandatory employment contracts for tech staff.",
+              "They hope to eliminate digital tools from public schools."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"fear that relaxing existing regulations could significantly weaken copyright protection\"",
+            "explanation": "文章第 2 段提到創作者抗議是因為擔心放寬法規會大幅削弱版權保護（weaken copyright protection），故選 (A)。"
+          },
+          {
+            "prompt": "According to the article, what risk do opponents warn about if standards are lowered?",
+            "options": [
+              "The country's international standing could be harmed.",
+              "Domestic consumer spending could collapse instantly.",
+              "Technological research will be officially prohibited worldwide.",
+              "Broadband Internet speeds will be drastically reduced."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"lowering intellectual property standards might damage the nation's global reputation, turning it into an isolated state\"",
+            "explanation": "文章第 3 段明確提到反對者告誡降低智財標準可能會損害國家的全球聲譽並使其孤立（damage the nation's global reputation, turning it into an isolated state），對應選項 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-10": {
     "finance": {
       "title": "Nvidia Adjusts CEO Compensation and Warns of Potential Fines",
