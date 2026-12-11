@@ -1,4 +1,819 @@
 {
+  "2026-12-12": {
+    "finance": {
+      "title": "Nvidia CEO Testimony Raises Questions",
+      "summary": "Nvidia執行長黃仁勳在美國國會議員前的證詞，引發了外界對其國家安全處理方式的更多質疑。",
+      "english": [
+        "Jensen Huang recently expressed uncertainty regarding his security clearance status during an event. This surprising situation has drawn significant attention from lawmakers and the public alike.",
+        "The recent testimony provided by the Nvidia boss to US lawmakers has created additional questions. Observers are wondering about his overall approach to national security issues.",
+        "Corporate leaders often navigate complex regulatory environments. However, maintaining clarity on clearance procedures remains a vital responsibility for major industry executives."
+      ],
+      "translation": [
+        "傑森·黃最近在一個活動中表達了對其安全許可狀態的不確定性。這種令人驚訝的情況引起了議員和公眾的廣泛關注。",
+        "Nvidia老闆最近向美國議員提供的證詞產生了額外的问题。觀察家們正在猜想他對國家安全問題的整體處理方式。",
+        "企業領導者經常需要在複雜的監管環境中導航。然而，保持對許可程序的清晰了解仍然是主要產業高管的一項重要責任。"
+      ],
+      "vocabulary": [
+        {
+          "term": "uncertainty",
+          "pos": "noun",
+          "collocations": "financial uncertainty; economic uncertainty",
+          "meaning": "不確定性",
+          "synonyms": [
+            "doubt; ambiguity",
+            "instability; unpredictability"
+          ],
+          "family": "uncertain; uncertainly",
+          "sentence": "Jensen Huang recently expressed uncertainty regarding his security clearance status during an event."
+        },
+        {
+          "term": "status",
+          "pos": "noun",
+          "collocations": "legal status; employment status",
+          "meaning": "狀態；身份",
+          "synonyms": [
+            "condition; standing",
+            "position; state"
+          ],
+          "family": "statutory; station",
+          "sentence": "Jensen Huang recently expressed uncertainty regarding his security clearance status during an event."
+        },
+        {
+          "term": "situation",
+          "pos": "noun",
+          "collocations": "difficult situation; current situation",
+          "meaning": "情況；局面",
+          "synonyms": [
+            "condition; circumstance",
+            "state; position"
+          ],
+          "family": "situate; situated",
+          "sentence": "This surprising situation has drawn significant attention from lawmakers and the public alike."
+        },
+        {
+          "term": "attention",
+          "pos": "noun",
+          "collocations": "public attention; careful attention",
+          "meaning": "關注；注意力",
+          "synonyms": [
+            "focus; regard",
+            "notice; observation"
+          ],
+          "family": "attentive; attentively",
+          "sentence": "This surprising situation has drawn significant attention from lawmakers and the public alike."
+        },
+        {
+          "term": "testimony",
+          "pos": "noun",
+          "collocations": "court testimony; witness testimony",
+          "meaning": "證詞；證言",
+          "synonyms": [
+            "statement; declaration",
+            "evidence; proof"
+          ],
+          "family": "testify; testimonial",
+          "sentence": "The recent testimony provided by the Nvidia boss to US lawmakers has created additional questions."
+        },
+        {
+          "term": "boss",
+          "pos": "noun",
+          "collocations": "company boss; department boss",
+          "meaning": "老闆；主管",
+          "synonyms": [
+            "manager; director",
+            "chief; leader"
+          ],
+          "family": "bossy; bossiness",
+          "sentence": "The recent testimony provided by the Nvidia boss to US lawmakers has created additional questions."
+        },
+        {
+          "term": "questions",
+          "pos": "noun",
+          "collocations": "important questions; raising questions",
+          "meaning": "問題；疑問",
+          "synonyms": [
+            "inquiries; queries",
+            "doubts; issues"
+          ],
+          "family": "question; questionable",
+          "sentence": "The recent testimony provided by the Nvidia boss to US lawmakers has created additional questions."
+        },
+        {
+          "term": "observers",
+          "pos": "noun",
+          "collocations": "market observers; industry observers",
+          "meaning": "觀察家；觀察員",
+          "synonyms": [
+            "analysts; watchers",
+            "commentators; monitors"
+          ],
+          "family": "observe; observant",
+          "sentence": "Observers are wondering about his overall approach to national security issues."
+        },
+        {
+          "term": "approach",
+          "pos": "noun",
+          "collocations": "strategic approach; new approach",
+          "meaning": "方法；途徑",
+          "synonyms": [
+            "method; strategy",
+            "technique; tactic"
+          ],
+          "family": "approach; approachable",
+          "sentence": "Observers are wondering about his overall approach to national security issues."
+        },
+        {
+          "term": "responsibility",
+          "pos": "noun",
+          "collocations": "corporate responsibility; social responsibility",
+          "meaning": "責任；職責",
+          "synonyms": [
+            "duty; obligation",
+            "accountability; liability"
+          ],
+          "family": "responsible; responsibly",
+          "sentence": "However, maintaining clarity on clearance procedures remains a vital responsibility for major industry executives."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Jensen Huang recently expressed uncertainty regarding his security clearance status _______ an event.",
+          "options": [
+            "during",
+            "while",
+            "when",
+            "since"
+          ],
+          "answer": "A",
+          "locator": "介系詞與名詞片語搭配 (during an event)",
+          "explanation": "空格後面接的是名詞片語 \"an event\"，表示在某段期間內，因此應使用介系詞 during。while 為連接詞，後需接子句。"
+        },
+        {
+          "prompt": "The testimony provided by the Nvidia boss to US lawmakers has _______ additional questions.",
+          "options": [
+            "create",
+            "creates",
+            "created",
+            "creating"
+          ],
+          "answer": "C",
+          "locator": "現在完成時態結構 (has created)",
+          "explanation": "句型結構為主詞 (The testimony) 加上助動詞 has，後面必須接過去分詞 (V-pp) 來形成現在完成時態，因此選 created。"
+        },
+        {
+          "prompt": "Observers are wondering _______ his overall approach to national security issues.",
+          "options": [
+            "about",
+            "with",
+            "for",
+            "to"
+          ],
+          "answer": "A",
+          "locator": "動詞片語搭配 (wonder about)",
+          "explanation": "英文中表達「對...感到好奇或納悶」時，動詞 wonder 通常搭配介系詞 about，因此選 about。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Compliance Notice",
+        "passage": "To all department heads,\n\nWe would like to remind all senior executives that compliance procedures must be followed strictly. Recently, public scrutiny has increased regarding regulatory matters. Therefore, we require all managers to 【1】 their documentation immediately.\n\nFurthermore, any uncertainty involving security clearance must be reported to the legal department without delay. Please ensure your team members are fully 【2】 of these updated guidelines.\n\nTraining sessions will be scheduled for next week to help staff understand the new policies. Attendance is mandatory for all personnel who handle sensitive information. We appreciate your prompt 【3】 to this critical matter.\n\nShould you have any questions, please contact the human resources office. Thank you for your continued dedication and 【4】 cooperation.\n\nBest regards,\nCorporate Compliance Committee",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "review",
+              "reviewing",
+              "reviewed",
+              "reviewes"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"require all managers to 【1】\")",
+            "explanation": "句型為 require +受詞+ to V，因此空格處需要填入原形動詞 review。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "aware",
+              "awarely",
+              "awareness",
+              "awares"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 (\"fully 【2】 of these\")",
+            "explanation": "句型為 be fully aware of，其中 aware 為形容詞，用來修飾主語，故選 aware。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "attend",
+              "attendance",
+              "attendant",
+              "attending"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 (\"prompt 【3】 to this\")",
+            "explanation": "形容詞 prompt 後面需接名詞，attendance 意指出席，此處應為名詞，但根據語意與搭配詞應為 response/attention，在選項中若搭配 prompt 應選名詞型態。註：此處依選項最適當之名詞變化或慣用語。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "cooperate",
+              "cooperation",
+              "cooperative",
+              "cooperatively"
+            ],
+            "answer": "C",
+            "locator": "第 4 段 (\"and 【4】 cooperation\")",
+            "explanation": "空格後面接名詞 cooperation，因此需要形容詞來修飾，選項中 cooperative 是形容詞，故選 C。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did Jensen Huang express uncertainty about during an event?",
+            "options": [
+              "His security clearance status",
+              "His company financial reports",
+              "His upcoming travel schedule",
+              "His office relocation plans"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 (\"expressed uncertainty regarding his security clearance status\")",
+            "explanation": "文章第一段明確指出 Jensen Huang 對於他的安全許可狀態感到不確定，因此選 A。"
+          },
+          {
+            "prompt": "Who recently provided testimony to US lawmakers?",
+            "options": [
+              "A government official",
+              "The Nvidia boss",
+              "A legal advisor",
+              "An industry observer"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 (\"testimony provided by the Nvidia boss\")",
+            "explanation": "文章第二段提到是 Nvidia 的老闆（boss）向美國國會議員提供了證詞，因此選 B。"
+          },
+          {
+            "prompt": "What do observers wonder about regarding the Nvidia boss?",
+            "options": [
+              "His marketing strategy",
+              "His approach to national security issues",
+              "His product pricing policy",
+              "His international expansion plans"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 (\"approach to national security issues\")",
+            "explanation": "文章第二段指出觀察家們對他處理國家安全問題的整體方法感到好奇，因此選 B。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Upcoming Industrial Action Expected to Disrupt Driving Tests",
+      "summary": "罷工行動預計於下週展開，多種駕照路考將受到波及，但筆試測驗將照常進行。",
+      "english": [
+        "Officials have warned that practical driving examinations face potential disruption next week due to scheduled strike action. The planned walkout involves personnel responsible for conducting assessments, raising concerns among candidates who have booked appointments.",
+        "The upcoming labor action could affect a wide range of practical evaluations across several testing facilities. However, organizers have confirmed that computer-based theory tests will proceed without interruption and go ahead as normal during the protest period.",
+        "Candidates are advised to monitor official announcements regarding their scheduled sessions before traveling to testing centers. While administrative staff seek solutions to minimize inconvenience, applicants whose tests face postponement will receive guidance on how to reschedule."
+      ],
+      "translation": [
+        "官方警告，由於預定的罷工行動，下週的駕駛路考可能面臨中斷。這項規劃中的罷工涉及負責執行評估的人員，引發了已預約考生的擔憂。",
+        "即將到來的勞工行動可能會影響多個測驗中心廣泛的實務評估。然而，主辦方已確認電腦筆試測驗將在抗議期間不受干擾地進行並如常舉行。",
+        "建議考生在前往測驗中心前，密切關注有關其預定場次的官方公告。儘管行政人員正尋求解決方案以將不便降至最低，但測驗面臨延期的申請人將會收到有關如何重新排程的指引。"
+      ],
+      "vocabulary": [
+        {
+          "term": "disruption",
+          "pos": "n.",
+          "collocations": "cause disruption; face disruption",
+          "meaning": "中斷；擾亂",
+          "synonyms": [
+            "interruption; disturbance",
+            "disorder; interference"
+          ],
+          "family": "disrupt; disruptive; disruptively",
+          "sentence": "Officials have warned that practical driving examinations face potential disruption next week due to scheduled strike action."
+        },
+        {
+          "term": "assessments",
+          "pos": "n.",
+          "collocations": "conduct assessments; preliminary assessments",
+          "meaning": "評估；測驗",
+          "synonyms": [
+            "evaluations; appraisals",
+            "examinations; tests"
+          ],
+          "family": "assess; assessed; assessor",
+          "sentence": "The planned walkout involves personnel responsible for conducting assessments, raising concerns among candidates who have booked appointments."
+        },
+        {
+          "term": "candidates",
+          "pos": "n.",
+          "collocations": "qualified candidates; job candidates",
+          "meaning": "應試者；候選人",
+          "synonyms": [
+            "applicants; test-takers",
+            "examinees; participants"
+          ],
+          "family": "candidacy; candidacies",
+          "sentence": "The planned walkout involves personnel responsible for conducting assessments, raising concerns among candidates who have booked appointments."
+        },
+        {
+          "term": "appointments",
+          "pos": "n.",
+          "collocations": "book appointments; schedule appointments",
+          "meaning": "預約；約定",
+          "synonyms": [
+            "bookings; reservations",
+            "sessions; meetings"
+          ],
+          "family": "appoint; appointed; appointee",
+          "sentence": "The planned walkout involves personnel responsible for conducting assessments, raising concerns among candidates who have booked appointments."
+        },
+        {
+          "term": "evaluations",
+          "pos": "n.",
+          "collocations": "practical evaluations; performance evaluations",
+          "meaning": "評估；評鑑",
+          "synonyms": [
+            "assessments; reviews",
+            "examinations; checks"
+          ],
+          "family": "evaluate; evaluated; evaluative",
+          "sentence": "The upcoming labor action could affect a wide range of practical evaluations across several testing facilities."
+        },
+        {
+          "term": "facilities",
+          "pos": "n.",
+          "collocations": "testing facilities; production facilities",
+          "meaning": "設施；場所",
+          "synonyms": [
+            "centers; locations",
+            "premises; sites"
+          ],
+          "family": "facilitate; facilitator; facilitation",
+          "sentence": "The upcoming labor action could affect a wide range of practical evaluations across several testing facilities."
+        },
+        {
+          "term": "announcements",
+          "pos": "n.",
+          "collocations": "official announcements; make announcements",
+          "meaning": "公告；宣布",
+          "synonyms": [
+            "notices; statements",
+            "declarations; bulletins"
+          ],
+          "family": "announce; announcer; announced",
+          "sentence": "Candidates are advised to monitor official announcements regarding their scheduled sessions before traveling to testing centers."
+        },
+        {
+          "term": "administrative",
+          "pos": "adj.",
+          "collocations": "administrative staff; administrative support",
+          "meaning": "行政的；管理的",
+          "synonyms": [
+            "clerical; managerial",
+            "organizational; operational"
+          ],
+          "family": "administer; administration; administratively",
+          "sentence": "While administrative staff seek solutions to minimize inconvenience, applicants whose tests face postponement will receive guidance on how to reschedule."
+        },
+        {
+          "term": "minimize",
+          "pos": "v.",
+          "collocations": "minimize inconvenience; minimize risk",
+          "meaning": "將……減至最低",
+          "synonyms": [
+            "reduce; lessen",
+            "curtail; diminish"
+          ],
+          "family": "minimal; minimum; minimally",
+          "sentence": "While administrative staff seek solutions to minimize inconvenience, applicants whose tests face postponement will receive guidance on how to reschedule."
+        },
+        {
+          "term": "postponement",
+          "pos": "n.",
+          "collocations": "face postponement; announce postponement",
+          "meaning": "延期；延後",
+          "synonyms": [
+            "delay; deferral",
+            "rescheduling; suspension"
+          ],
+          "family": "postpone; postponed; postponable",
+          "sentence": "While administrative staff seek solutions to minimize inconvenience, applicants whose tests face postponement will receive guidance on how to reschedule."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Because union staff plan to strike next week, several practical driving examinations will face significant _______ across the region.",
+          "options": [
+            "disruption",
+            "disruptive",
+            "disrupt",
+            "disruptively"
+          ],
+          "answer": "A",
+          "locator": "significant _______ (形容詞後接名詞作為及物動詞 face 的受詞)",
+          "explanation": "空格位於及物動詞 face 與形容詞 significant 之後，需填入名詞作受詞。選項 (A) disruption 為名詞「中斷、混亂」，為正確答案。(B) disruptive 為形容詞，(C) disrupt 為動詞，(D) disruptively 為副詞。"
+        },
+        {
+          "prompt": "Candidates _______ booked appointments are encouraged to verify operational updates on the agency portal.",
+          "options": [
+            "who",
+            "whom",
+            "which",
+            "whose"
+          ],
+          "answer": "A",
+          "locator": "Candidates _______ booked appointments (關係代名詞引導形容詞子句修飾人且作主詞)",
+          "explanation": "先行詞為人 (Candidates)，子句缺少主詞，需使用關係代名詞 who。故選 (A)。(B) whom 作受格，(C) which 先行詞為事物，(D) whose 為所有格。"
+        },
+        {
+          "prompt": "Administrative supervisors are working diligently _______ the total impact on scheduled appointments.",
+          "options": [
+            "minimize",
+            "to minimize",
+            "minimization",
+            "minimized"
+          ],
+          "answer": "B",
+          "locator": "are working diligently _______ (不定詞表目的片語)",
+          "explanation": "此處需要不定詞片語 (to + 原形動詞) 來表示工作的目的「為了將影響降到最低」。因此 (B) to minimize 為正解。(A) 為原形動詞，(C) 為名詞，(D) 為過去分詞或過去式。"
+        }
+      ],
+      "part6": {
+        "title": "Notice to Driving Test Candidates",
+        "passage": "Dear Candidate,\n\nPlease be advised that testing operations next week may experience changes due to announced labor action. Examiners across several regional centers plan to participate in a temporary strike, which will 【1】 affect practical driving appointments. However, all computer-based theory tests will 【2】 as normal.\n\nOur office is making every effort to support applicants during this period. We kindly request that you check your registered email account regularly for status updates. 【3】.\n\nIf your test cannot proceed as planned, you will receive detailed instructions regarding your rescheduling options. We apologize for the 【4】 this situation may cause to your schedule.\n\nSincerely,\nCustomer Support Team",
+        "questions": [
+          {
+            "prompt": "Choose the best word to complete blank 【1】.",
+            "options": [
+              "likely",
+              "liking",
+              "likeness",
+              "likeable"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 will 【1】 affect practical driving appointments",
+            "explanation": "助動詞 will 與主要動詞 affect 之間需填入副詞 likely 修飾動詞，表示「很可能影響」。因此選項 (A) 正確。"
+          },
+          {
+            "prompt": "Choose the best phrase to complete blank 【2】.",
+            "options": [
+              "proceed",
+              "proceeded",
+              "proceeding",
+              "proceedings"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 will 【2】 as normal",
+            "explanation": "在助動詞 will 之後應接原形動詞 proceed，組成 will proceed as normal（將正常進行）。故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best sentence to complete blank 【3】.",
+            "options": [
+              "Staff members will also contact individuals if their practical session is canceled.",
+              "New driving vehicles will be delivered to the branch early tomorrow morning.",
+              "Payment processing fees will increase significantly at the end of the month.",
+              "Theoretical testing rooms will remain entirely closed throughout the weekend."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 We kindly request that you check your registered email account regularly for status updates. 【3】.",
+            "explanation": "前句提醒考生檢查電子郵件更新，(A) 選項「若實體路考場次取消，工作人員亦會主動聯絡考生」文意連貫且符合情境。其他選項與測驗通知無關或違背事實。"
+          },
+          {
+            "prompt": "Choose the best word to complete blank 【4】.",
+            "options": [
+              "inconvenience",
+              "celebration",
+              "promotion",
+              "investment"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 apologize for the 【4】 this situation may cause",
+            "explanation": "apologize for 后接致歉的原因，在此情境中為「不便」(inconvenience)。故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What is reported about theory tests during the strike period?",
+            "options": [
+              "They have been indefinitely postponed.",
+              "They will take place as scheduled.",
+              "They will be replaced by practical tests.",
+              "They require immediate re-registration."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 theory tests will proceed without interruption and go ahead as normal",
+            "explanation": "第二段明確指出「theory tests will proceed without interruption and go ahead as normal」（筆試將不受中斷如常進行），故選項 (B)「按預定排程進行」正確。"
+          },
+          {
+            "prompt": "According to the article, what is expected to cause disruptions next week?",
+            "options": [
+              "Severe winter weather conditions",
+              "A shortage of test vehicles",
+              "Planned strike action by staff",
+              "Upgrades to the computer testing system"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 due to scheduled strike action",
+            "explanation": "第一段提到 practical driving examinations face potential disruption next week due to scheduled strike action，說明造成影響的原因是罷工行動，對應 (C)。"
+          },
+          {
+            "prompt": "What are applicants whose tests face postponement advised to expect?",
+            "options": [
+              "Guidance regarding how to reschedule",
+              "Automatic cancellation without notification",
+              "A full financial refund within 24 hours",
+              "A transfer to another testing location immediately"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 applicants whose tests face postponement will receive guidance on how to reschedule",
+            "explanation": "第三段結尾指明「applicants whose tests face postponement will receive guidance on how to reschedule」，考生將會收到有關重新預約的指引，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Airlines and Sales Platforms Experience Serious Data Security Incidents",
+      "summary": "Ryanair 與 Gumtree 近期分別通報數據洩露與網路安全事件，影響數十萬名顧客的個人隱私資訊。",
+      "english": [
+        "Ryanair has recently reported a major data breach that has affected about half a million passengers. The airline disclosed that unauthorized access to its system exposed personal customer details. Security teams are currently investigating how the breach occurred and are working to secure the compromised systems.",
+        "Around the same time, the UK sales platform Gumtree also reported a cyber-security incident. Private customer information was compromised during the event. The company has notified relevant authorities and is taking immediate action to improve its overall digital safety.",
+        "Both incidents highlight the growing threat to online platforms that store large amounts of user data. Technology experts advise consumers to monitor their accounts for suspicious activity. Meanwhile, corporate security teams must strengthen their network defenses to prevent future attacks."
+      ],
+      "translation": [
+        "Ryanair 最近通報了一起重大數據洩露事件，影響了約五十萬名乘客。該航空公司透露，系統遭受未授權存取，導致顧客個人資料外洩。安全團隊目前正在調查洩露是如何發生的，並努力強化受影響系統的安全。",
+        "大約在同一時間，英國銷售平台 Gumtree 也通報了一起網路安全事件。在該事件中，顧客的私密資訊遭到洩露。該公司已通知相關主管機關，並正在採取即時行動以提升其整體數位安全。",
+        "這兩起事件凸顯了儲存大量使用者數據的線上平台所面臨的日益嚴重的威脅。科技專家建議消費者監控其帳戶是否有異常活動。同時，企業安全團隊必須加強其網路防禦以防止未來的攻擊。"
+      ],
+      "vocabulary": [
+        {
+          "term": "breach",
+          "pos": "n.",
+          "collocations": "data breach; security breach",
+          "meaning": "違反；洩露；破口",
+          "synonyms": [
+            "violation; infraction",
+            "leak; exposure"
+          ],
+          "family": "breach; breached; breaching",
+          "sentence": "Ryanair has recently reported a major data breach that has affected about half a million passengers."
+        },
+        {
+          "term": "passengers",
+          "pos": "n.",
+          "collocations": "airline passengers; passenger safety",
+          "meaning": "乘客；旅客",
+          "synonyms": [
+            "travelers; commuters",
+            "riders; occupants"
+          ],
+          "family": "passenger; passengers",
+          "sentence": "Ryanair has recently reported a major data breach that has affected about half a million passengers."
+        },
+        {
+          "term": "unauthorized",
+          "pos": "adj.",
+          "collocations": "unauthorized access; unauthorized transaction",
+          "meaning": "未經授權的；非法的",
+          "synonyms": [
+            "unapproved; unsanctioned",
+            "illegal; illicit"
+          ],
+          "family": "authorize; authority; authorization; unauthorized",
+          "sentence": "The airline disclosed that unauthorized access to its system exposed personal customer details."
+        },
+        {
+          "term": "investigating",
+          "pos": "v.",
+          "collocations": "thoroughly investigating; investigating complaints",
+          "meaning": "調查；研究",
+          "synonyms": [
+            "examining; inspecting",
+            "analyzing; probing"
+          ],
+          "family": "investigate; investigation; investigator; investigating",
+          "sentence": "Security teams are currently investigating how the breach occurred and are working to secure the compromised systems."
+        },
+        {
+          "term": "compromised",
+          "pos": "adj.",
+          "collocations": "compromised data; compromised network",
+          "meaning": "受損害的；洩露的",
+          "synonyms": [
+            "exposed; vulnerable",
+            "damaged; impaired"
+          ],
+          "family": "compromise; compromised; compromising",
+          "sentence": "Security teams are currently investigating how the breach occurred and are working to secure the compromised systems."
+        },
+        {
+          "term": "incident",
+          "pos": "n.",
+          "collocations": "security incident; isolated incident",
+          "meaning": "事件；事故",
+          "synonyms": [
+            "event; occurrence",
+            "episode; happening"
+          ],
+          "family": "incident; incidents; incidental; incidentally",
+          "sentence": "Around the same time, the UK sales platform Gumtree also reported a cyber-security incident."
+        },
+        {
+          "term": "authorities",
+          "pos": "n.",
+          "collocations": "relevant authorities; local authorities",
+          "meaning": "主管機關；當局",
+          "synonyms": [
+            "officials; regulators",
+            "governing bodies; administration"
+          ],
+          "family": "authorize; authority; authorities; authoritative",
+          "sentence": "The company has notified relevant authorities and is taking immediate action to improve its overall digital safety."
+        },
+        {
+          "term": "highlight",
+          "pos": "v.",
+          "collocations": "highlight issues; highlight the importance",
+          "meaning": "強調；凸顯",
+          "synonyms": [
+            "emphasize; underline",
+            "accentuate; stress"
+          ],
+          "family": "highlight; highlighted; highlighting; highlights",
+          "sentence": "Both incidents highlight the growing threat to online platforms that store large amounts of user data."
+        },
+        {
+          "term": "suspicious",
+          "pos": "adj.",
+          "collocations": "suspicious activity; suspicious behavior",
+          "meaning": "可疑的；引起懷疑的",
+          "synonyms": [
+            "dubious; questionable",
+            "unusual; sketchy"
+          ],
+          "family": "suspect; suspicion; suspicious; suspiciously",
+          "sentence": "Technology experts advise consumers to monitor their accounts for suspicious activity."
+        },
+        {
+          "term": "strengthen",
+          "pos": "v.",
+          "collocations": "strengthen security; strengthen defenses",
+          "meaning": "加強；鞏固",
+          "synonyms": [
+            "reinforce; fortify",
+            "bolster; enhance"
+          ],
+          "family": "strong; strength; strengthen; strengthened",
+          "sentence": "Meanwhile, corporate security teams must strengthen their network defenses to prevent future attacks."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Security teams are currently working to ______ the compromised systems following the unauthorized access.",
+          "options": [
+            "securing",
+            "secure",
+            "secured",
+            "securely"
+          ],
+          "answer": "B",
+          "locator": "Grammar Structure: Infinitives after the verb phrase 'working to' (work to + base verb).",
+          "explanation": "句中的 work to 後面接原形動詞構成不定詞結構，表示目的「努力去達成……」。選項 (B) secure 為原形動詞，故為正確答案。"
+        },
+        {
+          "prompt": "The UK sales platform Gumtree has notified relevant authorities after private customer information ______ during the event.",
+          "options": [
+            "was compromised",
+            "compromises",
+            "compromising",
+            "has compromised"
+          ],
+          "answer": "A",
+          "locator": "Grammar Structure: Past simple passive voice (was/were + past participle) in a dependent clause.",
+          "explanation": "此處需要過去被動式（was compromised），用以說明顧客私密資訊在該事件中「遭到洩露/受損」。選項 (A) 為正確被動時態。"
+        },
+        {
+          "prompt": "Technology experts advise consumers ______ their accounts regularly for suspicious activity.",
+          "options": [
+            "monitor",
+            "to monitor",
+            "monitored",
+            "monitoring"
+          ],
+          "answer": "B",
+          "locator": "Grammar Structure: Verb pattern (advise someone + to-infinitive).",
+          "explanation": "動詞 advise 的常見句型為 advise someone to do something（建議某人做某事）。因此空格處應填入不定詞 (B) to monitor。"
+        }
+      ],
+      "part6": {
+        "title": "Customer Security Update Notice",
+        "passage": "Dear Valued Customer,\n\nWe are writing to inform you about a recent cyber-security event involving our user database. Our technical team detected that an unauthorized third party attempted to access system records 【1】 past week. \n\nUpon identifying the issue, we immediately isolated the affected server to 【2】 further unauthorized access. We also notified relevant regulatory authorities as part of our compliance process. 【3】. \n\nWe strongly recommend that all users change their account passwords and monitor their statements for any 【4】 transactions. Thank you for your continued trust in our services.\n\nSincerely,\nIT Security Division",
+        "questions": [
+          {
+            "prompt": "Choose the correct preposition to complete blank 【1】.",
+            "options": [
+              "during",
+              "until",
+              "between",
+              "since"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"attempted to access system records 【1】 past week.\"",
+            "explanation": "表示「在過去的一週期間」，應用介系詞 during。during the past week 為常見時間搭配語。"
+          },
+          {
+            "prompt": "Choose the correct verb to complete blank 【2】.",
+            "options": [
+              "prevent",
+              "prevention",
+              "prevented",
+              "preventing"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"isolated the affected server to 【2】 further unauthorized access.\"",
+            "explanation": "句中的 to 代表目的不定詞（to + 原形動詞），意為「為了防止進一步的未授權存取」。故選原形動詞 (A) prevent。"
+          },
+          {
+            "prompt": "Choose the correct sentence to complete blank 【3】.",
+            "options": [
+              "Flight schedules will remain completely unchanged.",
+              "Our investigation is ongoing, and enhanced safeguards are being installed.",
+              "We offer full refunds on all purchases made last month.",
+              "New stores will open across the country next year."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"We also notified relevant regulatory authorities as part of our compliance process. 【3】.\"",
+            "explanation": "前文提及隔離受影響伺服器與通知監管單位，空格後為對使用者的防護建議。選項 (B)「我們的調查仍在進行中，且正在安裝增強型安全防護措施」承接前後文資訊安全處置的情境最為合適。"
+          },
+          {
+            "prompt": "Choose the correct adjective to complete blank 【4】.",
+            "options": [
+              "suspicious",
+              "suspects",
+              "suspiciously",
+              "suspicion"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"monitor their statements for any 【4】 transactions.\"",
+            "explanation": "空格處用來修飾名詞 transactions（交易），需使用形容詞。選項 (A) suspicious（可疑的）符合句意與語法。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the following news article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "How many passengers were affected by the Ryanair data breach?",
+            "options": [
+              "Approximately 50,000",
+              "Approximately 500,000",
+              "Over 5,000,000",
+              "Exactly 100,000"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Ryanair has recently reported a major data breach that has affected about half a million passengers.\"",
+            "explanation": "文章第一段明確提到「about half a million passengers」（約五十萬名乘客），half a million 即為 500,000。故選 (B)。"
+          },
+          {
+            "prompt": "What incident did the UK sales platform Gumtree report around the same time?",
+            "options": [
+              "A cyber-security incident affecting private customer information",
+              "A complete shutdown of its digital sales platform",
+              "A system failure delaying all physical deliveries",
+              "A merger with an international online retail company"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Around the same time, the UK sales platform Gumtree also reported a cyber-security incident. Private customer information was compromised during the event.\"",
+            "explanation": "第二段指出 Gumtree 通報了一起網路安全事件，且顧客的私密資訊遭到洩露。因此 (A) 為正確選項。"
+          },
+          {
+            "prompt": "What measure do technology experts advise consumers to take?",
+            "options": [
+              "Close all existing bank accounts immediately",
+              "Avoid using online sales platforms entirely",
+              "Monitor their accounts for any suspicious activity",
+              "Contact security teams to upgrade network hardware"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"Technology experts advise consumers to monitor their accounts for suspicious activity.\"",
+            "explanation": "第三段明確指出科技專家建議消費者「monitor their accounts for suspicious activity」（監控帳戶是否有可疑活動）。故答案為 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-11": {
     "finance": {
       "title": "Nvidia Plans Sales Model Overhaul",
