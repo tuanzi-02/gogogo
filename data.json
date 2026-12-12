@@ -1,4 +1,819 @@
 {
+  "2026-12-13": {
+    "finance": {
+      "title": "Lincolnshire Council Expands Free Holiday Meals",
+      "summary": "林肯郡議會希望擴大一項針對免費學校餐點兒童的計畫，在具挑戰性的時期提供免費的聖誕兒童活動。",
+      "english": [
+        "Lincolnshire County Council is planning to expand a special scheme to support local families during a challenging time.",
+        "The initiative specifically targets children who usually receive free school meals during the regular school term.",
+        "Officials hope these festive events will provide helpful assistance and joyful experiences for young residents."
+      ],
+      "translation": [
+        "林肯郡議會正計畫擴大一項特殊計畫，以在充滿挑戰的時期支援當地家庭。",
+        "該倡議特別針對通常在正常學期間領取免費學校餐點的兒童。",
+        "官方希望這些節慶活動能為年輕居民提供有益的協助與快樂的體驗。"
+      ],
+      "vocabulary": [
+        {
+          "term": "council",
+          "pos": "noun",
+          "collocations": "county council; local council",
+          "meaning": "地方議會",
+          "synonyms": [
+            "committee; board",
+            "authority; administration"
+          ],
+          "family": "councillor; councilman",
+          "sentence": "Lincolnshire County Council is planning to expand a special scheme to support local families during a challenging time."
+        },
+        {
+          "term": "expand",
+          "pos": "verb",
+          "collocations": "expand a scheme; expand operations",
+          "meaning": "擴大",
+          "synonyms": [
+            "enlarge; extend",
+            "grow; broaden"
+          ],
+          "family": "expansion; expansive",
+          "sentence": "Lincolnshire County Council is planning to expand a special scheme to support local families during a challenging time."
+        },
+        {
+          "term": "scheme",
+          "pos": "noun",
+          "collocations": "special scheme; support scheme",
+          "meaning": "計畫",
+          "synonyms": [
+            "program; plan",
+            "project; initiative"
+          ],
+          "family": "schemer; schematize",
+          "sentence": "Lincolnshire County Council is planning to expand a special scheme to support local families during a challenging time."
+        },
+        {
+          "term": "support",
+          "pos": "verb",
+          "collocations": "support families; support local businesses",
+          "meaning": "支援",
+          "synonyms": [
+            "assist; help",
+            "back; aid"
+          ],
+          "family": "supportive; supporter",
+          "sentence": "Lincolnshire County Council is planning to expand a special scheme to support local families during a challenging time."
+        },
+        {
+          "term": "challenging",
+          "pos": "adjective",
+          "collocations": "challenging time; challenging environment",
+          "meaning": "具挑戰性的",
+          "synonyms": [
+            "difficult; demanding",
+            "tough; hard"
+          ],
+          "family": "challenge; challenged",
+          "sentence": "Lincolnshire County Council is planning to expand a special scheme to support local families during a challenging time."
+        },
+        {
+          "term": "initiative",
+          "pos": "noun",
+          "collocations": "new initiative; policy initiative",
+          "meaning": "倡議",
+          "synonyms": [
+            "proposal; enterprise",
+            "measure; action"
+          ],
+          "family": "initiate; initiator",
+          "sentence": "The initiative specifically targets children who usually receive free school meals during the regular school term."
+        },
+        {
+          "term": "target",
+          "pos": "verb",
+          "collocations": "target children; target customers",
+          "meaning": "針對",
+          "synonyms": [
+            "focus on; aim at",
+            "direct toward; point at"
+          ],
+          "family": "target; targeted",
+          "sentence": "The initiative specifically targets children who usually receive free school meals during the regular school term."
+        },
+        {
+          "term": "receive",
+          "pos": "verb",
+          "collocations": "receive meals; receive funds",
+          "meaning": "接收",
+          "synonyms": [
+            "get; obtain",
+            "accept; acquire"
+          ],
+          "family": "receiver; receipt",
+          "sentence": "The initiative specifically targets children who usually receive free school meals during the regular school term."
+        },
+        {
+          "term": "assist",
+          "pos": "verb",
+          "collocations": "assist residents; assist customers",
+          "meaning": "協助",
+          "synonyms": [
+            "help; aid",
+            "support; serve"
+          ],
+          "family": "assistance; assistant",
+          "sentence": "Officials hope these festive events will provide helpful assistance and joyful experiences for young residents."
+        },
+        {
+          "term": "resident",
+          "pos": "noun",
+          "collocations": "local resident; young resident",
+          "meaning": "居民",
+          "synonyms": [
+            "inhabitant; citizen",
+            "local; dweller"
+          ],
+          "family": "reside; residence",
+          "sentence": "Officials hope these festive events will provide helpful assistance and joyful experiences for young residents."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Lincolnshire County Council is planning to expand a special scheme _____ local families.",
+          "options": [
+            "support",
+            "to support",
+            "supported",
+            "supports"
+          ],
+          "answer": "B",
+          "locator": "to-infinitive indicating purpose",
+          "explanation": "句中空格用來表達計畫擴大某項計畫的『目的』，因此應使用不定詞（to-infinitive）「to support」作為副詞用法修飾動詞expand。"
+        },
+        {
+          "prompt": "The initiative specifically targets children _____ usually receive free school meals.",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answer": "A",
+          "locator": "relative pronoun for people",
+          "explanation": "先行詞為 children（兒童），是指人的名詞，且在子句中作主詞，因此必須使用關係代名詞「who」。"
+        },
+        {
+          "prompt": "Officials hope these festive events will provide helpful _____ for young residents.",
+          "options": [
+            "assist",
+            "assistant",
+            "assistance",
+            "assisted"
+          ],
+          "answer": "C",
+          "locator": "noun form after adjective",
+          "explanation": "形容詞 helpful 後方需要接名詞，選項中僅有「assistance」（協助、幫忙）為不可數名詞，故選 C。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Holiday Community Support Program",
+        "passage": "To all staff members, As we navigate through a challenging period, our council is proud to announce an update regarding our community outreach. We plan to 【1】 our holiday assistance scheme for local families. The program will 【2】 children who typically receive free school meals during the school term. Several festive events are scheduled to 【3】 joyful experiences and support for young residents. We encourage all departments to share this information so that eligible households can benefit from the initiative. Thank you for your continued dedication to our community. 【4】 best regards, Community Services Department.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for 【1】.",
+            "options": [
+              "reduce",
+              "expand",
+              "cancel",
+              "postpone"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"We plan to 【1】 our holiday\"",
+            "explanation": "根據上下文，議會是希望將假日協助計畫做正面發展，對照文章內容與詞彙，應填入「expand」（擴大）。"
+          },
+          {
+            "prompt": "Choose the best word for 【2】.",
+            "options": [
+              "target",
+              "ignore",
+              "exclude",
+              "damage"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"The program will 【2】 children who\"",
+            "explanation": "該計畫的對象是平常領取免費學校餐點的兒童，因此動詞應選擇「target」（針對）。"
+          },
+          {
+            "prompt": "Choose the best word for 【3】.",
+            "options": [
+              "provide",
+              "remove",
+              "prevent",
+              "restrict"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"scheduled to 【3】 joyful experiences\"",
+            "explanation": "節慶活動旨在帶給年輕居民快樂的體驗與支援，因此選「provide」（提供）。"
+          },
+          {
+            "prompt": "Choose the best word for 【4】.",
+            "options": [
+              "With",
+              "Without",
+              "Against",
+              "From"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【4】 best regards, Community Services\"",
+            "explanation": "書信結尾常見搭配用語為「With best regards」，意即「謹致上最誠摯的問候」，故選 A。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "According to the article, what is Lincolnshire County Council planning to do?",
+            "options": [
+              "Reduce free school meals",
+              "Expand a special scheme",
+              "Close down local schools",
+              "Build a new council office"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Lincolnshire County Council is planning to expand a special scheme\"",
+            "explanation": "文章第一段明確指出，林肯郡議會正在計畫擴大一項特別計畫以支援當地家庭。"
+          },
+          {
+            "prompt": "Who is the initiative specifically designed to target?",
+            "options": [
+              "Local business owners",
+              "Senior citizens",
+              "Children who usually receive free school meals",
+              "County council officials"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"children who usually receive free school meals\"",
+            "explanation": "文章第二段指出，該倡議特別針對平常在正常學期間領取免費學校餐點的兒童。"
+          },
+          {
+            "prompt": "What do officials hope the festive events will provide?",
+            "options": [
+              "Helpful assistance and joyful experiences",
+              "Tax reductions and financial investments",
+              "Free transportation tickets",
+              "Educational books and computers"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"provide helpful assistance and joyful experiences\"",
+            "explanation": "文章第三段提及，官方希望這些節慶活動能為年輕居民提供有益的協助與快樂的體驗。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Former BBC Leader Discusses Corporation Funding and Strong Opposition",
+      "summary": "前BBC廣播公司總長表示該機構正面臨強大的反對勢力，並呼籲各界針對資金來源展開理性的辯論，同時支持以家庭徵收費用的提案來維持營運。",
+      "english": [
+        "A former director general of the BBC recently stated that the media organization faces very strong opposition. He emphasized that the public and stakeholders should engage in a reasoned debate regarding the future funding of the corporation.",
+        "During a recent discussion, the former leader specifically backed proposals to introduce a household levy. This financial measure is intended to secure reliable funding for the corporation as it navigates current political and economic challenges.",
+        "Observers note that funding models for public broadcasters remain a sensitive topic. Leaders continue to seek sustainable solutions that can satisfy policymakers while maintaining independent journalism standards."
+      ],
+      "translation": [
+        "BBC的一位前總長最近表示，該媒體機構正面臨非常強大的反對勢力。他強調，大眾與利害關係人應該針對該企業未來的資金來源進行理性的辯論。",
+        "在最近的一次討論中，這位前領導人明確支持引入家庭徵收費用的提案。這項財務措施旨在為該公司在應對當前政治與經濟挑戰時確保可靠的資金。",
+        "觀察家指出，公共廣播公司的資金模式仍然是一個敏感話題。領導階層持續尋求能夠在維持獨立新聞標準的同時滿足政策制定者的永續解決方案。"
+      ],
+      "vocabulary": [
+        {
+          "term": "director",
+          "pos": "noun",
+          "collocations": "board director; managing director",
+          "meaning": "董事；主管；局長",
+          "synonyms": [
+            "manager; executive",
+            "administrator; head"
+          ],
+          "family": "direct; direction; directly",
+          "sentence": "A former director general of the BBC recently stated that the media organization faces very strong opposition."
+        },
+        {
+          "term": "organization",
+          "pos": "noun",
+          "collocations": "media organization; international organization",
+          "meaning": "組織；機構",
+          "synonyms": [
+            "institution; entity",
+            "association; agency"
+          ],
+          "family": "organize; organizer; organized",
+          "sentence": "A former director general of the BBC recently stated that the media organization faces very strong opposition."
+        },
+        {
+          "term": "opposition",
+          "pos": "noun",
+          "collocations": "strong opposition; political opposition",
+          "meaning": "反對；對立",
+          "synonyms": [
+            "resistance; hostility",
+            "antagonism; dissent"
+          ],
+          "family": "oppose; opposed; opposing",
+          "sentence": "A former director general of the BBC recently stated that the media organization faces very strong opposition."
+        },
+        {
+          "term": "debate",
+          "pos": "noun",
+          "collocations": "reasoned debate; public debate",
+          "meaning": "辯論；討論",
+          "synonyms": [
+            "discussion; argument",
+            "forum; deliberation"
+          ],
+          "family": "debate; debatable; debater",
+          "sentence": "He emphasized that the public and stakeholders should engage in a reasoned debate regarding the future funding of the corporation."
+        },
+        {
+          "term": "funding",
+          "pos": "noun",
+          "collocations": "future funding; secure funding",
+          "meaning": "資金；經費",
+          "synonyms": [
+            "financing; capital",
+            "budget; investment"
+          ],
+          "family": "fund; funded; funder",
+          "sentence": "He emphasized that the public and stakeholders should engage in a reasoned debate regarding the future funding of the corporation."
+        },
+        {
+          "term": "proposal",
+          "pos": "noun",
+          "collocations": "backed proposals; policy proposal",
+          "meaning": "提案；建議",
+          "synonyms": [
+            "suggestion; recommendation",
+            "plan; submission"
+          ],
+          "family": "propose; proposed; proposer",
+          "sentence": "During a recent discussion, the former leader specifically backed proposals to introduce a household levy."
+        },
+        {
+          "term": "household",
+          "pos": "noun",
+          "collocations": "household levy; local household",
+          "meaning": "家庭；戶",
+          "synonyms": [
+            "family; home",
+            "domicile; residence"
+          ],
+          "family": "house; housing",
+          "sentence": "During a recent discussion, the former leader specifically backed proposals to introduce a household levy."
+        },
+        {
+          "term": "measure",
+          "pos": "noun",
+          "collocations": "financial measure; strict measure",
+          "meaning": "措施；方法",
+          "synonyms": [
+            "action; step",
+            "policy; procedure"
+          ],
+          "family": "measure; measured; measurement",
+          "sentence": "This financial measure is intended to secure reliable funding for the corporation as it navigates current political and economic challenges."
+        },
+        {
+          "term": "challenge",
+          "pos": "noun",
+          "collocations": "economic challenges; major challenge",
+          "meaning": "挑戰",
+          "synonyms": [
+            "difficulty; obstacle",
+            "test; trial"
+          ],
+          "family": "challenge; challenged; challenging",
+          "sentence": "This financial measure is intended to secure reliable funding for the corporation as it navigates current political and economic challenges."
+        },
+        {
+          "term": "standard",
+          "pos": "noun",
+          "collocations": "journalism standards; high standard",
+          "meaning": "標準；水準",
+          "synonyms": [
+            "criterion; benchmark",
+            "norm; guideline"
+          ],
+          "family": "standardize; standardized",
+          "sentence": "Leaders continue to seek sustainable solutions that can satisfy policymakers while maintaining independent journalism standards."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The former director general emphasized that the public should engage in a reasoned debate _____ the future funding of the corporation.",
+          "options": [
+            "regarding",
+            "regard",
+            "regarded",
+            "regards"
+          ],
+          "answer": "A",
+          "locator": "介系詞與分詞用法 (regarding)",
+          "explanation": "空格處需要一個介系詞來連接名詞片語 the future funding，選項中 regarding（關於）符合介系詞的功能，用以引出討論的主題。"
+        },
+        {
+          "prompt": "This financial measure is intended to secure reliable funding _____ the corporation navigates current challenges.",
+          "options": [
+            "while",
+            "during",
+            "despite",
+            "because"
+          ],
+          "answer": "A",
+          "locator": "連接詞引導子句 (while)",
+          "explanation": "空格後接主詞與動詞子句 the corporation navigates，因此需要連接詞。while（在...同時）在此連接兩個同時發生的情況，符合語意。"
+        },
+        {
+          "prompt": "Leaders continue to seek sustainable solutions that can satisfy policymakers while _____ independent journalism standards.",
+          "options": [
+            "maintain",
+            "maintained",
+            "maintaining",
+            "maintenance"
+          ],
+          "answer": "C",
+          "locator": "分詞構句與動名词 (maintaining)",
+          "explanation": "連接詞 while 後方若省略主詞，通常接現在分詞（V-ing）表達主動意涵。maintaining 與句首主語 leaders 的主動概念相符。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Upcoming Stakeholder Meeting",
+        "passage": "To all department heads, please be reminded that our quarterly meeting is scheduled for next Monday. We will discuss various financial proposals and departmental budgets 【1】 the upcoming fiscal year. Because several funding models are under review, managers are encouraged to prepare 【2】 reports. Please ensure that all statistical documents are submitted 【3】 Friday afternoon. Your cooperation is essential to ensuring a productive discussion and achieving our business goals 【4】.",
+        "questions": [
+          {
+            "prompt": "選擇最適當的字填入【1】",
+            "options": [
+              "for",
+              "from",
+              "at",
+              "in"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"departmental budgets 【1】 the upcoming fiscal year\"",
+            "explanation": "表「為了...年度的預算」，介系詞使用 for 最為合適。"
+          },
+          {
+            "prompt": "選擇最適當的字填入【2】",
+            "options": [
+              "detail",
+              "detailed",
+              "detailing",
+              "details"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"prepare 【2】 reports\"",
+            "explanation": "空格修飾名詞 reports，需要形容詞 detailed（詳細的）。"
+          },
+          {
+            "prompt": "選擇最適當的字填入【3】",
+            "options": [
+              "by",
+              "on",
+              "in",
+              "at"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"submitted 【3】 Friday afternoon\"",
+            "explanation": "表達「在...之前（期限）」繳交文件，介系詞應使用 by。"
+          },
+          {
+            "prompt": "選擇最適當的字填入【4】",
+            "options": [
+              "effective",
+              "effectively",
+              "effectiveness",
+              "effect"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"achieving our business goals 【4】\"",
+            "explanation": "空格處修飾動詞 achieve，需要副詞 effectively（有效地）。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did the former director general of the BBC state about the organization?",
+            "options": [
+              "It faces very strong opposition.",
+              "It is closing down permanently.",
+              "It has resolved all financial issues.",
+              "It is merging with a private company."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"the media organization faces very strong opposition\"",
+            "explanation": "文章第一段明確指出，BBC前總長表示該媒體機構正面臨非常強大的反對勢力。"
+          },
+          {
+            "prompt": "What specific proposal did the former leader back during the discussion?",
+            "options": [
+              "A complete tax exemption",
+              "A household levy",
+              "A reduction in broadcasting hours",
+              "A subscription-only model"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"backed proposals to introduce a household levy\"",
+            "explanation": "文章第二段指出，前領導人支持引入家庭徵收費用（household levy）的提案。"
+          },
+          {
+            "prompt": "According to the article, what do leaders continue to seek regarding public broadcasters?",
+            "options": [
+              "Sustainable solutions",
+              "International sponsors",
+              "New entertainment formats",
+              "Younger journalists"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"seek sustainable solutions that can satisfy policymakers\"",
+            "explanation": "文章第三段提到，領導階層持續尋求能夠滿足政策制定者的永續解決方案。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Passport Data Breach Exposes Immigration Systems",
+      "summary": "安全研究員指出，六國移民系統存在漏洞，導致哈利王子、梅根及前首相等數百萬護照與簽證資訊遭到外洩風險。",
+      "english": [
+        "A recent cybersecurity incident has drawn widespread attention after high-profile travel documents were reportedly compromised. According to reports, passports belonging to Prince Harry, Meghan, and several former prime ministers appeared to have been exposed in this security breach. Experts indicate that these sensitive files were accessible due to underlying vulnerabilities in national databases.",
+        "The security researcher at the center of the investigation stated that he successfully identified critical flaws across six different countries' immigration systems. These technical gaps allowed unauthorized entry into massive digital archives containing millions of passports and visas. Authorities are now scrambling to evaluate the full scope of the compromise and secure affected networks.",
+        "As digital threats continue to evolve, governments worldwide face mounting pressure to upgrade their border control infrastructure. Protecting citizen data remains a top priority for public institutions dealing with legacy software issues. Further updates are expected as cybersecurity teams investigate how the breach occurred and who might have accessed the records."
+      ],
+      "translation": [
+        "近期一起網路安全事件引發廣泛關注，據報有高知名度的旅行證件遭到外洩。根據報導，屬於哈利王子、梅根以及幾位前首相的護照似乎在這起安全漏洞中曝光。專家指出，由於國家資料庫存在潛在漏洞，使得這些敏感檔案得以被存取。",
+        "這起調查核心的安全研究人員表示，他成功識別出六個不同國家移民系統中的重大缺陷。這些技術漏洞允許未授權存取包含數百萬本護照與簽證的大型數位檔案庫。當局目前正全力評估外洩的完整範圍並保護受影響的網路。",
+        "隨著數位威脅不斷演變，全球政府正面臨升邊境管制基礎設施的極大壓力。保護公民資料對於處理舊有軟體問題的公共機構來說，依然是首要任務。隨著資安團隊調查外洩是如何發生以及誰可能存取了這些記錄，預計將會有進一步的更新。"
+      ],
+      "vocabulary": [
+        {
+          "term": "incident",
+          "pos": "noun",
+          "collocations": "security incident; recent incident",
+          "meaning": "事件",
+          "synonyms": [
+            "event; occurrence",
+            "episode; affair"
+          ],
+          "family": "incidental; incidentally",
+          "sentence": "A recent cybersecurity incident has drawn widespread attention after high-profile travel documents were reportedly compromised."
+        },
+        {
+          "term": "attention",
+          "pos": "noun",
+          "collocations": "draw attention; public attention",
+          "meaning": "注意力",
+          "synonyms": [
+            "notice; regard",
+            "focus; concentration"
+          ],
+          "family": "attentive; attentively",
+          "sentence": "A recent cybersecurity incident has drawn widespread attention after high-profile travel documents were reportedly compromised."
+        },
+        {
+          "term": "reports",
+          "pos": "noun",
+          "collocations": "according to reports; news reports",
+          "meaning": "報導",
+          "synonyms": [
+            "accounts; records",
+            "announcements; bulletins"
+          ],
+          "family": "report; reporter",
+          "sentence": "According to reports, passports belonging to Prince Harry, Meghan, and several former prime ministers appeared to have been exposed in this security breach."
+        },
+        {
+          "term": "security",
+          "pos": "noun",
+          "collocations": "security breach; security system",
+          "meaning": "安全",
+          "synonyms": [
+            "safety; protection",
+            "defense; sanctuary"
+          ],
+          "family": "secure; securely",
+          "sentence": "According to reports, passports belonging to Prince Harry, Meghan, and several former prime ministers appeared to have been exposed in this security breach."
+        },
+        {
+          "term": "vulnerabilities",
+          "pos": "noun",
+          "collocations": "system vulnerabilities; potential vulnerabilities",
+          "meaning": "漏洞",
+          "synonyms": [
+            "weaknesses; flaws",
+            "defects; frailties"
+          ],
+          "family": "vulnerable; vulnerability",
+          "sentence": "Experts indicate that these sensitive files were accessible due to underlying vulnerabilities in national databases."
+        },
+        {
+          "term": "investigation",
+          "pos": "noun",
+          "collocations": "center of investigation; police investigation",
+          "meaning": "調查",
+          "synonyms": [
+            "inquiry; probe",
+            "examination; research"
+          ],
+          "family": "investigate; investigative",
+          "sentence": "The security researcher at the center of the investigation stated that he successfully identified critical flaws across six different countries' immigration systems."
+        },
+        {
+          "term": "systems",
+          "pos": "noun",
+          "collocations": "immigration systems; computer systems",
+          "meaning": "系統",
+          "synonyms": [
+            "networks; structures",
+            "platforms; frameworks"
+          ],
+          "family": "systematic; systematically",
+          "sentence": "The security researcher at the center of the investigation stated that he successfully identified critical flaws across six different countries' immigration systems."
+        },
+        {
+          "term": "infrastructure",
+          "pos": "noun",
+          "collocations": "control infrastructure; IT infrastructure",
+          "meaning": "基礎設施",
+          "synonyms": [
+            "framework; foundation",
+            "base; substructure"
+          ],
+          "family": "infrastructure; infrastructural",
+          "sentence": "As digital threats continue to evolve, governments worldwide face mounting pressure to upgrade their border control infrastructure."
+        },
+        {
+          "term": "priority",
+          "pos": "noun",
+          "collocations": "top priority; high priority",
+          "meaning": "優先事項",
+          "synonyms": [
+            "precedence; preference",
+            "focus; prime concern"
+          ],
+          "family": "prioritize; prior",
+          "sentence": "Protecting citizen data remains a top priority for public institutions dealing with legacy software issues."
+        },
+        {
+          "term": "teams",
+          "pos": "noun",
+          "collocations": "cybersecurity teams; professional teams",
+          "meaning": "團隊",
+          "synonyms": [
+            "crews; groups",
+            "units; squads"
+          ],
+          "family": "teammate; teamwork",
+          "sentence": "Further updates are expected as cybersecurity teams investigate how the breach occurred and who might have accessed the records."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Experts indicate that these sensitive files were accessible ______ underlying vulnerabilities in national databases.",
+          "options": [
+            "because",
+            "due to",
+            "although",
+            "unless"
+          ],
+          "answer": "B",
+          "locator": "介系詞片語表達原因",
+          "explanation": "空格後方接名詞片語 underlying vulnerabilities，因此需要使用介系詞片語 due to 來表達「由於」，而不是連接詞 because。"
+        },
+        {
+          "prompt": "The security researcher stated that he successfully ______ critical flaws across six different countries.",
+          "options": [
+            "identify",
+            "identifying",
+            "identified",
+            "identifies"
+          ],
+          "answer": "C",
+          "locator": "過去式動詞時態一致",
+          "explanation": "句中主句動詞 stated 為過去式，子句描述過去發生的動作也應使用過去式動詞 identified。"
+        },
+        {
+          "prompt": "Protecting citizen data remains a top priority ______ public institutions dealing with legacy software issues.",
+          "options": [
+            "for",
+            "with",
+            "at",
+            "on"
+          ],
+          "answer": "A",
+          "locator": "表示對象的介系詞",
+          "explanation": "固定搭配中，priority for 表示「對...而言的優先事項」，故選擇介系詞 for。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: IT Security Update",
+        "passage": "To all staff members, \n\nWe are writing to inform you that our IT department is implementing new security protocols. Recent global events highlight how crucial it is to protect sensitive data. 【1】 unauthorized access attempts have increased recently, all employees must update their passwords by Friday. 【2】 you encounter any unusual system behavior, please report it immediately. Your cooperation in this matter is greatly 【3】. Thank you for your dedication to keeping our network safe. \n\nBest regards, \nIT Department【4】",
+        "questions": [
+          {
+            "prompt": "選擇最適當的選項填入 【1】。",
+            "options": [
+              "Because",
+              "Although",
+              "Unless",
+              "Before"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 unauthorized access attempts\"",
+            "explanation": "句意表示「因為」未授權存取嘗試次數增加，所有員工必須更新密碼，故選表示原因的 Because。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【2】。",
+            "options": [
+              "Should",
+              "Will",
+              "Do",
+              "Are"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【2】 you encounter any unusual\"",
+            "explanation": "此處為省略 if 的假設語氣倒裝句型，應用助動詞 Should 置於句首。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【3】。",
+            "options": [
+              "apprised",
+              "appreciated",
+              "approached",
+              "approved"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"greatly 【3】\"",
+            "explanation": "表達「非常感謝」您的合作，應使用形容詞 appreciated 作為主詞補語。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【4】。",
+            "options": [
+              "Management",
+              "Department",
+              "Employee",
+              "Customer"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"IT Department【4】\"",
+            "explanation": "信件署名處應為部門名稱，前文已提及 IT Department，故此處接 Department。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "根據生成的英文新聞文章，回答下列三題閱讀理解問題。",
+        "questions": [
+          {
+            "prompt": "According to the passage, why were sensitive files accessible?",
+            "options": [
+              "Due to old computers",
+              "Because of underlying vulnerabilities in national databases",
+              "Because staff lost their passports",
+              "Due to power outages"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"accessible due to underlying vulnerabilities in national databases.\"",
+            "explanation": "文章明確指出敏感檔案之所以能被存取，是因為國家資料庫中存在潛在漏洞。"
+          },
+          {
+            "prompt": "What did the security researcher state he successfully identified?",
+            "options": [
+              "New software programs",
+              "Critical flaws across six different countries' immigration systems",
+              "Stolen credit card numbers",
+              "Missing travel schedules"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"successfully identified critical flaws across six different countries' immigration systems.\"",
+            "explanation": "文章提到安全研究人員成功識別出六個不同國家移民系統中的重大缺陷。"
+          },
+          {
+            "prompt": "What do governments worldwide face as digital threats evolve?",
+            "options": [
+              "Lower taxes",
+              "Mounting pressure to upgrade their border control infrastructure",
+              "More tourists",
+              "Immediate economic growth"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"governments worldwide face mounting pressure to upgrade their border control infrastructure.\"",
+            "explanation": "文章指出隨著數位威脅演變，全球政府正面臨升級邊境管制基礎設施的極大壓力。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-12": {
     "finance": {
       "title": "Nvidia CEO Testimony Raises Questions",
