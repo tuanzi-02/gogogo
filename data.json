@@ -1,4 +1,819 @@
 {
+  "2026-12-14": {
+    "finance": {
+      "title": "Energy Giant BP Plans North Sea Exit in Major Multi-Billion Dollar Deal",
+      "summary": "能源巨頭英國石油公司（BP）達成一項價值36億美元的協議，計畫在經營60年後撤出北海地區。這項重大舉措預計將引發外界對英國未來能源戰略以及石油天然氣產業前景的新一輪廣泛討論。",
+      "english": [
+        "Energy corporation BP has officially reached a transaction valued at 3.6 billion dollars to finalize its departure from the North Sea basin. This landmark transition concludes a notable operating presence in the historic offshore territory that lasted for six decades.",
+        "Market observers anticipate that this major corporate move will prompt renewed discussion regarding the long-term direction of Britain's overarching energy strategy. Stakeholders are preparing to examine how such a substantial divestment might influence national resource planning and domestic supply expectations.",
+        "Furthermore, the multibillion-dollar agreement is expected to stimulate serious deliberation concerning the future of the nation's broader oil and gas sector. Industry analysts continue to evaluate the potential implications as the commercial landscape undergoes structural adjustments."
+      ],
+      "translation": [
+        "能源巨頭英國石油公司（BP）已正式達成一項價值36億美元的交易，以完成其撤出北海盆地的計畫。這項具有里程碑意義的轉變，結束了該公司在這個歷史悠久的離岸區域長達六十年的營運歷程。",
+        "市場觀察人士預期，這項重大的企業舉措將促使各界重新審視並討論英國長期總體能源戰略的走向。相關利益關係人正準備檢視此項重大撤資可能對國家資源規劃與國內供應預期產生的影響。",
+        "此外，這項數十億美元的協議預計將引發針對該國更廣泛石油天然氣產業未來的深入研討。隨著商業環境歷經結構性調整，產業分析師將持續評估潛在的後續影響。"
+      ],
+      "vocabulary": [
+        {
+          "term": "transaction",
+          "pos": "n.",
+          "collocations": "financial transaction; complete a transaction",
+          "meaning": "交易；業務往來",
+          "synonyms": [
+            "deal; agreement",
+            "settlement; bargain"
+          ],
+          "family": "transact; transactional",
+          "sentence": "Energy corporation BP has officially reached a transaction valued at 3.6 billion dollars to finalize its departure from the North Sea basin."
+        },
+        {
+          "term": "departure",
+          "pos": "n.",
+          "collocations": "hasty departure; announce departure",
+          "meaning": "離開；退出",
+          "synonyms": [
+            "exit; withdrawal",
+            "retirement; leave"
+          ],
+          "family": "depart; departed",
+          "sentence": "Energy corporation BP has officially reached a transaction valued at 3.6 billion dollars to finalize its departure from the North Sea basin."
+        },
+        {
+          "term": "transition",
+          "pos": "n.",
+          "collocations": "smooth transition; transition period",
+          "meaning": "轉變；過渡",
+          "synonyms": [
+            "shift; transformation",
+            "conversion; changeover"
+          ],
+          "family": "transitional; transitionally",
+          "sentence": "This landmark transition concludes a notable operating presence in the historic offshore territory that lasted for six decades."
+        },
+        {
+          "term": "presence",
+          "pos": "n.",
+          "collocations": "market presence; physical presence",
+          "meaning": "存在；業務據點",
+          "synonyms": [
+            "existence; attendance",
+            "footprint; standing"
+          ],
+          "family": "present; presentable",
+          "sentence": "This landmark transition concludes a notable operating presence in the historic offshore territory that lasted for six decades."
+        },
+        {
+          "term": "prompt",
+          "pos": "v.",
+          "collocations": "prompt action; prompt a response",
+          "meaning": "促使；引起",
+          "synonyms": [
+            "trigger; provoke",
+            "induce; stimulate"
+          ],
+          "family": "promptly; promptness",
+          "sentence": "Market observers anticipate that this major corporate move will prompt renewed discussion regarding the long-term direction of Britain's overarching energy strategy."
+        },
+        {
+          "term": "strategy",
+          "pos": "n.",
+          "collocations": "business strategy; implementation strategy",
+          "meaning": "策略；戰略",
+          "synonyms": [
+            "plan; approach",
+            "scheme; policy"
+          ],
+          "family": "strategic; strategically",
+          "sentence": "Market observers anticipate that this major corporate move will prompt renewed discussion regarding the long-term direction of Britain's overarching energy strategy."
+        },
+        {
+          "term": "stakeholders",
+          "pos": "n.",
+          "collocations": "key stakeholders; engage stakeholders",
+          "meaning": "利害關係人",
+          "synonyms": [
+            "investors; shareholders",
+            "participants; constituents"
+          ],
+          "family": "stakeholder; stake",
+          "sentence": "Stakeholders are preparing to examine how such a substantial divestment might influence national resource planning and domestic supply expectations."
+        },
+        {
+          "term": "influence",
+          "pos": "v.",
+          "collocations": "strongly influence; influence decisions",
+          "meaning": "影響；左右",
+          "synonyms": [
+            "affect; impact",
+            "shape; guide"
+          ],
+          "family": "influential; influentially",
+          "sentence": "Stakeholders are preparing to examine how such a substantial divestment might influence national resource planning and domestic supply expectations."
+        },
+        {
+          "term": "deliberation",
+          "pos": "n.",
+          "collocations": "careful deliberation; lengthy deliberation",
+          "meaning": "審議；深思熟慮",
+          "synonyms": [
+            "discussion; consideration",
+            "consultation; debate"
+          ],
+          "family": "deliberate; deliberately",
+          "sentence": "Furthermore, the multibillion-dollar agreement is expected to stimulate serious deliberation concerning the future of the nation's broader oil and gas sector."
+        },
+        {
+          "term": "evaluate",
+          "pos": "v.",
+          "collocations": "evaluate performance; evaluate options",
+          "meaning": "評估；評價",
+          "synonyms": [
+            "assess; analyze",
+            "estimate; review"
+          ],
+          "family": "evaluation; evaluative",
+          "sentence": "Industry analysts continue to evaluate the potential implications as the commercial landscape undergoes structural adjustments."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The investment committee will conduct a thorough review before approving any financial transaction ------- exceeds the designated budget limit.",
+          "options": [
+            "that",
+            "what",
+            "whose",
+            "whom"
+          ],
+          "answer": "A",
+          "locator": "關係代名詞引導之限定修飾子句（that exceeds the designated budget limit）",
+          "explanation": "空格後接動詞 exceeds，缺少修飾先行詞「any financial transaction」的主格關係代名詞。關係代名詞 that 或 which 可作先行詞為事物時的主格，故選項 (A) that 為唯一正確答案。(B) what 不能作關係代名詞修飾先行詞；(C) whose 為所有格；(D) whom 為受格。"
+        },
+        {
+          "prompt": "Analysts predicted that the new regulatory framework would ------- cause companies to revise their resource planning models.",
+          "options": [
+            "inevitable",
+            "inevitably",
+            "inevitability",
+            "more inevitable"
+          ],
+          "answer": "B",
+          "locator": "助動詞與主要動詞之間的副詞修飾位置（would [adverb] cause）",
+          "explanation": "空格位於情態助動詞 would 與動詞原形 cause 之間，應選用副詞來修飾動詞 cause。選項 (B) inevitably（不可避免地）為副詞，最為符合語法。(A) 為形容詞，(C) 為名詞，(D) 為比較級形容詞。"
+        },
+        {
+          "prompt": "The energy firm signed an agreement to divest several regional assets in order to focus ------- on sustainable initiatives.",
+          "options": [
+            "exclude",
+            "exclusive",
+            "exclusivity",
+            "exclusively"
+          ],
+          "answer": "D",
+          "locator": "動詞修飾副詞（focus [adverb] on）",
+          "explanation": "本句中不定詞片語「to focus... on...」需要副詞修飾動詞 focus。選項 (D) exclusively（專門地、唯獨地）為副詞，符合文意與文法。(A) 為動詞，(B) 為形容詞，(C) 為名詞。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Corporate Portfolio Realignment",
+        "passage": "To: All Senior Asset Managers\nFrom: Strategic Portfolio Committee\nDate: December 14, 2026\nSubject: Realignment of Offshore Holdings\n\nWe are writing to announce that our executive leadership has formally authorized a comprehensive divestment strategy regarding regional offshore assets. Following extensive negotiations, the organization has finalized a multibillion-dollar agreement that will 【1】 our complete withdrawal from historical operating zones. This transition reflects our long-term commitment to optimizing capital allocation across all business units.\n\nManagement recognizes that this strategic shift will likely prompt numerous operational inquiries across departments. Therefore, all unit directors are required to 【2】 existing workflows to ensure uninterrupted service delivery during this adjustment phase. 【3】. Clear guidelines will be provided to help managers address questions from external partners.\n\nMoving forward, we remain dedicated to maintaining stability while exploring new avenues in resource development. We appreciate your consistent dedication and 【4】 cooperation as we navigate this important milestone.\n\nSincerely,\nStrategic Portfolio Committee",
+        "questions": [
+          {
+            "prompt": "Select the best word to complete blank 【1】.",
+            "options": [
+              "accelerate",
+              "accelerates",
+              "accelerated",
+              "acceleration"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"agreement that will 【1】 our complete withdrawal\"",
+            "explanation": "助動詞 will 後方必須接原形動詞。四個選項中，僅有 (A) accelerate（加速、促成）為原形動詞，符合文法結構。"
+          },
+          {
+            "prompt": "Select the best word to complete blank 【2】.",
+            "options": [
+              "evaluate",
+              "evaluation",
+              "evaluative",
+              "evaluator"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"required to 【2】 existing workflows\"",
+            "explanation": "be required to 後方接動詞原形形成不定詞片語。選項 (A) evaluate 為動詞原形，意為「評估」，最符合句子結構與句意。"
+          },
+          {
+            "prompt": "Select the best sentence to complete blank 【3】.",
+            "options": [
+              "Our human resources department will also host an informational briefing next week.",
+              "The commercial flight has been cancelled due to severe weather conditions.",
+              "Several retail stores will launch a discount promotion this weekend.",
+              "Manufacturing equipment must be replaced immediately after factory inspections."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Clear guidelines will be provided to help managers address questions from external partners.\"",
+            "explanation": "前一句提到各部門主管需評估工作流程以應對營運疑問，後一句提到將提供指引協助主管回答外部夥伴的問題。選項 (A)「人資部門下週也將舉辦說明會」能自然銜接上下文，與內部溝通流程主題相符。"
+          },
+          {
+            "prompt": "Select the best word to complete blank 【4】.",
+            "options": [
+              "continual",
+              "continually",
+              "continue",
+              "continuity"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"dedication and 【4】 cooperation as we navigate\"",
+            "explanation": "空格修飾名詞 cooperation，並與前方的形容詞結構「consistent dedication」成對等關係，應填入形容詞。選項 (A) continual（持續的）為形容詞，符合文法。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What is the primary subject of the news report?",
+            "options": [
+              "A multibillion-dollar transaction signaling BP's departure from the North Sea",
+              "A merger between two British renewable energy firms",
+              "A government inquiry into rising domestic electricity tariffs",
+              "A labor dispute affecting offshore drilling personnel"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"BP has officially reached a transaction valued at 3.6 billion dollars to finalize its departure from the North Sea basin\"",
+            "explanation": "文章第一段明確指出 BP 達成了一項價值 36 億美元的交易，以完成其撤離北海盆地的計畫，故 (A) 為正確答案。"
+          },
+          {
+            "prompt": "How long was BP's operating presence in the historic offshore territory?",
+            "options": [
+              "Three decades",
+              "Six decades",
+              "Ten years",
+              "Nearly a century"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"concludes a notable operating presence in the historic offshore territory that lasted for six decades\"",
+            "explanation": "根據第一段最後一句，BP 在該歷史悠久的離岸區域的營運歷程持續了六十年（six decades），因此正確答案為 (B)。"
+          },
+          {
+            "prompt": "According to the report, what is BP's major corporate move expected to trigger?",
+            "options": [
+              "Immediate decreases in global oil consumption",
+              "The complete shutdown of all domestic power networks",
+              "Renewed discussion about Britain's overarching energy strategy",
+              "A total ban on private corporate acquisitions"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"move will prompt renewed discussion regarding the long-term direction of Britain's overarching energy strategy\"",
+            "explanation": "第二段明確指出，市場觀察人士預期此一重大舉措將引發對英國長期總體能源戰略（Britain's overarching energy strategy）走向的新討論，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Burnham Plans to Address Putin at G20",
+      "summary": "英國首相伯漢表示，若俄羅斯總統普丁透過視訊出席G20峰會，他將會直接挑戰對方，並要求烏克蘭立即停戰。",
+      "english": [
+        "Prime Minister Burnham announced that he plans to challenge the Russian president directly if the leader participates in the upcoming G20 summit through a video link.",
+        "During any potential meeting via this digital format, the British leader intends to demand an immediate ceasefire to end the ongoing conflict in Ukraine.",
+        "Political analysts note that this direct approach highlights the ongoing diplomatic tensions between international powers regarding the situation in Eastern Europe."
+      ],
+      "translation": [
+        "首相伯漢宣布，若俄羅斯領導人透過視訊連結參與即將到來的G20峰會，他計畫直接挑戰對方。",
+        "在透過這種數位形式進行的任何潛在會議中，這位英國領導人打算要求立即停戰，以結束烏克蘭持續中的衝突。",
+        "政治分析家指出，這種直接的做法凸顯了國際強權之間就東歐局勢存在的持續外交緊張關係。"
+      ],
+      "vocabulary": [
+        {
+          "term": "summit",
+          "pos": "noun",
+          "collocations": "international summit; attend a summit",
+          "meaning": "高峰會",
+          "synonyms": [
+            "meeting; conference",
+            "gathering; assembly"
+          ],
+          "family": "summit",
+          "sentence": "Prime Minister Burnham announced that he plans to challenge the Russian president directly if the leader participates in the upcoming G20 summit through a video link."
+        },
+        {
+          "term": "participates",
+          "pos": "verb",
+          "collocations": "participate in; actively participate",
+          "meaning": "參與",
+          "synonyms": [
+            "take part; join",
+            "engage; attend"
+          ],
+          "family": "participation; participant",
+          "sentence": "Prime Minister Burnham announced that he plans to challenge the Russian president directly if the leader participates in the upcoming G20 summit through a video link."
+        },
+        {
+          "term": "format",
+          "pos": "noun",
+          "collocations": "digital format; meeting format",
+          "meaning": "形式",
+          "synonyms": [
+            "layout; structure",
+            "medium; style"
+          ],
+          "family": "format; formatted",
+          "sentence": "During any potential meeting via this digital format, the British leader intends to demand an immediate ceasefire to end the ongoing conflict in Ukraine."
+        },
+        {
+          "term": "intends",
+          "pos": "verb",
+          "collocations": "intends to; firmly intends",
+          "meaning": "打算",
+          "synonyms": [
+            "plans; aims",
+            "proposes; designs"
+          ],
+          "family": "intention; intentional",
+          "sentence": "During any potential meeting via this digital format, the British leader intends to demand an immediate ceasefire to end the ongoing conflict in Ukraine."
+        },
+        {
+          "term": "ceasefire",
+          "pos": "noun",
+          "collocations": "immediate ceasefire; declare a ceasefire",
+          "meaning": "停火",
+          "synonyms": [
+            "truce; armistice",
+            "peace; pause"
+          ],
+          "family": "ceasefire",
+          "sentence": "During any potential meeting via this digital format, the British leader intends to demand an immediate ceasefire to end the ongoing conflict in Ukraine."
+        },
+        {
+          "term": "conflict",
+          "pos": "noun",
+          "collocations": "ongoing conflict; resolve conflict",
+          "meaning": "衝突",
+          "synonyms": [
+            "war; dispute",
+            "clash; struggle"
+          ],
+          "family": "conflicting; conflicted",
+          "sentence": "During any potential meeting via this digital format, the British leader intends to demand an immediate ceasefire to end the ongoing conflict in Ukraine."
+        },
+        {
+          "term": "analysts",
+          "pos": "noun",
+          "collocations": "political analysts; market analysts",
+          "meaning": "分析家",
+          "synonyms": [
+            "experts; commentators",
+            "observers; specialists"
+          ],
+          "family": "analyze; analysis",
+          "sentence": "Political analysts note that this direct approach highlights the ongoing diplomatic tensions between international powers regarding the situation in Eastern Europe."
+        },
+        {
+          "term": "approach",
+          "pos": "noun",
+          "collocations": "direct approach; strategic approach",
+          "meaning": "方法",
+          "synonyms": [
+            "method; strategy",
+            "tactic; procedure"
+          ],
+          "family": "approach; approachable",
+          "sentence": "Political analysts note that this direct approach highlights the ongoing diplomatic tensions between international powers regarding the situation in Eastern Europe."
+        },
+        {
+          "term": "tensions",
+          "pos": "noun",
+          "collocations": "diplomatic tensions; ease tensions",
+          "meaning": "緊張關係",
+          "synonyms": [
+            "strain; friction",
+            "hostility; pressure"
+          ],
+          "family": "tense; tensely",
+          "sentence": "Political analysts note that this direct approach highlights the ongoing diplomatic tensions between international powers regarding the situation in Eastern Europe."
+        },
+        {
+          "term": "situation",
+          "pos": "noun",
+          "collocations": "current situation; political situation",
+          "meaning": "局勢",
+          "synonyms": [
+            "condition; state",
+            "circumstances; status"
+          ],
+          "family": "situate; situational",
+          "sentence": "Political analysts note that this direct approach highlights the ongoing diplomatic tensions between international powers regarding the situation in Eastern Europe."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Prime Minister Burnham announced that he plans to challenge the Russian president directly if the leader ______ in the upcoming G20 summit.",
+          "options": [
+            "participate",
+            "participates",
+            "participating",
+            "participation"
+          ],
+          "answer": "B",
+          "locator": "主詞與動詞一致性 (Subject-Verb Agreement)",
+          "explanation": "句中主詞為單數的 \"the leader\"，且句型為條件句的現在式表未來，因此動詞需使用第三人稱單數現在式 \"participates\"。"
+        },
+        {
+          "prompt": "During any potential meeting via this digital format, the British leader intends ______ an immediate ceasefire.",
+          "options": [
+            "demand",
+            "demanding",
+            "to demand",
+            "demanded"
+          ],
+          "answer": "C",
+          "locator": "不定詞作受詞 (Infinitive as Object)",
+          "explanation": "英文動詞 \"intend\" 後方若要接另一個動詞，必須使用不定詞 \"to demand\" 作為受詞，因此選項C為正確答案。"
+        },
+        {
+          "prompt": "Political analysts note that this direct approach highlights the ongoing diplomatic tensions ______ international powers.",
+          "options": [
+            "between",
+            "amongst",
+            "during",
+            "through"
+          ],
+          "answer": "A",
+          "locator": "介系詞選擇 (Preposition Choice)",
+          "explanation": "當談到兩個或多個特定國際強權之間的關係時，常用 \"between\" 來表示相互之間的關聯，符合句意。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Political Relations",
+        "passage": "To all staff members, \n\nAs political events continue to develop globally, our department will monitor international summits closely. Effective immediately, team leaders must review 【1】 reports regarding diplomatic updates. \n\nWe anticipate that upcoming conferences, such as the G20, will introduce 【2】 changes to international policies. Therefore, all analysts are required to submit their weekly briefings on time. \n\nFurthermore, please ensure that you communicate any urgent updates 【3】 your regional managers. Failure to report major developments promptly may affect our overall project timeline. \n\nThank you for your cooperation and dedication to maintaining high professional standards. \n\nSincerely, \n【4】 Management Team",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "daily",
+              "day",
+              "days",
+              "daytime"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"review 【1】 reports\"",
+            "explanation": "空格處需要一個形容詞來修飾名詞 \"reports\"，\"daily\"（每日的）符合文法與商業語境。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "significant",
+              "significance",
+              "signify",
+              "significantly"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"introduce 【2】 changes\"",
+            "explanation": "空格處需填入形容詞修飾名詞 \"changes\"，\"significant\"（重大的）為正確詞性與語意。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "with",
+              "to",
+              "from",
+              "at"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"communicate any urgent updates 【3】 your regional managers\"",
+            "explanation": "固定片語 \"communicate with someone\" 或將訊息傳達給某人常用介系詞 \"to\"，此處 \"communicate any urgent updates to your regional managers\" 意指將緊急更新傳達給區域經理。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "Operations",
+              "Operating",
+              "Operate",
+              "Operator"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"【4】 Management Team\"",
+            "explanation": "此處需使用名詞當作形容詞修飾 \"Management Team\"，\"Operations Management Team\"（營運管理團隊）為標準商業搭配詞。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following questions.",
+        "questions": [
+          {
+            "prompt": "What does Prime Minister Burnham plan to do if the Russian president joins the G20?",
+            "options": [
+              "Ignore him completely",
+              "Challenge him directly",
+              "Cancel the summit",
+              "Leave the meeting room"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"he plans to challenge the Russian president directly\"",
+            "explanation": "文章第一段明確指出，若俄羅斯總統參加G20峰會，首相伯漢計畫直接挑戰對方。"
+          },
+          {
+            "prompt": "What specific demand does the British leader intend to make?",
+            "options": [
+              "An immediate ceasefire in Ukraine",
+              "A financial trade agreement",
+              "A reduction in global taxes",
+              "An increase in energy exports"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"demand an immediate ceasefire to end the ongoing conflict in Ukraine\"",
+            "explanation": "文章第二段提到，這位英國領導人打算要求立即停戰以結束烏克蘭的衝突。"
+          },
+          {
+            "prompt": "According to political analysts, what do these events highlight?",
+            "options": [
+              "Economic growth in Eastern Europe",
+              "Successful international treaties",
+              "Diplomatic tensions between international powers",
+              "New technological digital formats"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"highlights the ongoing diplomatic tensions between international powers\"",
+            "explanation": "文章第三段指出，這種直接的做法凸顯了國際強權之間持續的外交緊張關係。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Meta Resolves Major Tech Outage",
+      "summary": "Meta已解決 Instagram、Facebook 與 WhatsApp 的當機問題，官方發言人表示已盡速修復並向用戶致歉。",
+      "english": [
+        "Tech giant Meta successfully resolved a widespread technical failure that disrupted services across Instagram, Facebook, and WhatsApp.",
+        "A company spokesperson stated that the technical team addressed the issues as quickly as possible.",
+        "Following the service restoration, the management offered a sincere apology to all affected users worldwide."
+      ],
+      "translation": [
+        "科技巨頭Meta成功解決了一起廣泛的技術故障，該故障中斷了Instagram、Facebook和WhatsApp的服務。",
+        "公司發言人表示，技術團隊已盡最快速度處理這些問題。",
+        "在服務恢復後，管理層向全球所有受影響的用戶致以誠摯的歉意。"
+      ],
+      "vocabulary": [
+        {
+          "term": "tech",
+          "pos": "noun",
+          "collocations": "tech giant; tech company",
+          "meaning": "科技",
+          "synonyms": [
+            "technology; engineering",
+            "IT; digital"
+          ],
+          "family": "technical; technically",
+          "sentence": "Tech giant Meta successfully resolved a widespread technical failure that disrupted services across Instagram, Facebook, and WhatsApp."
+        },
+        {
+          "term": "resolved",
+          "pos": "verb",
+          "collocations": "resolved an issue; resolved a problem",
+          "meaning": "解決",
+          "synonyms": [
+            "settled; fixed",
+            "solved; concluded"
+          ],
+          "family": "resolve; resolution",
+          "sentence": "Tech giant Meta successfully resolved a widespread technical failure that disrupted services across Instagram, Facebook, and WhatsApp."
+        },
+        {
+          "term": "failure",
+          "pos": "noun",
+          "collocations": "technical failure; system failure",
+          "meaning": "故障",
+          "synonyms": [
+            "breakdown; malfunction",
+            "crash; fault"
+          ],
+          "family": "fail; failing",
+          "sentence": "Tech giant Meta successfully resolved a widespread technical failure that disrupted services across Instagram, Facebook, and WhatsApp."
+        },
+        {
+          "term": "disrupted",
+          "pos": "verb",
+          "collocations": "disrupted services; disrupted operations",
+          "meaning": "中斷",
+          "synonyms": [
+            "interrupted; disturbed",
+            "halted; blocked"
+          ],
+          "family": "disruption; disruptive",
+          "sentence": "Tech giant Meta successfully resolved a widespread technical failure that disrupted services across Instagram, Facebook, and WhatsApp."
+        },
+        {
+          "term": "spokesperson",
+          "pos": "noun",
+          "collocations": "company spokesperson; official spokesperson",
+          "meaning": "發言人",
+          "synonyms": [
+            "representative; agent",
+            "delegate; publicist"
+          ],
+          "family": "speak; speaker",
+          "sentence": "A company spokesperson stated that the technical team addressed the issues as quickly as possible."
+        },
+        {
+          "term": "stated",
+          "pos": "verb",
+          "collocations": "stated that; publicly stated",
+          "meaning": "聲明",
+          "synonyms": [
+            "declared; announced",
+            "expressed; mentioned"
+          ],
+          "family": "statement; state",
+          "sentence": "A company spokesperson stated that the technical team addressed the issues as quickly as possible."
+        },
+        {
+          "term": "addressed",
+          "pos": "verb",
+          "collocations": "addressed the issues; addressed the problem",
+          "meaning": "處理",
+          "synonyms": [
+            "handled; treated",
+            "tackled; managed"
+          ],
+          "family": "address; addressee",
+          "sentence": "A company spokesperson stated that the technical team addressed the issues as quickly as possible."
+        },
+        {
+          "term": "restoration",
+          "pos": "noun",
+          "collocations": "service restoration; full restoration",
+          "meaning": "恢復",
+          "synonyms": [
+            "recovery; renewal",
+            "reinstatement; rebuilding"
+          ],
+          "family": "restore; restorative",
+          "sentence": "Following the service restoration, the management offered a sincere apology to all affected users worldwide."
+        },
+        {
+          "term": "apology",
+          "pos": "noun",
+          "collocations": "sincere apology; offered an apology",
+          "meaning": "致歉",
+          "synonyms": [
+            "regret; excuse",
+            "penitence; atonement"
+          ],
+          "family": "apologize; apologetic",
+          "sentence": "Following the service restoration, the management offered a sincere apology to all affected users worldwide."
+        },
+        {
+          "term": "affected",
+          "pos": "adjective",
+          "collocations": "affected users; affected areas",
+          "meaning": "受影響的",
+          "synonyms": [
+            "impacted; damaged",
+            "influenced; altered"
+          ],
+          "family": "affect; affection",
+          "sentence": "Following the service restoration, the management offered a sincere apology to all affected users worldwide."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Tech giant Meta successfully resolved a widespread technical failure that disrupted services across Instagram, Facebook, ______ WhatsApp.",
+          "options": [
+            "and",
+            "or",
+            "but",
+            "so"
+          ],
+          "answer": "A",
+          "locator": "and",
+          "explanation": "本題測試對等連接詞的用法。句子列舉了三個受影響的應用程式（Instagram、Facebook 與 WhatsApp），因此在最後一項前應使用「and」表示並列。"
+        },
+        {
+          "prompt": "A company spokesperson stated that the technical team addressed the issues as quickly ______ possible.",
+          "options": [
+            "as",
+            "than",
+            "so",
+            "more"
+          ],
+          "answer": "A",
+          "locator": "as quickly as possible",
+          "explanation": "本題測試固定原級比較結構「as...as possible」，意指「盡可能...」。因此空格處應填入「as」。"
+        },
+        {
+          "prompt": "Following the service restoration, the management offered a sincere apology ______ all affected users worldwide.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "at"
+          ],
+          "answer": "A",
+          "locator": "apology to all affected users",
+          "explanation": "本題測試介系詞的搭配用法。名詞 apology 後方若要接對象（收受道歉的人），通常搭配介系詞「to」。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: IT System Maintenance",
+        "passage": "To all staff members, Please be advised that our internal network will undergo scheduled maintenance this weekend. The maintenance aims to improve overall system stability and prevent unexpected outages. All employees must save their work before leaving the office on Friday. We appreciate your cooperation and apologize 【1】 any temporary inconvenience this may cause. If you have any questions, please contact the IT department 【2】 email. Thank you for your continued support as we work 【3】 upgrade our infrastructure. Best regards, IT Management 【4】",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 【1】.",
+            "options": [
+              "for",
+              "to",
+              "with",
+              "at"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"apologize 【1】 any temporary\"",
+            "explanation": "動詞 apologize 表示道歉時，對於某事道歉通常搭配介系詞 for。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【2】.",
+            "options": [
+              "by",
+              "through",
+              "via",
+              "in"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"department 【1】 email\"",
+            "explanation": "表示透過某種通訊方式或媒介時，常用介系詞 by（如 by email）。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【3】.",
+            "options": [
+              "to",
+              "for",
+              "with",
+              "at"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"work 【3】 upgrade\"",
+            "explanation": "表示為了某個目的而努力或工作時，常用「work to + 原形動詞」。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【4】.",
+            "options": [
+              "Team",
+              "Group",
+              "Office",
+              "Staff"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"IT Management 【4】\"",
+            "explanation": "此處固定搭配常見署名用語或部門名稱，Team 在此最合適。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "Which platforms experienced service disruptions according to the article?",
+            "options": [
+              "Instagram, Facebook, and WhatsApp",
+              "Twitter, YouTube, and LinkedIn",
+              "Gmail, Google Docs, and Drive",
+              "Only Instagram and Facebook"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"across Instagram, Facebook, and WhatsApp\"",
+            "explanation": "根據第一段內容，技術故障影響了 Instagram、Facebook 和 WhatsApp 的服務。"
+          },
+          {
+            "prompt": "What did the company spokesperson state about the technical team's action?",
+            "options": [
+              "They addressed the issues as quickly as possible.",
+              "They decided to shut down the apps permanently.",
+              "They refused to comment on the matter.",
+              "They needed a week to investigate."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"as quickly as possible\"",
+            "explanation": "根據第二段，發言人表示技術團隊已盡最快速度處理這些問題。"
+          },
+          {
+            "prompt": "What did the management offer after the service was restored?",
+            "options": [
+              "A sincere apology to affected users",
+              "Free data storage upgrades",
+              "A discount on advertisements",
+              "New smartphones for everyone"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"offered a sincere apology\"",
+            "explanation": "根據第三段，服務恢復後管理層向所有受影響的用戶致以誠摯的歉意。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-13": {
     "finance": {
       "title": "Lincolnshire Council Expands Free Holiday Meals",
