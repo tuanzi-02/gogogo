@@ -1,4 +1,819 @@
 {
+  "2026-12-16": {
+    "finance": {
+      "title": "UK Inflation Holds Steady at 3.6 Percent",
+      "summary": "英國統計局指出，柴油和汽油價格下跌抵銷了食品與服飾價格上漲，使英國通氣膨脹率維持在3.6%。",
+      "english": [
+        "Official financial data shows that the annual inflation rate in the United Kingdom remained unchanged at 3.6 percent. Economists had monitored the index closely to evaluate current economic conditions across the nation. This stability provides a clear baseline for financial analysts assessing consumer purchasing power during this reporting period.",
+        "According to the Office for National Statistics, lower market prices for diesel and petrol helped offset higher inflation recorded in food and clothing. Fuel costs decreased noticeably over the past month, easing transport costs for consumers. However, rising retail prices for essential everyday items continued to put pressure on household budgets.",
+        "Financial experts note that balancing price changes across different consumer sectors remains complex. While cheaper fuel offers temporary relief to motorists, elevated costs in retail merchandise prevent a broader decrease in the general inflation rate. Further data releases will clarify whether this steady economic trend continues into the next quarter."
+      ],
+      "translation": [
+        "官方財務數據顯示，英國的年度通貨膨脹率維持在 3.6% 不變。經濟學者密切關注該指數，以評估全國目前的經濟狀況。這種穩定性為財務分析師在評估本報告期間的消費者購買力時提供了明確的基準。",
+        "根據國家統計局的說法，柴油和汽油較低的市場價格有助於抵銷食品和服飾方面記錄到的較高通膨。燃料成本在上個月顯著下降，減輕了消費者的交通成本。然而，日常必需品零售價格的上漲繼續對家庭預算施加壓力。",
+        "財務專家指出，平衡不同消費領域的價格變化仍然相當複雜。雖然更便宜的燃料為駕駛人提供了暫時的緩解，但零售商品居高不下的成本阻止了整體通膨率的更廣泛下降。進一步的數據發布將澄清這種穩定的經濟趨勢是否會持續到下一季度。"
+      ],
+      "vocabulary": [
+        {
+          "term": "inflation rate",
+          "pos": "n.",
+          "collocations": "annual inflation rate; stable inflation rate",
+          "meaning": "通貨膨脹率",
+          "synonyms": [
+            "rate of inflation; price increase rate",
+            "cost of living index; price growth rate"
+          ],
+          "family": "inflate; inflationary; inflated",
+          "sentence": "Official financial data shows that the annual inflation rate in the United Kingdom remained unchanged at 3.6 percent."
+        },
+        {
+          "term": "evaluate",
+          "pos": "v.",
+          "collocations": "evaluate conditions; evaluate options",
+          "meaning": "評估；估價",
+          "synonyms": [
+            "assess; analyze",
+            "appraise; estimate"
+          ],
+          "family": "evaluation; evaluative; evaluator",
+          "sentence": "Economists had monitored the index closely to evaluate current economic conditions across the nation."
+        },
+        {
+          "term": "baseline",
+          "pos": "n.",
+          "collocations": "clear baseline; establish a baseline",
+          "meaning": "基準；底線",
+          "synonyms": [
+            "benchmark; standard",
+            "reference point; foundation"
+          ],
+          "family": "baselines",
+          "sentence": "This stability provides a clear baseline for financial analysts assessing consumer purchasing power during this reporting period."
+        },
+        {
+          "term": "offset",
+          "pos": "v.",
+          "collocations": "offset costs; offset higher inflation",
+          "meaning": "抵銷；彌補",
+          "synonyms": [
+            "counterbalance; compensate for",
+            "neutralize; balance out"
+          ],
+          "family": "offsets; offsetting",
+          "sentence": "According to the Office for National Statistics, lower market prices for diesel and petrol helped offset higher inflation recorded in food and clothing."
+        },
+        {
+          "term": "petrol",
+          "pos": "n.",
+          "collocations": "petrol prices; petrol station",
+          "meaning": "汽油",
+          "synonyms": [
+            "gasoline; fuel",
+            "motor fuel; petroleum product"
+          ],
+          "family": "petroleum",
+          "sentence": "According to the Office for National Statistics, lower market prices for diesel and petrol helped offset higher inflation recorded in food and clothing."
+        },
+        {
+          "term": "easing",
+          "pos": "v.",
+          "collocations": "easing costs; easing pressure",
+          "meaning": "減輕；緩和",
+          "synonyms": [
+            "reducing; lessening",
+            "alleviating; mitigating"
+          ],
+          "family": "ease; easy; easily",
+          "sentence": "Fuel costs decreased noticeably over the past month, easing transport costs for consumers."
+        },
+        {
+          "term": "essential",
+          "pos": "adj.",
+          "collocations": "essential items; essential services",
+          "meaning": "必要的；基本的",
+          "synonyms": [
+            "crucial; vital",
+            "necessary; indispensable"
+          ],
+          "family": "essence; essentially",
+          "sentence": "However, rising retail prices for essential everyday items continued to put pressure on household budgets."
+        },
+        {
+          "term": "balancing",
+          "pos": "v.",
+          "collocations": "balancing changes; balancing budgets",
+          "meaning": "平衡；調和",
+          "synonyms": [
+            "adjusting; equilibrating",
+            "reconciling; stabilizing"
+          ],
+          "family": "balance; balanced; imbalance",
+          "sentence": "Financial experts note that balancing price changes across different consumer sectors remains complex."
+        },
+        {
+          "term": "elevated",
+          "pos": "adj.",
+          "collocations": "elevated costs; elevated levels",
+          "meaning": "居高不下的；提高的",
+          "synonyms": [
+            "increased; raised",
+            "high; heightened"
+          ],
+          "family": "elevate; elevation; elevator",
+          "sentence": "While cheaper fuel offers temporary relief to motorists, elevated costs in retail merchandise prevent a broader decrease in the general inflation rate."
+        },
+        {
+          "term": "clarify",
+          "pos": "v.",
+          "collocations": "clarify trends; clarify facts",
+          "meaning": "澄清；闡明",
+          "synonyms": [
+            "explain; elucidate",
+            "make clear; illuminate"
+          ],
+          "family": "clarification; clarity; clear",
+          "sentence": "Further data releases will clarify whether this steady economic trend continues into the next quarter."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The latest statistical report confirms that fuel costs decreased ------- over the recent period, helping lower total transportation expenses.",
+          "options": [
+            "noticeably",
+            "notice",
+            "noticeable",
+            "noticing"
+          ],
+          "answer": "A",
+          "locator": "Grammar Structure: Adverb modifying a verb (decreased + adverb).",
+          "explanation": "此處需要一個副詞來修飾動詞 decreased（下降）。選項 (A) noticeably（顯著地）為副詞，最符合文法與句意。選項 (B) 為動詞/名詞，(C) 為形容詞，(D) 為分詞。"
+        },
+        {
+          "prompt": "Financial analysts are preparing a detailed summary after ------- the recent shifts in consumer price indices.",
+          "options": [
+            "evaluate",
+            "evaluating",
+            "evaluated",
+            "evaluation"
+          ],
+          "answer": "B",
+          "locator": "Grammar Structure: Preposition followed by a gerund (after + -ing).",
+          "explanation": "介系詞 after 後面若接動詞，須使用動名詞形式。因此選項 (B) evaluating 為正確答案。選項 (A) 為原形動詞，(C) 為過去式/過去分詞，(D) 為名詞。"
+        },
+        {
+          "prompt": "Economists expect that future market figures ------- whether overall price levels will stabilize later this year.",
+          "options": [
+            "will clarify",
+            "clarified",
+            "clarifying",
+            "clarification"
+          ],
+          "answer": "A",
+          "locator": "Grammar Structure: Future tense verb (will + base verb) in a main clause.",
+          "explanation": "句中 expect 表明對未來的預測，主句的主要動詞應使用未來式 will clarify。因此選項 (A) 為正確答案。選項 (B) 為過去式，(C) 為現在分詞，(D) 為名詞。"
+        }
+      ],
+      "part6": {
+        "title": "Quarterly Financial Analysis Update",
+        "passage": "To: All Department Heads\nFrom: Executive Financial Committee\nDate: December 16, 2026\nSubject: Summary of Recent Economic Data\n\nWe have completed our review of the national statistical indicators released this week. Official data shows that the annual inflation rate remained at 3.6 percent. Lower costs for fuel helped to 【1】 higher price increases recorded in clothing and food. \n\nBecause transport expenses have eased slightly, logistics departments may see minor operational savings. 【2】 , elevated retail costs for supplies continue to impact our administrative expenditures. Department managers are requested to review their operational budgets 【3】 before the end of the fiscal month.\n\nOur team will monitor upcoming report releases closely. Additional market intelligence will 【4】 whether current price trends extend into the upcoming quarterly planning period.",
+        "questions": [
+          {
+            "prompt": "Choose the best word to fill in blank 【1】.",
+            "options": [
+              "offset",
+              "cancel",
+              "subtract",
+              "replace"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Lower costs for fuel helped to 【1】 higher price increases\"",
+            "explanation": "根據文章與主題，燃料成本下降有助於「抵銷」(offset) 其他項目的價格上漲。因此選項 (A) offset 最符合商務金融語境。其餘選項不符合「平衡抵銷」的專業文意。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill in blank 【2】.",
+            "options": [
+              "However, elevated retail costs for supplies continue to impact our administrative expenditures.",
+              "Therefore, all staff members must purchase new vehicles immediately.",
+              "As a result, retail prices for food have suddenly dropped across the board.",
+              "In conclusion, we will close all regional office branches next week."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"logistics departments may see minor operational savings. 【2】 , elevated retail costs\"",
+            "explanation": "前一句提到物流部門可能會有些微節省，此處填入以 However 開頭的句子 (A) 形成轉折，說明但用品的零售成本仍然居高不下，符合前後文邏輯。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【3】.",
+            "options": [
+              "carefully",
+              "careful",
+              "caring",
+              "care"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"review their operational budgets 【3】 before the end\"",
+            "explanation": "修飾動詞短語 review their operational budgets 需要使用副詞 (A) carefully（仔細地）。選項 (B) 為形容詞，(C) 為分詞/形容詞，(D) 為名詞/動詞。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【4】.",
+            "options": [
+              "clarify",
+              "clarifies",
+              "clarified",
+              "clarifying"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Additional market intelligence will 【4】 whether current price trends\"",
+            "explanation": "助動詞 will 後面必須接原形動詞，因此選擇 (A) clarify。選項 (B)、(C)、(D) 分別為第三人稱單數、過去式與分詞形式。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the following news article based on recent official economic data and answer the questions.",
+        "questions": [
+          {
+            "prompt": "What was the reported annual inflation rate in the United Kingdom?",
+            "options": [
+              "3.6 percent",
+              "2.5 percent",
+              "4.0 percent",
+              "5.1 percent"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"remained unchanged at 3.6 percent.\"",
+            "explanation": "第一段明確指出，英國的年度通氣膨脹率維持在 3.6% 不變，因此選 (A)。"
+          },
+          {
+            "prompt": "Which items helped offset the higher inflation in food and clothing?",
+            "options": [
+              "Diesel and petrol",
+              "Housing and utilities",
+              "Electronics and software",
+              "Public transport fares"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"lower market prices for diesel and petrol helped offset higher inflation\"",
+            "explanation": "第二段提及柴油和汽油（diesel and petrol）較低的市場價格有助於抵銷食品和服飾的較高通膨，故答案為 (A)。"
+          },
+          {
+            "prompt": "What effect did the lower fuel costs have on consumers according to the text?",
+            "options": [
+              "They eased transport costs.",
+              "They eliminated all grocery expenses.",
+              "They increased everyday retail prices.",
+              "They caused a dramatic fall in clothing prices."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"easing transport costs for consumers.\"",
+            "explanation": "第二段最後明確提到燃料成本下降「減輕了消費者的交通成本」(easing transport costs for consumers)，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "UK Focuses on AI-Driven Cyber Security at Global Summit",
+      "summary": "英國領導人警告人工智慧驅動的網路攻擊可能威脅民眾的銀行帳戶。為了應對這項挑戰，英國首相計畫利用英國擔任二十國集團（G20）主席國的機會，推動制定全球人工智慧安全協議。",
+      "english": [
+        "Greater Manchester Mayor Andy Burnham has warned that sophisticated cyber attacks driven by artificial intelligence could soon target individual bank accounts. He emphasized that governments must strengthen digital infrastructure before malicious software compromises financial networks. Public sector leaders are calling for urgent collaboration between technology experts and financial regulators to prevent potential economic disruption.",
+        "Meanwhile, the British prime minister plans to address these emerging international security risks on a diplomatic platform. The government intends to leverage Britain's G20 presidency to broker a worldwide agreement on artificial intelligence safety. International officials hope this leadership will encourage shared standards for monitoring advanced technology.",
+        "The proposed global initiative aims to establish clear guidelines for managing artificial intelligence risks across borders. By fostering international consensus, political leaders seek to protect critical services from automated threats. Experts believe that establishing international agreements will be essential to secure financial systems against future cyber disruptions."
+      ],
+      "translation": [
+        "大曼徹斯特市長安迪·伯納姆警告，由人工智慧驅動的複雜網路攻擊可能很快會以個人銀行帳戶為目標。他強調，政府必須在惡意軟體入侵金融網路之前加強數位基礎設施。公共部門領導人正呼籲科技專家與金融監管機構進行緊急合作，以防止潛在的經濟混亂。",
+        "與此同時，英國首相計畫在外交平台上解決這些新興的國際安全風險。政府打算利用英國擔任二十國集團（G20）主席國的機會，協調達成一項關於人工智慧安全的全球協議。國際官員希望這項領導力能促成監控先進技術的共同標準。",
+        "這項擬議的全球倡議旨在建立明確的指導方針，以跨國管理人工智慧風險。透過促進國際共識，政治領袖尋求保護關鍵服務免受自動化威脅。專家認為，建立國際協議對於確保金融系統免受未來網路中斷的影響至關重要。"
+      ],
+      "vocabulary": [
+        {
+          "term": "cyber attacks",
+          "pos": "noun",
+          "collocations": "prevent cyber attacks; sophisticated cyber attacks",
+          "meaning": "網路攻擊",
+          "synonyms": [
+            "digital assaults; online security breaches",
+            "cyber offensives; network intrusions"
+          ],
+          "family": "cyber attack; cyber attacks",
+          "sentence": "Greater Manchester Mayor Andy Burnham has warned that sophisticated cyber attacks driven by artificial intelligence could soon target individual bank accounts."
+        },
+        {
+          "term": "bank accounts",
+          "pos": "noun",
+          "collocations": "target bank accounts; secure bank accounts",
+          "meaning": "銀行帳戶",
+          "synonyms": [
+            "financial accounts; banking balances",
+            "personal accounts; deposit accounts"
+          ],
+          "family": "bank account; bank accounts",
+          "sentence": "Greater Manchester Mayor Andy Burnham has warned that sophisticated cyber attacks driven by artificial intelligence could soon target individual bank accounts."
+        },
+        {
+          "term": "financial regulators",
+          "pos": "noun",
+          "collocations": "consult financial regulators; guidelines from financial regulators",
+          "meaning": "金融監管機構",
+          "synonyms": [
+            "banking overseers; financial authorities",
+            "monetary regulators; fiscal supervisors"
+          ],
+          "family": "financial regulation; financial regulators",
+          "sentence": "Public sector leaders are calling for urgent collaboration between technology experts and financial regulators to prevent potential economic disruption."
+        },
+        {
+          "term": "economic disruption",
+          "pos": "noun",
+          "collocations": "prevent economic disruption; cause economic disruption",
+          "meaning": "經濟混亂；經濟中斷",
+          "synonyms": [
+            "financial turmoil; economic instability",
+            "market breakdown; commercial disruption"
+          ],
+          "family": "economical; economize",
+          "sentence": "Public sector leaders are calling for urgent collaboration between technology experts and financial regulators to prevent potential economic disruption."
+        },
+        {
+          "term": "security risks",
+          "pos": "noun",
+          "collocations": "emerging security risks; mitigate security risks",
+          "meaning": "安全風險",
+          "synonyms": [
+            "safety hazards; security threats",
+            "vulnerabilities; protection risks"
+          ],
+          "family": "secure; securely",
+          "sentence": "Meanwhile, the British prime minister plans to address these emerging international security risks on a diplomatic platform."
+        },
+        {
+          "term": "worldwide agreement",
+          "pos": "noun",
+          "collocations": "broker a worldwide agreement; reach a worldwide agreement",
+          "meaning": "全球協議",
+          "synonyms": [
+            "global accord; international treaty",
+            "universal pact; worldwide consensus"
+          ],
+          "family": "agree; agreeable",
+          "sentence": "The government intends to leverage Britain's G20 presidency to broker a worldwide agreement on artificial intelligence safety."
+        },
+        {
+          "term": "G20 presidency",
+          "pos": "noun",
+          "collocations": "leverage the G20 presidency; hold the G20 presidency",
+          "meaning": "二十國集團主席國職務",
+          "synonyms": [
+            "G20 leadership; G20 chair",
+            "summit presidency; international chairmanship"
+          ],
+          "family": "president; presidential",
+          "sentence": "The government intends to leverage Britain's G20 presidency to broker a worldwide agreement on artificial intelligence safety."
+        },
+        {
+          "term": "global initiative",
+          "pos": "noun",
+          "collocations": "proposed global initiative; launch a global initiative",
+          "meaning": "全球倡議",
+          "synonyms": [
+            "worldwide project; international program",
+            "global campaign; worldwide endeavor"
+          ],
+          "family": "initiate; initiator",
+          "sentence": "The proposed global initiative aims to establish clear guidelines for managing artificial intelligence risks across borders."
+        },
+        {
+          "term": "international consensus",
+          "pos": "noun",
+          "collocations": "foster international consensus; reach international consensus",
+          "meaning": "國際共識",
+          "synonyms": [
+            "global agreement; worldwide accord",
+            "mutual understanding; shared agreement"
+          ],
+          "family": "consensual; consensually",
+          "sentence": "By fostering international consensus, political leaders seek to protect critical services from automated threats."
+        },
+        {
+          "term": "cyber disruptions",
+          "pos": "noun",
+          "collocations": "future cyber disruptions; prevent cyber disruptions",
+          "meaning": "網路干擾；網路中斷",
+          "synonyms": [
+            "digital outages; network interruptions",
+            "cyber interference; system disruptions"
+          ],
+          "family": "disrupt; disruptive",
+          "sentence": "Experts believe that establishing international agreements will be essential to secure financial systems against future cyber disruptions."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The prime minister intends to _______ the upcoming G20 presidency to negotiate international security standards.",
+          "options": [
+            "leverage",
+            "leveraging",
+            "leveraged",
+            "leverages"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: bare infinitive after the main verb 'intends to' (to + base form of verb).",
+          "explanation": "動詞 intend 後面需接不定詞（to + 原形動詞）。因此，空格處應填入原形動詞 'leverage'（利用）。(B) 為現在分詞，(C) 為過去式/過去分詞，(D) 為第三人稱單數現在式，皆不符合語法。"
+        },
+        {
+          "prompt": "Technology experts warned that cyber attacks _______ grow more sophisticated without proper regulation.",
+          "options": [
+            "could",
+            "shall to",
+            "ought",
+            "able to"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: modal auxiliary verb 'could' followed by base verb 'grow'.",
+          "explanation": "空格後接原形動詞 grow，需要填入情態助動詞來表示可能性。選項 (A) 'could' 為正確的情態助動詞。選項 (B) 'shall to' 文法錯誤（shall 後不加 to）；選項 (C) 'ought' 需搭配 to（ought to）；選項 (D) 'able to' 缺少 be 動詞（be able to）。"
+        },
+        {
+          "prompt": "International cooperation is necessary _______ protect financial infrastructure from automated security threats.",
+          "options": [
+            "in order to",
+            "so that",
+            "because of",
+            "owing to"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: purpose expression 'in order to' followed by a base verb ('protect').",
+          "explanation": "空格後接原形動詞 protect，表示目的。選項 (A) 'in order to' 接原形動詞，意為「為了...」。(B) 'so that' 後面需接完整句子（主詞+動詞）；(C) 'because of' 與 (D) 'owing to' 後面需接名詞或動名詞，表示原因而非目的。"
+        }
+      ],
+      "part6": {
+        "title": "Global Cyber Security Workshop Invitation",
+        "passage": "Dear Colleagues,\n\nIn light of recent warnings regarding digital safety, our agency is organizing an international summit. Automated threats and AI-driven cyber attacks 【1】 financial institutions worldwide.\n\nTo address these risks, leaders aim to 【2】 a new agreement during the upcoming summit. This session will allow technology experts and policy makers to discuss global safety standards.\n\nAttendance is highly recommended for all division heads. Please submit your registration forms 【3】 Friday afternoon.\n\n【4】 We look forward to your active participation in building a secure digital infrastructure.\n\nSincerely,\nGlobal Security Taskforce",
+        "questions": [
+          {
+            "prompt": "Choose the best word or phrase to fill in blank 【1】.",
+            "options": [
+              "are threatening",
+              "has threatened",
+              "threatened to",
+              "was threaten"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Automated threats and AI-driven cyber attacks 【1】 financial institutions worldwide.\"",
+            "explanation": "句子主詞為複數名詞 'Automated threats and AI-driven cyber attacks'，且描繪當前持續發生的威脅狀態，應使用複數現在進行式動詞 'are threatening'。"
+          },
+          {
+            "prompt": "Choose the best word or phrase to fill in blank 【2】.",
+            "options": [
+              "broker",
+              "brokered",
+              "brokering",
+              "brokerage"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"To address these risks, leaders aim to 【2】 a new agreement during the upcoming summit.\"",
+            "explanation": "動詞 aim 後面需接不定詞（to + 原形動詞），空格處應填入原形動詞 'broker'（協調；達成）。"
+          },
+          {
+            "prompt": "Choose the best word or phrase to fill in blank 【3】.",
+            "options": [
+              "by",
+              "until",
+              "since",
+              "while"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Please submit your registration forms 【3】 Friday afternoon.\"",
+            "explanation": "表達在某個截止時間點「之前」完成單次動作（提交表格），應使用介系詞 'by'。'until' 通常用於持續性的狀態或動作。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill in blank 【4】.",
+            "options": [
+              "Early submission helps us finalize the catering and seating arrangements efficiently.",
+              "The event has been canceled due to unforeseen budget constraints.",
+              "All bank accounts have already been frozen by international law enforcement.",
+              "Please refrain from sending any registration forms to our office."
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"【4】 We look forward to your active participation in building a secure digital infrastructure.\"",
+            "explanation": "前一句提到「請在週五下午前提交報名表」，(A) 選項「提早提交有助於我們有效安排餐飲和座位」在語意上完全銜接上下文，是最合適的句子。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What specific cyber security threat did Andy Burnham highlight?",
+            "options": [
+              "AI-driven attacks targeting individual bank accounts",
+              "Physical theft of hardware from financial institutions",
+              "Unauthorized access to government broadcast networks",
+              "Disruption of international shipping lanes"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Andy Burnham has warned that sophisticated cyber attacks driven by artificial intelligence could soon target individual bank accounts.\"",
+            "explanation": "第一段明確指出，安迪·伯納姆警告人工智慧驅動的網路攻擊可能會以個人銀行帳戶為目標，故選 (A)。"
+          },
+          {
+            "prompt": "How does the British prime minister plan to address AI safety risks?",
+            "options": [
+              "By using Britain's G20 presidency to broker an international agreement",
+              "By banning all artificial intelligence research nationwide",
+              "By closing international financial networks to foreign users",
+              "By creating a private cybersecurity company"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"The government intends to leverage Britain's G20 presidency to broker a worldwide agreement on artificial intelligence safety.\"",
+            "explanation": "第二段指出，首相計畫利用英國擔任 G20 主席國的機會，促成關於人工智慧安全的全球協議，故選 (A)。"
+          },
+          {
+            "prompt": "According to the article, why are political leaders seeking international consensus?",
+            "options": [
+              "To protect critical services from automated threats",
+              "To replace existing national currencies with digital money",
+              "To reduce the cost of technology manufacturing",
+              "To limit trade between G20 member countries"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"By fostering international consensus, political leaders seek to protect critical services from automated threats.\"",
+            "explanation": "第三段明確提到「透過促進國際共識，政治領袖尋求保護關鍵服務免受自動化威脅」，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Major Australian Retailer Keeps Hacked Websites Offline Following Cyber Attacks",
+      "summary": "澳洲零售巨頭 Woolworths 遭受網路安全事件攻擊，旗下受影響的網站將維持關閉直至明年。近幾週來，已有數十家澳洲組織面臨類似的網路安全威脅。",
+      "english": [
+        "Australian retail giant Woolworths has announced that its hacked websites will remain down until next year. The company decided to take the affected online platforms offline after discovering a security breach. Technical teams are currently assessing the extent of the incident and working to restore full operational capability safely.",
+        "This disturbance comes during a period of heightened cyber threat activity across the region. According to recent reports, dozens of Australian organisations have been hit by cyber-security incidents in recent weeks. The wave of attacks has forced many enterprise leaders to review their digital infrastructure and elevate protection measures.",
+        "Woolworths confirmed that normal digital services will not resume immediately as system checks continue. Experts emphasize that resolving such complex breaches requires comprehensive investigation and strict verification. Customers have been advised to stay updated through official corporate announcements while remediation efforts remain ongoing."
+      ],
+      "translation": [
+        "澳洲零售巨頭 Woolworths 宣布，其遭駭客入侵的網站將維持關閉狀態直至明年。該公司在發現安全漏洞後，決定將受影響的線上平台下線。技術團隊目前正評估該事件的影響程度，並努力安全地恢復完整的營運能力。",
+        "此次干擾發生在該地區網路威脅活動加劇的時期。根據最近的報導，近幾週已有數十家澳洲組織遭受網路安全事件的打擊。這波攻擊浪潮已迫使許多企業領導人檢視其數位基礎設施並升級防護措施。",
+        "Woolworths 確認，隨著系統檢查持續進行，正常的數位服務不會立即恢復。專家強調，解決此類複雜的違規行為需要全面的調查和嚴格的驗證。已建議客戶在補救工作持續進行的同時，透過官方企業公告保持關注。"
+      ],
+      "vocabulary": [
+        {
+          "term": "retail",
+          "pos": "noun",
+          "collocations": "retail giant; retail sector",
+          "meaning": "零售",
+          "synonyms": [
+            "merchandising; commerce",
+            "consumer sales; trade"
+          ],
+          "family": "retailer; retailing",
+          "sentence": "Australian retail giant Woolworths has announced that its hacked websites will remain down until next year."
+        },
+        {
+          "term": "hacked",
+          "pos": "adjective",
+          "collocations": "hacked website; hacked system",
+          "meaning": "遭駭客入侵的",
+          "synonyms": [
+            "compromised; breached",
+            "infiltrated; hijacked"
+          ],
+          "family": "hack; hacker; hacking",
+          "sentence": "Australian retail giant Woolworths has announced that its hacked websites will remain down until next year."
+        },
+        {
+          "term": "incident",
+          "pos": "noun",
+          "collocations": "security incident; report an incident",
+          "meaning": "事件；事故",
+          "synonyms": [
+            "occurrence; event",
+            "episode; happening"
+          ],
+          "family": "incidental; incidentally",
+          "sentence": "Technical teams are currently assessing the extent of the incident and working to restore full operational capability safely."
+        },
+        {
+          "term": "organisations",
+          "pos": "noun",
+          "collocations": "Australian organisations; charitable organisations",
+          "meaning": "組織；機構",
+          "synonyms": [
+            "entities; institutions",
+            "corporations; establishments"
+          ],
+          "family": "organise; organizational; organizer",
+          "sentence": "According to recent reports, dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+        },
+        {
+          "term": "cyber-security",
+          "pos": "noun",
+          "collocations": "cyber-security incident; cyber-security measures",
+          "meaning": "資訊安全；網路安全",
+          "synonyms": [
+            "digital defense; IT security",
+            "network safety; data protection"
+          ],
+          "family": "cybernetic; cyber-attack",
+          "sentence": "According to recent reports, dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+        },
+        {
+          "term": "infrastructure",
+          "pos": "noun",
+          "collocations": "digital infrastructure; critical infrastructure",
+          "meaning": "基礎設施；硬體架構",
+          "synonyms": [
+            "framework; system",
+            "network; foundation"
+          ],
+          "family": "infrastructural",
+          "sentence": "The wave of attacks has forced many enterprise leaders to review their digital infrastructure and elevate protection measures."
+        },
+        {
+          "term": "measures",
+          "pos": "noun",
+          "collocations": "protection measures; security measures",
+          "meaning": "措施；方法",
+          "synonyms": [
+            "precautions; steps",
+            "actions; procedures"
+          ],
+          "family": "measure; measurable; measurement",
+          "sentence": "The wave of attacks has forced many enterprise leaders to review their digital infrastructure and elevate protection measures."
+        },
+        {
+          "term": "complex",
+          "pos": "adjective",
+          "collocations": "complex breach; complex problem",
+          "meaning": "複雜的",
+          "synonyms": [
+            "complicated; intricate",
+            "sophisticated; elaborate"
+          ],
+          "family": "complexity; complexion",
+          "sentence": "Experts emphasize that resolving such complex breaches requires comprehensive investigation and strict verification."
+        },
+        {
+          "term": "announcements",
+          "pos": "noun",
+          "collocations": "corporate announcements; official announcements",
+          "meaning": "公告；聲明",
+          "synonyms": [
+            "notices; statements",
+            "declarations; bulletins"
+          ],
+          "family": "announce; announcer",
+          "sentence": "Customers have been advised to stay updated through official corporate announcements while remediation efforts remain ongoing."
+        },
+        {
+          "term": "remediation",
+          "pos": "noun",
+          "collocations": "remediation efforts; environmental remediation",
+          "meaning": "補救；修復",
+          "synonyms": [
+            "rectification; restoration",
+            "correction; resolution"
+          ],
+          "family": "remediate; remedial",
+          "sentence": "Customers have been advised to stay updated through official corporate announcements while remediation efforts remain ongoing."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The technical supervisor insists that the damaged servers ________ completely evaluated before online transactions are resumed.",
+          "options": [
+            "be",
+            "was",
+            "are being",
+            "have been"
+          ],
+          "answer": "A",
+          "locator": "Subjunctive mood following the demand verb 'insists that'",
+          "explanation": "動詞 insist 表示「堅持要求」，後方的 that 子句需使用假設語氣（Subjunctive Mood），動詞採用原形 be，故選 (A)。"
+        },
+        {
+          "prompt": "Cyber security specialists work ________ to safeguard the firm's data center from further unauthorized intrusions.",
+          "options": [
+            "diligence",
+            "diligently",
+            "diligent",
+            "diligence-like"
+          ],
+          "answer": "B",
+          "locator": "Adverb modifying the intransitive verb 'work'",
+          "explanation": "空格處用來修飾一般動詞 work，需選用副詞 diligently（勤奮地、兢兢業業地），故選 (B)。"
+        },
+        {
+          "prompt": "If the security system ________ updated last month, the malicious attack would have been intercepted immediately.",
+          "options": [
+            "is",
+            "has been",
+            "had been",
+            "will be"
+          ],
+          "answer": "C",
+          "locator": "Past unreal conditional structure 'If + subject + had + p.p.'",
+          "explanation": "後項主句為與過去事實相反的條件句（would have been intercepted），if 子句應配合過去完成式 had been，故選 (C)。"
+        }
+      ],
+      "part6": {
+        "title": "Security Incident Update Notice",
+        "passage": "Dear Valued Customers,\n\nWe are writing to provide an important update regarding our online storefront. As you may know, several digital systems were impacted during a recent security incident. 【1】 of our online portals will remain temporarily offline to prevent any additional risk.\n\nOur specialized security teams are currently working to 【2】 the source of the breach and repair affected server components. During this downtime, customer safety and data integrity are our highest priorities. We are conducting rigorous integrity checks before 【3】 any customer-facing portals.\n\n【4】 We truly appreciate your patience and understanding as we work to resolve this issue safely.\n\nSincerely,\nIT Operations Team",
+        "questions": [
+          {
+            "prompt": "Choose the best word to complete blank 【1】.",
+            "options": [
+              "Several",
+              "Much",
+              "Every",
+              "Another"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 of our online portals will remain temporarily offline\"",
+            "explanation": "後方的 of our online portals 為可數複數名詞，此處要表達「其中有數個線上門戶網站」，四個選項中僅有代名詞 Several 可以後接 of + 複數名詞，故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best word to complete blank 【2】.",
+            "options": [
+              "identify",
+              "identifying",
+              "identification",
+              "identified"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"working to 【2】 the source of the breach\"",
+            "explanation": "working to 後方接不定詞結構，需要搭配原形動詞 identify（識別；確認），故選 (A)。"
+          },
+          {
+            "prompt": "Choose the best word to complete blank 【3】.",
+            "options": [
+              "reopening",
+              "reopen",
+              "reopened",
+              "reopens"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"integrity checks before 【3】 any customer-facing portals.\"",
+            "explanation": "介系詞 before 後方接動詞時，必須使用動名詞 V-ing 形式，因此選 (A) reopening（重新開放）。"
+          },
+          {
+            "prompt": "Choose the best sentence to complete blank 【4】.",
+            "options": [
+              "Regular status reports will be posted on our public channels.",
+              "All retail stores have permanently closed down.",
+              "Our products are available only through overseas catalog orders.",
+              "Please submit your resignation letter to the administrative department."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"【4】 We truly appreciate your patience and understanding\"",
+            "explanation": "前段提及系統維護與安全檢查，承接語境最恰當的句子是說明會續發最新動態公告，故選 (A)「定期狀況報告將發布於我們的公開管道」。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "When are the hacked websites expected to remain offline until?",
+            "options": [
+              "Until next year",
+              "Until next week",
+              "Until the end of the month",
+              "Until tomorrow morning"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Australian retail giant Woolworths has announced that its hacked websites will remain down until next year.\"",
+            "explanation": "文章第 1 段第一句明確指出 Woolworths 聲明其遭駭客入侵的網站將維持關閉（remain down）直到明年（until next year），故選 (A)。"
+          },
+          {
+            "prompt": "What has happened to Australian organisations recently according to reports?",
+            "options": [
+              "They have been hit by cyber-security incidents.",
+              "They have relocated their headquarters overseas.",
+              "They have stopped using all computers and phones.",
+              "They have hired thousands of new web developers."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.\"",
+            "explanation": "文章第 2 段提到，根據最近報導，近幾週有數十家澳洲組織受到了網路安全事件的打擊，故選 (A)。"
+          },
+          {
+            "prompt": "How are customers advised to receive official updates during the system down period?",
+            "options": [
+              "Through official corporate announcements",
+              "By calling local newspaper editors",
+              "By visiting third-party internet forums",
+              "By writing physical mail to retail branch managers"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Customers have been advised to stay updated through official corporate announcements\"",
+            "explanation": "文章第 3 段最後一句指出，建議客戶透過「官方企業公告」（official corporate announcements）獲取最新消息，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-14": {
     "finance": {
       "title": "Energy Giant BP Plans North Sea Exit in Major Multi-Billion Dollar Deal",
