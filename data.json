@@ -1,4 +1,819 @@
 {
+  "2026-12-17": {
+    "finance": {
+      "title": "US Commerce Secretary Lutnick Faces Questions Over Nvidia Scandal",
+      "summary": "美國商務部長盧特尼克預計將在參議院面臨質詢，內容涉及其部門何時得知輝達先進晶片流入中國。",
+      "english": [
+        "Senators are preparing to question US Commerce Secretary Lutnick regarding a major controversy involving Nvidia. As a close ally of President Trump, Lutnick faces intense scrutiny over the timeline of his department.",
+        "Lawmakers want to know precisely when government officials first realized that advanced technological chips produced by Nvidia were reaching China. This inquiry highlights growing concerns about export controls and regulatory oversight.",
+        "Further developments on this matter are expected as congressional leaders demand transparency. The upcoming hearings will likely focus on how sensitive hardware bypassed existing international trade restrictions."
+      ],
+      "translation": [
+        "參議院正準備就涉及輝達的一場重大爭議質詢美國商務部長盧特尼克。身為川普總統的親密盟友，盧特尼克正面臨來自其部門時間軸的強烈審查。",
+        "議員們想確切知道政府官員最初是什麼時候意識到輝達生產的先進技術晶片正流入中國。這項調查突顯了外界對出口管制和監管監督日益增加的關注。",
+        "隨著國會領導層要求透明化，預計此事的進一步發展將會出現。即將到來的聽證會可能會集中討論敏感硬體是如何繞過現有國際貿易限制的。"
+      ],
+      "vocabulary": [
+        {
+          "term": "question",
+          "pos": "verb",
+          "collocations": "question officials; question the timeline",
+          "meaning": "質詢；詢問",
+          "synonyms": [
+            "interrogate; quiz",
+            "examine; inquire"
+          ],
+          "family": "question; questionable; questioningly",
+          "sentence": "Senators are preparing to question US Commerce Secretary Lutnick regarding a major controversy involving Nvidia."
+        },
+        {
+          "term": "ally",
+          "pos": "noun",
+          "collocations": "close ally; political ally",
+          "meaning": "盟友",
+          "synonyms": [
+            "supporter; partner",
+            "colleague; associate"
+          ],
+          "family": "ally; alliance",
+          "sentence": "As a close ally of President Trump, Lutnick faces intense scrutiny over the timeline of his department."
+        },
+        {
+          "term": "scrutiny",
+          "pos": "noun",
+          "collocations": "intense scrutiny; face scrutiny",
+          "meaning": "審查；監視",
+          "synonyms": [
+            "inspection; examination",
+            "investigation; analysis"
+          ],
+          "family": "scrutiny; scrutinize",
+          "sentence": "As a close ally of President Trump, Lutnick faces intense scrutiny over the timeline of his department."
+        },
+        {
+          "term": "timeline",
+          "pos": "noun",
+          "collocations": "department timeline; establish a timeline",
+          "meaning": "時間軸；日程表",
+          "synonyms": [
+            "schedule; timeframe",
+            "agenda; calendar"
+          ],
+          "family": "timeline",
+          "sentence": "As a close ally of President Trump, Lutnick faces intense scrutiny over the timeline of his department."
+        },
+        {
+          "term": "realize",
+          "pos": "verb",
+          "collocations": "first realized; realize the impact",
+          "meaning": "意識到；實現",
+          "synonyms": [
+            "understand; recognize",
+            "comprehend; perceive"
+          ],
+          "family": "realize; realization; realisable",
+          "sentence": "Lawmakers want to know precisely when government officials first realized that advanced technological chips produced by Nvidia were reaching China."
+        },
+        {
+          "term": "advanced",
+          "pos": "adjective",
+          "collocations": "advanced chips; advanced technology",
+          "meaning": "先進的",
+          "synonyms": [
+            "sophisticated; cutting-edge",
+            "modern; progressive"
+          ],
+          "family": "advance; advanced; advancement",
+          "sentence": "Lawmakers want to know precisely when government officials first realized that advanced technological chips produced by Nvidia were reaching China."
+        },
+        {
+          "term": "inquiry",
+          "pos": "noun",
+          "collocations": "launch an inquiry; official inquiry",
+          "meaning": "調查；質詢",
+          "synonyms": [
+            "investigation; probe",
+            "query; examination"
+          ],
+          "family": "inquire; inquiry",
+          "sentence": "This inquiry highlights growing concerns about export controls and regulatory oversight."
+        },
+        {
+          "term": "transparency",
+          "pos": "noun",
+          "collocations": "demand transparency; corporate transparency",
+          "meaning": "透明度",
+          "synonyms": [
+            "openness; clarity",
+            "candor; plainness"
+          ],
+          "family": "transparent; transparency; transparently",
+          "sentence": "Further developments on this matter are expected as congressional leaders demand transparency."
+        },
+        {
+          "term": "hearing",
+          "pos": "noun",
+          "collocations": "upcoming hearing; congressional hearing",
+          "meaning": "聽證會",
+          "synonyms": [
+            "session; proceeding",
+            "trial; inquiry"
+          ],
+          "family": "hear; hearing",
+          "sentence": "The upcoming hearings will likely focus on how sensitive hardware bypassed existing international trade restrictions."
+        },
+        {
+          "term": "restriction",
+          "pos": "noun",
+          "collocations": "trade restriction; impose restrictions",
+          "meaning": "限制；約束",
+          "synonyms": [
+            "limitation; constraint",
+            "control; regulation"
+          ],
+          "family": "restrict; restriction; restrictive",
+          "sentence": "The upcoming hearings will likely focus on how sensitive hardware bypassed existing international trade restrictions."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Senators are preparing ------- US Commerce Secretary Lutnick regarding a major controversy involving Nvidia.",
+          "options": [
+            "question",
+            "to question",
+            "questioned",
+            "questioning"
+          ],
+          "answer": "B",
+          "locator": "be preparing to do 動詞不定式作受詞",
+          "explanation": "句型 be preparing to do 意指「準備做某事」，因此空格處應填入不定式 to question。"
+        },
+        {
+          "prompt": "Lawmakers want to know precisely ------- government officials first realized that advanced chips were reaching China.",
+          "options": [
+            "when",
+            "which",
+            "what",
+            "whose"
+          ],
+          "answer": "A",
+          "locator": "連接副詞引導名詞子句",
+          "explanation": "句意詢問政府官員「何時」意識到晶片流入中國，應用表示時間的連接副詞 when 引導子句。"
+        },
+        {
+          "prompt": "Further developments on this matter ------- expected as congressional leaders demand transparency.",
+          "options": [
+            "is",
+            "are",
+            "has",
+            "was"
+          ],
+          "answer": "B",
+          "locator": "主謂一致複數動詞",
+          "explanation": "句中主詞 developments 為複數名詞，因此應搭配複數be動詞 are。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Export Compliance",
+        "passage": "To all department staff, recent events involving international technology trade have placed our agency under intense scrutiny. It is vital that all employees adhere strictly to export regulations. 【1】 of any unusual shipping patterns must be reported immediately. Furthermore, all staff members should review their compliance guidelines to 【2】 potential risks. Management will conduct training sessions next week to ensure complete clarity. Your cooperation in maintaining high standards of transparency is 【3】 appreciated. Please contact the compliance office if you have any questions. Thank you for your continued dedication 【4】 our regulatory mission.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Notice",
+              "Notices",
+              "Notify",
+              "Notifying"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 of any unusual shipping patterns\"",
+            "explanation": "空格處需要一個名詞作主詞，Notice（通知、察覺）在此符合文意與文法。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "minimize",
+              "maximize",
+              "maximize",
+              "ignoring"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"to 【2】 potential risks\"",
+            "explanation": "為了降低潛在風險，應使用動詞原形 minimize（將...減到最低）。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "high",
+              "highly",
+              "higher",
+              "highest"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"is 【3】 appreciated\"",
+            "explanation": "修飾過去分詞 appreciated 需要用副詞 highly（非常）。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "at",
+              "to",
+              "in",
+              "on"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"dedication 【4】 our regulatory mission\"",
+            "explanation": "固定搭配 dedication to 意指「對...的奉獻/致力於」。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "Who is expected to question US Commerce Secretary Lutnick?",
+            "options": [
+              "Senators",
+              "Presidents",
+              "Company executives",
+              "Foreign diplomats"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Senators are preparing to question US Commerce Secretary Lutnick\"",
+            "explanation": "根據第一段內容，參議員們正準備質詢美國商務部長盧特尼克。"
+          },
+          {
+            "prompt": "What specific products are involved in the controversy?",
+            "options": [
+              "Automotive parts",
+              "Advanced chips from Nvidia",
+              "Medical equipment",
+              "Agricultural goods"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"advanced technological chips produced by Nvidia\"",
+            "explanation": "文章第二段指出，爭議的核心是輝達所生產的先進技術晶片。"
+          },
+          {
+            "prompt": "What do congressional leaders demand regarding the matter?",
+            "options": [
+              "Lower taxes",
+              "Transparency",
+              "More funding",
+              "Immediate resignation"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"congressional leaders demand transparency\"",
+            "explanation": "第三段明確指出，國會領導層針對此事要求透明度。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Burnham Announces Ten-Year Blueprint for Britain",
+      "summary": "貝爾漢將公布一項為期十年的計畫，旨在將權力交還給人民，總理稱此為世代中對英國治理的最大變革。",
+      "english": [
+        "A political leader named Burnham is preparing to reveal a ten-year strategy designed to give control back to ordinary citizens. The upcoming blueprint has generated significant discussion across the country due to its ambitious scope.",
+        "During recent political discussions, the prime minister described the proposed changes as the most substantial transformation in how the nation is administered during our generation. Officials emphasize that this strategy aims to reshape public governance completely.",
+        "As the official release date approaches, political analysts are closely monitoring how the administration will implement these major reforms. Observers expect further details to be shared regarding the practical steps of this ten-year framework."
+      ],
+      "translation": [
+        "一位名為貝爾漢的政治領袖正準備揭曉一項旨在將控制權交回給普通公民的十年策略。這項即將推出的藍圖因其雄心勃勃的範疇而在全國引發了廣泛討論。",
+        "在近期的政治討論中，總理將這些提議的變革形容為我們這一代中對國家治理方式最具實質性的轉變。官方強調，這項策略旨在徹底重塑公共治理。",
+        "隨著官方發布日期的接近，政治分析家正密切關注行政部門將如何實施這些重大改革。觀察家預期將分享更多關於此十年框架實際步驟的細節。"
+      ],
+      "vocabulary": [
+        {
+          "term": "strategy",
+          "pos": "noun",
+          "collocations": "ten-year strategy; political strategy",
+          "meaning": "策略",
+          "synonyms": [
+            "plan; blueprint",
+            "approach; policy"
+          ],
+          "family": "strategic; strategically",
+          "sentence": "A political leader named Burnham is preparing to reveal a ten-year strategy designed to give control back to ordinary citizens."
+        },
+        {
+          "term": "citizens",
+          "pos": "noun",
+          "collocations": "ordinary citizens; local citizens",
+          "meaning": "公民",
+          "synonyms": [
+            "residents; inhabitants",
+            "people; individuals"
+          ],
+          "family": "citizenry",
+          "sentence": "A political leader named Burnham is preparing to reveal a ten-year strategy designed to give control back to ordinary citizens."
+        },
+        {
+          "term": "blueprint",
+          "pos": "noun",
+          "collocations": "upcoming blueprint; policy blueprint",
+          "meaning": "藍圖",
+          "synonyms": [
+            "plan; design",
+            "framework; outline"
+          ],
+          "family": "blueprint",
+          "sentence": "The upcoming blueprint has generated significant discussion across the country due to its ambitious scope."
+        },
+        {
+          "term": "discussion",
+          "pos": "noun",
+          "collocations": "significant discussion; public discussion",
+          "meaning": "討論",
+          "synonyms": [
+            "debate; conversation",
+            "talk; dialogue"
+          ],
+          "family": "discuss; discussable",
+          "sentence": "The upcoming blueprint has generated significant discussion across the country due to its ambitious scope."
+        },
+        {
+          "term": "minister",
+          "pos": "noun",
+          "collocations": "prime minister; cabinet minister",
+          "meaning": "大臣",
+          "synonyms": [
+            "premier; official",
+            "leader; administrator"
+          ],
+          "family": "ministry; ministerial",
+          "sentence": "During recent political discussions, the prime minister described the proposed changes as the most substantial transformation in how the nation is administered during our generation."
+        },
+        {
+          "term": "transformation",
+          "pos": "noun",
+          "collocations": "substantial transformation; major transformation",
+          "meaning": "轉變",
+          "synonyms": [
+            "change; conversion",
+            "alteration; shift"
+          ],
+          "family": "transform; transformative",
+          "sentence": "During recent political discussions, the prime minister described the proposed changes as the most substantial transformation in how the nation is administered during our generation."
+        },
+        {
+          "term": "nation",
+          "pos": "noun",
+          "collocations": "the nation; entire nation",
+          "meaning": "國家",
+          "synonyms": [
+            "country; state",
+            "land; commonwealth"
+          ],
+          "family": "national; nationally",
+          "sentence": "During recent political discussions, the prime minister described the proposed changes as the most substantial transformation in how the nation is administered during our generation."
+        },
+        {
+          "term": "officials",
+          "pos": "noun",
+          "collocations": "government officials; local officials",
+          "meaning": "官員",
+          "synonyms": [
+            "representatives; authorities",
+            "administrators; officers"
+          ],
+          "family": "official; officially",
+          "sentence": "Officials emphasize that this strategy aims to reshape public governance completely."
+        },
+        {
+          "term": "analysts",
+          "pos": "noun",
+          "collocations": "political analysts; market analysts",
+          "meaning": "分析師",
+          "synonyms": [
+            "experts; commentators",
+            "observers; specialists"
+          ],
+          "family": "analyze; analytical",
+          "sentence": "As the official release date approaches, political analysts are closely monitoring how the administration will implement these major reforms."
+        },
+        {
+          "term": "framework",
+          "pos": "noun",
+          "collocations": "ten-year framework; legal framework",
+          "meaning": "架構",
+          "synonyms": [
+            "structure; system",
+            "outline; blueprint"
+          ],
+          "family": "framework",
+          "sentence": "Observers expect further details to be shared regarding the practical steps of this ten-year framework."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "A political leader named Burnham is preparing to reveal a ten-year strategy designed to give control back ______ ordinary citizens.",
+          "options": [
+            "A) to",
+            "B) for",
+            "C) with",
+            "D) from"
+          ],
+          "answer": "A",
+          "locator": "give control back to",
+          "explanation": "片語 give sth back to sb 表示「把某物還給某人」，介系詞應使用 to。"
+        },
+        {
+          "prompt": "The upcoming blueprint has generated significant discussion across the country due ______ its ambitious scope.",
+          "options": [
+            "A) because",
+            "B) to",
+            "C) for",
+            "D) of"
+          ],
+          "answer": "B",
+          "locator": "due to its",
+          "explanation": "複合介系詞 due to 後面接名詞或名詞片語，意為「由於」，等同於 because of。"
+        },
+        {
+          "prompt": "As the official release date approaches, political analysts are closely monitoring how the administration ______ implement these major reforms.",
+          "options": [
+            "A) will",
+            "B) has",
+            "C) was",
+            "D) did"
+          ],
+          "answer": "A",
+          "locator": "how the administration will implement",
+          "explanation": "句意指未來將執行的動作，且主句為現在式 are monitoring，子句使用未來助動詞 will 表示即將執行的政策措施。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Public Policy Seminar",
+        "passage": "To all staff members, we are pleased to announce an upcoming seminar regarding public governance and administrative reforms. This session will provide an opportunity to discuss the latest ten-year strategy announced by national leaders. All employees are encouraged to register 【1】 the event through our online portal. Please ensure that you submit your registration 【2】 Friday afternoon. The seminar will cover how modern governments plan to implement major changes and return authority to local citizens. We believe this discussion will be extremely beneficial 【3】 everyone attending. Should you have any questions, feel free to contact the human resources department 【4】 further assistance.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "A) for",
+              "B) at",
+              "C) on",
+              "D) in"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"register 【1】 the event\"",
+            "explanation": "register for sth 是固定搭配，意為「報名參加某活動」。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "A) by",
+              "B) until",
+              "C) since",
+              "D) during"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"registration 【2】 Friday afternoon\"",
+            "explanation": "by 後接時間點，表示「在……之前（繳交或完成）」，符合語意。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "A) to",
+              "B) with",
+              "C) of",
+              "D) from"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"beneficial 【3】 everyone\"",
+            "explanation": "be beneficial to sb 是固定用法，意為「對某人有益」。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "A) for",
+              "B) to",
+              "C) with",
+              "D) by"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"department 【4】 further assistance\"",
+            "explanation": "for在此表示目的，意為「為了獲得進一步的協助」。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Questions 1-3 refer to the following news article text.",
+        "questions": [
+          {
+            "prompt": "What is the primary goal of the ten-year strategy?",
+            "options": [
+              "A) To give control back to ordinary citizens",
+              "B) To increase corporate tax rates",
+              "C) To build new public transport networks",
+              "D) To reduce government spending entirely"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"designed to give control back to ordinary citizens\"",
+            "explanation": "根據第一段所述，這項十年策略旨在將控制權交回給普通公民。"
+          },
+          {
+            "prompt": "How did the prime minister describe the proposed changes?",
+            "options": [
+              "A) As a minor administrative adjustment",
+              "B) As the most substantial transformation in our lifetime",
+              "C) As a temporary economic measure",
+              "D) As an unexpected political crisis"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"the most substantial transformation in how the nation is administered during our generation\"",
+            "explanation": "根據第二段，總理將這些變革形容為我們這一代中對國家治理方式最具實質性的轉變。"
+          },
+          {
+            "prompt": "What do observers and analysts expect next?",
+            "options": [
+              "A) An immediate election",
+              "B) The cancellation of the policy",
+              "C) Further details regarding practical steps",
+              "D) A complete resignation of officials"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"expect further details to be shared regarding the practical steps\"",
+            "explanation": "根據第三段，觀察家預期將會分享更多關於該框架實際步驟的細節。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "US States File Lawsuits Against Major AI Developers",
+      "summary": "美國多個州針對 OpenAI、Anthropic 與 Google 等科技巨頭提起訴訟，要求法院強制實施安全措施，並讓人工智慧公司對其模型造成的損害承擔法律責任。",
+      "english": [
+        "Several US states have launched legal action against major technology firms, including OpenAI, Anthropic, and Google. The lawsuits aim to stop what officials describe as ultrahazardous artificial intelligence practices. State leaders argue that urgent regulatory intervention is necessary to protect the public from potential digital risks.",
+        "The legal claims demand that a slew of safety measures be officially mandated across the technology sector. Under the proposed requirements, artificial intelligence developers would face strict oversight during the creation and deployment of their advanced software systems.",
+        "Furthermore, state authorities insist that these companies must be held liable for any harms their models cause. If approved by the court, the new rules would establish clear legal accountability and force developers to address safety risks before releasing new tools."
+      ],
+      "translation": [
+        "美國多個州已對包括 OpenAI、Anthropic 和 Google 在內的主要科技公司採取法律行動。這些訴訟旨在停止官員所描述的極度危險的人工智慧行為。州政府領導人認為，為了保護公眾免受潛在的數位風險，緊急的監管干預是必要的。",
+        "這些法律訴求要求在整個科技領域正式強制實施一系列安全措施。在擬議的要求下，人工智慧開發商在開發和部署其先進軟體系統時將面臨嚴格的監督。",
+        "此外，州政府當局堅持這些公司必須對其模型造成的任何損害承擔責任。如果獲得法院批准，新規定將建立明確的法律責任，並迫使開發商在發布新工具之前解決安全風險。"
+      ],
+      "vocabulary": [
+        {
+          "term": "legal action",
+          "pos": "phrase",
+          "collocations": "launch legal action; take legal action",
+          "meaning": "法律行動",
+          "synonyms": [
+            "lawsuit; litigation",
+            "legal proceeding; court case"
+          ],
+          "family": "legal; legally; legality",
+          "sentence": "Several US states have launched legal action against major technology firms, including OpenAI, Anthropic, and Google."
+        },
+        {
+          "term": "ultrahazardous",
+          "pos": "adj.",
+          "collocations": "ultrahazardous activity; ultrahazardous materials",
+          "meaning": "極度危險的",
+          "synonyms": [
+            "extremely dangerous; highly hazardous",
+            "severely risky; perilous"
+          ],
+          "family": "hazard; hazardous; hazardously",
+          "sentence": "The lawsuits aim to stop what officials describe as ultrahazardous artificial intelligence practices."
+        },
+        {
+          "term": "regulatory",
+          "pos": "adj.",
+          "collocations": "regulatory intervention; regulatory framework",
+          "meaning": "監管的；管理的",
+          "synonyms": [
+            "supervisory; administrative",
+            "statutory; managerial"
+          ],
+          "family": "regulate; regulation; regulator",
+          "sentence": "State leaders argue that urgent regulatory intervention is necessary to protect the public from potential digital risks."
+        },
+        {
+          "term": "intervention",
+          "pos": "n.",
+          "collocations": "government intervention; immediate intervention",
+          "meaning": "干預；介入",
+          "synonyms": [
+            "involvement; interference",
+            "intercession; mediation"
+          ],
+          "family": "intervene; interventional; intervenor",
+          "sentence": "State leaders argue that urgent regulatory intervention is necessary to protect the public from potential digital risks."
+        },
+        {
+          "term": "mandated",
+          "pos": "adj.",
+          "collocations": "officially mandated; state-mandated",
+          "meaning": "強制執行的；委託的",
+          "synonyms": [
+            "required; obligatory",
+            "compulsory; decreed"
+          ],
+          "family": "mandate; mandatory; mandatorily",
+          "sentence": "The legal claims demand that a slew of safety measures be officially mandated across the technology sector."
+        },
+        {
+          "term": "oversight",
+          "pos": "n.",
+          "collocations": "strict oversight; regulatory oversight",
+          "meaning": "監督；監管",
+          "synonyms": [
+            "supervision; surveillance",
+            "management; control"
+          ],
+          "family": "oversee; overseer",
+          "sentence": "Under the proposed requirements, artificial intelligence developers would face strict oversight during the creation and deployment of their advanced software systems."
+        },
+        {
+          "term": "deployment",
+          "pos": "n.",
+          "collocations": "system deployment; rapid deployment",
+          "meaning": "部署；配置",
+          "synonyms": [
+            "implementation; application",
+            "rollout; utilization"
+          ],
+          "family": "deploy; deployable; deployer",
+          "sentence": "Under the proposed requirements, artificial intelligence developers would face strict oversight during the creation and deployment of their advanced software systems."
+        },
+        {
+          "term": "authorities",
+          "pos": "n.",
+          "collocations": "state authorities; local authorities",
+          "meaning": "當局；官方",
+          "synonyms": [
+            "officials; governing bodies",
+            "administrators; rulers"
+          ],
+          "family": "authorize; authorization; authoritative",
+          "sentence": "Furthermore, state authorities insist that these companies must be held liable for any harms their models cause."
+        },
+        {
+          "term": "liable",
+          "pos": "adj.",
+          "collocations": "held liable; legally liable",
+          "meaning": "負有法律責任的",
+          "synonyms": [
+            "responsible; accountable",
+            "answerable; obligated"
+          ],
+          "family": "liability",
+          "sentence": "Furthermore, state authorities insist that these companies must be held liable for any harms their models cause."
+        },
+        {
+          "term": "accountability",
+          "pos": "n.",
+          "collocations": "legal accountability; public accountability",
+          "meaning": "問責制；法律責任",
+          "synonyms": [
+            "responsibility; liability",
+            "answerability; obligation"
+          ],
+          "family": "accountable; account",
+          "sentence": "If approved by the court, the new rules would establish clear legal accountability and force developers to address safety risks before releasing new tools."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The legal team demanded that safety rules _______ mandated across all development teams.",
+          "options": [
+            "be",
+            "were",
+            "are",
+            "being"
+          ],
+          "answer": "A",
+          "locator": "Subjunctive mood requirement following the demand verb 'demanded'",
+          "explanation": "動詞 demanded（要求）後方的 that 子句需使用虛擬語氣原型動詞，因此正確答案為 (A) be。"
+        },
+        {
+          "prompt": "Technology companies must ensure their software systems remain safe before _______ them to the public.",
+          "options": [
+            "releasing",
+            "released",
+            "release",
+            "releases"
+          ],
+          "answer": "A",
+          "locator": "Preposition 'before' requiring a gerund or noun complement",
+          "explanation": "介系詞 before 後方接動詞時，需使用動名詞（V-ing）形式，因此正確答案為 (A) releasing。"
+        },
+        {
+          "prompt": "If state authorities _______ the proposed framework next month, developer oversight will become much stricter.",
+          "options": [
+            "approve",
+            "approved",
+            "will approve",
+            "approving"
+          ],
+          "answer": "A",
+          "locator": "First conditional real possibility structure with 'if' clause",
+          "explanation": "在表示未來可能發生的條件句（If 子句）中，需使用現在簡單式代替未來式，因此正確答案為 (A) approve。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Compliance Memorandum",
+        "passage": "To: All Software Engineers\nFrom: Quality Assurance Directorate\nDate: December 17, 2026\nSubject: Updates on Regulatory Compliance Standards\n\nIn light of recent legal cases brought by state officials against tech firms, our corporation is updating its safety protocols. We must ensure that our software models comply with state-mandated guidelines before market distribution. 【1】\n\nMoving forward, all development teams are required to undergo strict safety audits. Supervisors will oversee the creation and 【2】 of new computational algorithms. Any failure to meet safety thresholds could result in severe legal and financial penalties for our company. 【3】\n\nAdditionally, management is creating a dedicated task force to monitor system risks. We want to establish full legal 【4】 across every phase of product testing. Thank you for your immediate attention to these critical security measures.",
+        "questions": [
+          {
+            "prompt": "Choose the best option to fill in blank 【1】.",
+            "options": [
+              "Our primary objective is to eliminate all operational hazards.",
+              "We will reduce our overall marketing budget for the next year.",
+              "The company plans to hire additional administrative staff next week.",
+              "These legacy applications will be retired from service soon."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"comply with state-mandated guidelines before market distribution.\"",
+            "explanation": "前文提及軟體模型在發布前須符合州政府規定的安全指引，(A) 選項「我們的首要目標是消除所有操作隱患」符合語境。"
+          },
+          {
+            "prompt": "Choose the best option to fill in blank 【2】.",
+            "options": [
+              "deploying",
+              "deployed",
+              "deployment",
+              "deployable"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"oversee the creation and 【2】 of new computational algorithms.\"",
+            "explanation": "與名詞 creation（創建）由和諧對等的連詞 and 連接，此處需要名詞，因此 (C) deployment（部署）為正確答案。"
+          },
+          {
+            "prompt": "Choose the best option to fill in blank 【3】.",
+            "options": [
+              "Therefore, compliance with these procedures is completely mandatory.",
+              "However, most staff members prefer working from home on Fridays.",
+              "For example, office supplies must be ordered three weeks in advance.",
+              "Instead, employees should submit their holiday requests immediately."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"failure to meet safety thresholds could result in severe legal and financial penalties\"",
+            "explanation": "前句提到未達安全標準會面臨嚴重的法律與財務懲罰，因此 (A)「因此，遵守這些程序是完全強制性的」承接合理。"
+          },
+          {
+            "prompt": "Choose the best option to fill in blank 【4】.",
+            "options": [
+              "accountability",
+              "accountable",
+              "accounted",
+              "accounting"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"establish full legal 【4】 across every phase\"",
+            "explanation": "形容詞 legal 後方需要名詞作為受詞，表示「法律責任」，因此正確答案為 (A) accountability。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article provided above about recent legal actions against major technology companies and answer the following three questions.",
+        "questions": [
+          {
+            "prompt": "Why have US states taken legal action against major technology companies?",
+            "options": [
+              "To force firms to pay higher annual tax rates.",
+              "To stop practices described as ultrahazardous AI.",
+              "To prevent software engineers from switching employers.",
+              "To delay the release of standard workplace software."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The lawsuits aim to stop what officials describe as ultrahazardous artificial intelligence practices.\"",
+            "explanation": "根據第一段，州政府提起訴訟旨在阻止官員所描述的「極度危險的人工智慧行為」，故答案為 (B)。"
+          },
+          {
+            "prompt": "What is one key requirement demanded by state legal claims?",
+            "options": [
+              "Mandated safety measures across the technology sector.",
+              "An immediate reduction in artificial intelligence research budgets.",
+              "The complete shutdown of state regulatory authorities.",
+              "Free public distribution of proprietary technology software."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"The legal claims demand that a slew of safety measures be officially mandated across the technology sector.\"",
+            "explanation": "根據第二段，法律訴求要求在科技領域強制實施一系列安全措施，故答案為 (A)。"
+          },
+          {
+            "prompt": "According to the article, what would happen if the court approves the proposed rules?",
+            "options": [
+              "Tech firms would no longer need to conduct software testing.",
+              "Clear legal accountability would be established for AI harms.",
+              "State leaders would lose the authority to regulate businesses.",
+              "Developers would be banned from creating new software tools."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"If approved by the court, the new rules would establish clear legal accountability and force developers to address safety risks\"",
+            "explanation": "根據第三段，若獲得法院批准，新規則將建立明確的法律責任（legal accountability），使公司需對模型造成的損害負責，故答案為 (B)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-16": {
     "finance": {
       "title": "UK Inflation Holds Steady at 3.6 Percent",
