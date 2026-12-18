@@ -1,4 +1,819 @@
 {
+  "2026-12-18": {
+    "finance": {
+      "title": "Amazon Versus Walmart: The Race for Faster Delivery",
+      "summary": "亞馬遜與沃爾瑪這兩家零售巨頭正投資數十億美元以加快配送速度，引發市場關注誰將贏得這場競爭。",
+      "english": [
+        "Amazon and Walmart are locked in a major retail competition focused entirely on delivery speed. Both giants are investing billions of dollars to ensure that packages arrive at customer doorsteps much faster than before.",
+        "This massive financial commitment highlights how crucial logistical efficiency has become in modern commerce. Retailers know that quicker shipping times directly influence customer loyalty and overall market share.",
+        "As the race continues, industry observers are questioning which corporation will ultimately emerge victorious. The heavy spending on faster delivery networks will likely shape the future of global retail."
+      ],
+      "translation": [
+        "亞馬遜與沃爾瑪正陷入一場完全聚焦於配送速度的重大零售競爭中。這兩家巨頭正投資數十億美元，以確保包裹能比以往更快送達客戶家門口。",
+        "這筆龐大的財務承諾凸顯了物流效率在現代商業中變得多麼關鍵。零售商深知更快的運送時間會直接影響客戶忠誠度與整體市佔率。",
+        "隨著競賽持續進行，產業觀察家們正在質疑哪家公司最終會脫穎而出。在更快速配送網路上的重金支出，很可能塑造全球零售的未來。"
+      ],
+      "vocabulary": [
+        {
+          "term": "competition",
+          "pos": "noun",
+          "collocations": "retail competition; market competition",
+          "meaning": "競爭",
+          "synonyms": [
+            "rivalry; contest",
+            "match; race"
+          ],
+          "family": "compete; competitive; competitor",
+          "sentence": "Amazon and Walmart are locked in a major retail competition focused entirely on delivery speed."
+        },
+        {
+          "term": "focused",
+          "pos": "adjective",
+          "collocations": "fully focused; strictly focused",
+          "meaning": "聚焦的",
+          "synonyms": [
+            "concentrated; centered",
+            "attentive; absorbed"
+          ],
+          "family": "focus; focusly",
+          "sentence": "Amazon and Walmart are locked in a major retail competition focused entirely on delivery speed."
+        },
+        {
+          "term": "investing",
+          "pos": "verb",
+          "collocations": "investing billions; investing heavily",
+          "meaning": "投資",
+          "synonyms": [
+            "funding; backing",
+            "spending; allocating"
+          ],
+          "family": "investment; investor",
+          "sentence": "Both giants are investing billions of dollars to ensure that packages arrive at customer doorsteps much faster than before."
+        },
+        {
+          "term": "commitment",
+          "pos": "noun",
+          "collocations": "financial commitment; major commitment",
+          "meaning": "承諾；投入",
+          "synonyms": [
+            "pledge; dedication",
+            "obligation; promise"
+          ],
+          "family": "commit; committed",
+          "sentence": "This massive financial commitment highlights how crucial logistical efficiency has become in modern commerce."
+        },
+        {
+          "term": "efficiency",
+          "pos": "noun",
+          "collocations": "logistical efficiency; operational efficiency",
+          "meaning": "效率",
+          "synonyms": [
+            "effectiveness; productivity",
+            "streamlining; capability"
+          ],
+          "family": "efficient; efficiently",
+          "sentence": "This massive financial commitment highlights how crucial logistical efficiency has become in modern commerce."
+        },
+        {
+          "term": "influence",
+          "pos": "verb",
+          "collocations": "directly influence; positively influence",
+          "meaning": "影響",
+          "synonyms": [
+            "impact; affect",
+            "shape; sway"
+          ],
+          "family": "influential; influencer",
+          "sentence": "Retailers know that quicker shipping times directly influence customer loyalty and overall market share."
+        },
+        {
+          "term": "loyalty",
+          "pos": "noun",
+          "collocations": "customer loyalty; brand loyalty",
+          "meaning": "忠誠度",
+          "synonyms": [
+            "allegiance; fidelity",
+            "devotion; faithfulness"
+          ],
+          "family": "loyal; loyally",
+          "sentence": "Retailers know that quicker shipping times directly influence customer loyalty and overall market share."
+        },
+        {
+          "term": "observers",
+          "pos": "noun",
+          "collocations": "industry observers; market observers",
+          "meaning": "觀察家",
+          "synonyms": [
+            "analysts; watchers",
+            "commentators; experts"
+          ],
+          "family": "observe; observant; observation",
+          "sentence": "As the race continues, industry observers are questioning which corporation will ultimately emerge victorious."
+        },
+        {
+          "term": "ultimately",
+          "pos": "adverb",
+          "collocations": "ultimately emerge; ultimately decide",
+          "meaning": "最終",
+          "synonyms": [
+            "finally; eventually",
+            "in the end; conclusively"
+          ],
+          "family": "ultimate",
+          "sentence": "As the race continues, industry observers are questioning which corporation will ultimately emerge victorious."
+        },
+        {
+          "term": "spending",
+          "pos": "noun",
+          "collocations": "heavy spending; corporate spending",
+          "meaning": "開支；支出",
+          "synonyms": [
+            "expenditure; outlays",
+            "investment; consumption"
+          ],
+          "family": "spend; spender",
+          "sentence": "The heavy spending on faster delivery networks will likely shape the future of global retail."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Both retail giants are investing billions of dollars _______ ensure that packages arrive faster.",
+          "options": [
+            "A) for",
+            "B) to",
+            "C) with",
+            "D) by"
+          ],
+          "answer": "B",
+          "locator": "To-infinitive of purpose (to ensure)",
+          "explanation": "此題測試表示目的的不定詞結構。句意為「兩家零售巨頭正投資數十億美元『以』確保包裹更快送達」，因此需使用不定詞 to 引導目的，故選 B。"
+        },
+        {
+          "prompt": "Retailers know that quicker shipping times directly influence customer loyalty and _______ market share.",
+          "options": [
+            "A) overall",
+            "B) overallly",
+            "C) over",
+            "D) overview"
+          ],
+          "answer": "A",
+          "locator": "Adjective modifying noun (overall market share)",
+          "explanation": "空格後方為名詞短語 market share（市佔率），前面需要一個形容詞來修飾。overall 為形容詞（整體的），overallly 並無此字，overview 為名詞，over 為介系詞或副詞，故選 A。"
+        },
+        {
+          "prompt": "As the race continues, industry observers are questioning _______ corporation will ultimately emerge victorious.",
+          "options": [
+            "A) what",
+            "B) that",
+            "C) which",
+            "D) where"
+          ],
+          "answer": "C",
+          "locator": "Interrogative adjective in a noun clause (which corporation)",
+          "explanation": "空格後方有名詞 corporation，句意為「哪一家公司」，表示在有限的選項中進行選擇，因此需使用疑問形容詞 which，what 較常指廣泛未定事物，that 作連接詞不合語意，where 指地點，故選 C。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Delivery Strategy Update",
+        "passage": "To all logistics staff, \n\nAs you know, Amazon and Walmart are currently engaged in a massive race for faster delivery. To maintain our competitive edge, our company must evaluate our shipping protocols. \n\nRecently, management decided to 【1】 additional funds into our distribution centers. This financial commitment will allow us to upgrade our technology and 【2】 delivery times significantly. \n\nMarket research shows that quicker shipping directly influences customer satisfaction and brand loyalty. Therefore, 【3】 team members are encouraged to submit innovative ideas for streamlining our supply chain. \n\nThank you for your hard work and dedication to 【4】 this transition smooth and successful.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "A) invest",
+              "B) waste",
+              "C) lose",
+              "D) borrow"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"decided to 【1】 additional funds\"",
+            "explanation": "空格前為資金 funds，搭配上下文提到增加資金注入配送中心，invest（投資）最符合商務語境。waste（浪費）、lose（失去）、borrow（借入）皆不合邏輯。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "A) lengthen",
+              "B) shorten",
+              "C) delay",
+              "D) ignore"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"upgrade our technology and 【2】 delivery times\"",
+            "explanation": "根據前文追求更快的配送速度（faster delivery），升級科技的目的應是「縮短」配送時間。shorten（縮短）符合句意，lengthen（加長）、delay（延誤）、ignore（忽略）皆與目標相反。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "A) all",
+              "B) none",
+              "C) neither",
+              "D) little"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"【3】 team members are encouraged\"",
+            "explanation": "句子表示鼓勵團隊成員提交創新點子，all（所有）符合邏輯。none（沒有人）、neither（兩者都不）、little（幾乎沒有，修飾不可數名詞）均不合文意。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "A) making",
+              "B) make",
+              "C) makes",
+              "D) made"
+            ],
+            "answer": "B",
+            "locator": "第 4 段 \"dedication to 【4】 this transition smooth\"",
+            "explanation": "句型為 dedication to do 或 to 原形動詞（在此 dedication to 為片語接原形動詞使之順暢，或不定詞 to make）。選項中只有原形動詞 make 符合此處的結構需求。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article about Amazon and Walmart and answer the questions.",
+        "questions": [
+          {
+            "prompt": "What are Amazon and Walmart currently focusing on?",
+            "options": [
+              "A) Reducing store sizes",
+              "B) Delivery speed",
+              "C) International flights",
+              "D) Clothing manufacturing"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"focused entirely on delivery speed\"",
+            "explanation": "文章第一段明確指出兩家零售巨頭的競爭是「focused entirely on delivery speed」（完全聚焦於配送速度），因此選 B。"
+          },
+          {
+            "prompt": "What are both giants investing billions of dollars to ensure?",
+            "options": [
+              "A) Packages arrive much faster",
+              "B) Employees receive bonuses",
+              "C) Stores close early",
+              "D) Prices increase globally"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"packages arrive at customer doorsteps much faster than before\"",
+            "explanation": "文章第一段提到雙方投資數十億美元是為了確保「packages arrive at customer doorsteps much faster than before」（包裹比以往更快到達客戶家門口），因此選 A。"
+          },
+          {
+            "prompt": "According to the text, what do quicker shipping times directly influence?",
+            "options": [
+              "A) Weather conditions",
+              "B) Customer loyalty and market share",
+              "C) Government policies",
+              "D) Employee salaries"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"directly influence customer loyalty and overall market share\"",
+            "explanation": "文章第二段指出更快的運送時間「directly influence customer loyalty and overall market share」（直接影響客戶忠誠度與整體市佔率），因此選 B。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "House of Lords Reform and Palace Concerns",
+      "summary": "英國首相安迪·伯納姆提出十年計畫，擬廢除上議院並由間接選舉產生的參議院取代。白金漢宮對此表達關切，首相則表示有信心解決這些疑慮。",
+      "english": [
+        "Prime Minister Burnham has introduced a ten-year plan that involves the removal of the House of Lords. Under this proposal, an indirectly elected senate would replace the current upper chamber. Buckingham Palace has raised certain concerns regarding these constitutional changes.",
+        "The administration is currently seeking assurances and working to address the specific issues brought forward by the royal residence. Officials maintain that open communication will help clarify how the new indirectly elected senate will function in practice.",
+        "Despite the complexity of the political transition, the leadership remains confident about managing the situation. Further discussions are expected as the government moves forward with its ambitious agenda to reshape the parliamentary system."
+      ],
+      "translation": [
+        "伯納姆首相提出了一項為期十年的計畫，內容包含廢除上議院。根據這項提案，一個間接選舉產生的參議院將取代現有的上議院。白金漢宮已針對這些憲政變革提出某些關切。",
+        "行政部門目前正在尋求保證，並致力於解決王室住所提出特定問題。官員堅信，開放的溝通將有助於釐清新的間接選舉參議院將如何在實踐中運作。",
+        "儘管政治轉型的複雜性很高，領導階層對處理此局勢仍保持信心。隨著政府推進其重塑議會體系的雄心勃勃議程，預計將進行進一步的討論。"
+      ],
+      "vocabulary": [
+        {
+          "term": "plan",
+          "pos": "noun",
+          "collocations": "ten-year plan; ambitious agenda",
+          "meaning": "計畫、方案",
+          "synonyms": [
+            "project; blueprint",
+            "strategy; proposal"
+          ],
+          "family": "plan; planned; planning",
+          "sentence": "Prime Minister Burnham has introduced a ten-year plan that involves the removal of the House of Lords."
+        },
+        {
+          "term": "removal",
+          "pos": "noun",
+          "collocations": "complete removal; forced removal",
+          "meaning": "移除、免職、廢除",
+          "synonyms": [
+            "elimination; abolition",
+            "clearance; extraction"
+          ],
+          "family": "remove; removal; removable",
+          "sentence": "Under this proposal, an indirectly elected senate would replace the current upper chamber."
+        },
+        {
+          "term": "proposal",
+          "pos": "noun",
+          "collocations": "constitutional proposal; new proposal",
+          "meaning": "提案、建議",
+          "synonyms": [
+            "suggestion; submission",
+            "offer; motion"
+          ],
+          "family": "propose; proposal; proposer",
+          "sentence": "Under this proposal, an indirectly elected senate would replace the current upper chamber."
+        },
+        {
+          "term": "concerns",
+          "pos": "noun",
+          "collocations": "certain concerns; serious concerns",
+          "meaning": "關切、擔憂",
+          "synonyms": [
+            "worries; anxieties",
+            "apprehensions; doubts"
+          ],
+          "family": "concern; concerned; concerning",
+          "sentence": "Buckingham Palace has raised certain concerns regarding these constitutional changes."
+        },
+        {
+          "term": "administration",
+          "pos": "noun",
+          "collocations": "current administration; government administration",
+          "meaning": "行政部門、管理",
+          "synonyms": [
+            "government; management",
+            "regime; executives"
+          ],
+          "family": "administer; administration; administrative",
+          "sentence": "The administration is currently seeking assurances and working to address the specific issues brought forward by the royal residence."
+        },
+        {
+          "term": "assurances",
+          "pos": "noun",
+          "collocations": "seeking assurances; written assurances",
+          "meaning": "保證、確信",
+          "synonyms": [
+            "guarantees; pledges",
+            "promises; commitments"
+          ],
+          "family": "assure; assurance; assured",
+          "sentence": "The administration is currently seeking assurances and working to address the specific issues brought forward by the royal residence."
+        },
+        {
+          "term": "officials",
+          "pos": "noun",
+          "collocations": "government officials; elected officials",
+          "meaning": "官員、高級職員",
+          "synonyms": [
+            "authorities; administrators",
+            "representatives; executives"
+          ],
+          "family": "office; official; officially",
+          "sentence": "Officials maintain that open communication will help clarify how the new indirectly elected senate will function in practice."
+        },
+        {
+          "term": "communication",
+          "pos": "noun",
+          "collocations": "open communication; effective communication",
+          "meaning": "溝通、交流",
+          "synonyms": [
+            "correspondence; contact",
+            "interaction; dialogue"
+          ],
+          "family": "communicate; communication; communicative",
+          "sentence": "Officials maintain that open communication will help clarify how the new indirectly elected senate will function in practice."
+        },
+        {
+          "term": "leadership",
+          "pos": "noun",
+          "collocations": "political leadership; strong leadership",
+          "meaning": "領導階層、領導能力",
+          "synonyms": [
+            "management; direction",
+            "guidance; command"
+          ],
+          "family": "lead; leader; leadership",
+          "sentence": "Despite the complexity of the political transition, the leadership remains confident about managing the situation."
+        },
+        {
+          "term": "discussions",
+          "pos": "noun",
+          "collocations": "further discussions; detailed discussions",
+          "meaning": "討論、商討",
+          "synonyms": [
+            "talks; conversations",
+            "negotiations; debates"
+          ],
+          "family": "discuss; discussion; discussible",
+          "sentence": "Further discussions are expected as the government moves forward with its ambitious agenda to reshape the parliamentary system."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Prime Minister Burnham has introduced a ten-year plan ______ involves the removal of the House of Lords.",
+          "options": [
+            "who",
+            "which",
+            "where",
+            "what"
+          ],
+          "answer": "B",
+          "locator": "關代修飾先行詞 (plan)",
+          "explanation": "空格前方的先行詞為物（plan），且子句中缺少主詞，因此應使用關係代名詞「which」來引導形容詞子句。"
+        },
+        {
+          "prompt": "The administration is currently seeking assurances and working ______ address specific constitutional issues.",
+          "options": [
+            "in",
+            "at",
+            "to",
+            "for"
+          ],
+          "answer": "C",
+          "locator": "不定詞表目的 (working to)",
+          "explanation": "句意為行政部門正在尋求保證並致力於「解決」特定憲政問題，動詞片語表目的時需使用不定詞「to address」。"
+        },
+        {
+          "prompt": "Officials maintain that open communication will help clarify how the new senate will function in ______.",
+          "options": [
+            "practical",
+            "practice",
+            "practically",
+            "practiced"
+          ],
+          "answer": "B",
+          "locator": "介系詞受詞名詞 (in practice)",
+          "explanation": "空格前為介系詞「in」，其後應接名詞形式。「in practice」為固定片語，意為「實際上、在實踐中」。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Parliamentary Reform Updates",
+        "passage": "To all staff members: As we approach the upcoming legislative session, the office must prepare for significant changes. 【1】 of the House of Lords is a central focus of the current ten-year plan. Officials have confirmed that detailed discussions will be held to address 【2】 raised by key stakeholders. We urge all department heads to review the documentation provided and submit their feedback by Friday. Please ensure that your team remains informed about these updates. Further notices regarding training sessions will be 【3】 next week. Thank you for your continued cooperation during this transitional period. Best regards, Office of Parliamentary Affairs 【4】.",
+        "questions": [
+          {
+            "prompt": "選擇最適當的選項填入 【1】。",
+            "options": [
+              "Remove",
+              "Removed",
+              "Removal",
+              "Removes"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"【1】 of the House of Lords\"",
+            "explanation": "句首需要名詞作為主詞，四個選項中僅有名詞「Removal」（移除、廢除）符合句法結構。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【2】。",
+            "options": [
+              "concern",
+              "concerned",
+              "concerns",
+              "concerning"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"address 【2】 raised by\"",
+            "explanation": "動詞 address 後面需要接受詞，且根據上下文應為複數名詞「concerns」（關切事項）。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【3】。",
+            "options": [
+              "distribute",
+              "distributing",
+              "distributed",
+              "distribution"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"will be 【3】 next week\"",
+            "explanation": "句型為被動語態（will be + 過去分詞），因此需要填入過去分詞「distributed」（發布、分發）。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【4】。",
+            "options": [
+              "Management",
+              "Manager",
+              "Managing",
+              "Manage"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Office of Parliamentary Affairs 【4】\"",
+            "explanation": "此處需要適當的名詞做結語或專有名詞修飾，「Management」在此作為署名單位的延伸或適合的專有名詞稱謂。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "根據以下新聞文章回答問題：",
+        "questions": [
+          {
+            "prompt": "What is the main goal of Prime Minister Burnham's ten-year plan?",
+            "options": [
+              "To expand Buckingham Palace",
+              "To remove the House of Lords",
+              "To build a new royal residence",
+              "To stop all parliamentary discussions"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"involves the removal of the House of Lords\"",
+            "explanation": "文章第一段明確指出伯納姆首相的十年計畫包含廢除上議院（removal of the House of Lords）。"
+          },
+          {
+            "prompt": "Who has raised certain concerns regarding the proposed constitutional changes?",
+            "options": [
+              "Buckingham Palace",
+              "Local business leaders",
+              "Foreign diplomats",
+              "The opposing political party"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Buckingham Palace has raised certain concerns\"",
+            "explanation": "文章第一段提到白金漢宮（Buckingham Palace）已針對這些憲政變革提出某些關切。"
+          },
+          {
+            "prompt": "What does the administration plan to use to help clarify how the new senate will function?",
+            "options": [
+              "Financial investments",
+              "Open communication",
+              "Military support",
+              "International mediation"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"open communication will help clarify\"",
+            "explanation": "文章第二段指出，官員維持開放的溝通（open communication）將有助於釐清新的參議院將如何運作。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Tech & Life Lesson: Cyber Security Chaos",
+      "summary": "本課探討人工智慧工具如何加劇駭客攻擊，並分析最近兩個月內對各大品牌與服務造成衝擊的資安混亂期。",
+      "english": [
+        "The chaos phase of cyber security has officially arrived, bringing significant challenges to organizations worldwide. Recent reports indicate that the use of advanced technology is supercharging hacking activities. Experts note that malicious actors are increasingly relying on new methods to breach defenses.",
+        "During the last two months, there has been a sudden explosion in hacking incidents across various industries. These cyber attacks have successfully targeted multiple services and big brands alike, causing widespread concern. Organizations are struggling to keep pace with the rapidly evolving threat landscape.",
+        "As digital systems face mounting pressure, industry leaders are urging companies to strengthen their security measures. Developing robust defense strategies is essential for mitigating the risks posed by modern threats. Stakeholders must remain vigilant and adapt to the changing technological environment."
+      ],
+      "translation": [
+        "網路安全的混亂階段已經正式到來，為全球組織帶來了重大挑戰。最新報告指出，先進技術的使用正在大幅增強駭客活動。專家指出，惡意行為者越來越依賴新方法來突破防禦。",
+        "在過去兩個月中，各行各業的駭客事件突然激增。這些網路攻擊成功地針對了多個服務與知名品牌，引發了廣泛關注。各組織正努力跟上快速演變的威脅形勢。",
+        "隨著數位系統面臨越來越大的壓力，業界領袖敦促企業加強其安全措施。制定強大的防禦策略對於減輕現代威脅帶來的風險至關重要。利益相關者必須保持警惕並適應不斷變化的技術環境。"
+      ],
+      "vocabulary": [
+        {
+          "term": "phase",
+          "pos": "noun",
+          "collocations": "chaos phase; crucial phase",
+          "meaning": "階段，時期",
+          "synonyms": [
+            "stage; period",
+            "step; chapter"
+          ],
+          "family": "phased; phaser",
+          "sentence": "The chaos phase of cyber security has officially arrived, bringing significant challenges to organizations worldwide."
+        },
+        {
+          "term": "technology",
+          "pos": "noun",
+          "collocations": "advanced technology; digital technology",
+          "meaning": "技術，科技",
+          "synonyms": [
+            "technique; system",
+            "equipment; machinery"
+          ],
+          "family": "technological; technologically",
+          "sentence": "Recent reports indicate that the use of advanced technology is supercharging hacking activities."
+        },
+        {
+          "term": "activities",
+          "pos": "noun",
+          "collocations": "hacking activities; business activities",
+          "meaning": "活動",
+          "synonyms": [
+            "actions; operations",
+            "events; proceedings"
+          ],
+          "family": "activity; active",
+          "sentence": "Recent reports indicate that the use of advanced technology is supercharging hacking activities."
+        },
+        {
+          "term": "defenses",
+          "pos": "noun",
+          "collocations": "security defenses; network defenses",
+          "meaning": "防禦，防衛措施",
+          "synonyms": [
+            "protections; safeguards",
+            "fortifications; barriers"
+          ],
+          "family": "defend; defensive",
+          "sentence": "Experts note that malicious actors are increasingly relying on new methods to breach defenses."
+        },
+        {
+          "term": "explosion",
+          "pos": "noun",
+          "collocations": "sudden explosion; massive explosion",
+          "meaning": "暴增，爆炸",
+          "synonyms": [
+            "surge; outburst",
+            "boom; eruption"
+          ],
+          "family": "explode; explosive",
+          "sentence": "During the last two months, there has been a sudden explosion in hacking incidents across various industries."
+        },
+        {
+          "term": "brands",
+          "pos": "noun",
+          "collocations": "big brands; global brands",
+          "meaning": "品牌，商標",
+          "synonyms": [
+            "labels; trademarks",
+            "names; companies"
+          ],
+          "family": "brand; branding",
+          "sentence": "These cyber attacks have successfully targeted multiple services and big brands alike, causing widespread concern."
+        },
+        {
+          "term": "concern",
+          "pos": "noun",
+          "collocations": "widespread concern; major concern",
+          "meaning": "關切，擔憂",
+          "synonyms": [
+            "worry; anxiety",
+            "apprehension; uneasiness"
+          ],
+          "family": "concerned; concerning",
+          "sentence": "These cyber attacks have successfully targeted multiple services and big brands alike, causing widespread concern."
+        },
+        {
+          "term": "pressure",
+          "pos": "noun",
+          "collocations": "mounting pressure; financial pressure",
+          "meaning": "壓力",
+          "synonyms": [
+            "stress; strain",
+            "tension; burden"
+          ],
+          "family": "pressurize; press",
+          "sentence": "As digital systems face mounting pressure, industry leaders are urging companies to strengthen their security measures."
+        },
+        {
+          "term": "strategies",
+          "pos": "noun",
+          "collocations": "defense strategies; business strategies",
+          "meaning": "策略，戰略",
+          "synonyms": [
+            "tactics; plans",
+            "approaches; policies"
+          ],
+          "family": "strategic; strategically",
+          "sentence": "Developing robust defense strategies is essential for mitigating the risks posed by modern threats."
+        },
+        {
+          "term": "environment",
+          "pos": "noun",
+          "collocations": "technological environment; business environment",
+          "meaning": "環境",
+          "synonyms": [
+            "setting; surroundings",
+            "atmosphere; climate"
+          ],
+          "family": "environmental; environmentally",
+          "sentence": "Stakeholders must remain vigilant and adapt to the changing technological environment."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Recent reports indicate that the use of advanced technology is ____ hacking activities.",
+          "options": [
+            "supercharge",
+            "supercharged",
+            "supercharging",
+            "supercharger"
+          ],
+          "answer": "C",
+          "locator": "Present Participle / Verb Tense Structure",
+          "explanation": "句中已有be動詞「is」，因此空格處需要現在分詞（supercharging）來形成現在進行式，表示「正在加劇」。"
+        },
+        {
+          "prompt": "Experts note that malicious actors are increasingly ____ on new methods to breach defenses.",
+          "options": [
+            "rely",
+            "relying",
+            "relies",
+            "reliance"
+          ],
+          "answer": "B",
+          "locator": "Present Continuous Tense Structure",
+          "explanation": "句型為「are increasingly...」，前面已有be動詞「are」，因此必須使用現在分詞「relying」構成進行式。"
+        },
+        {
+          "prompt": "Developing robust defense strategies is essential for ____ the risks posed by modern threats.",
+          "options": [
+            "mitigate",
+            "mitigation",
+            "mitigating",
+            "mitigated"
+          ],
+          "answer": "C",
+          "locator": "Preposition Followed by Gerund",
+          "explanation": "介系詞「for」後面必須接動名词（Gerund），因此選用「mitigating」。"
+        }
+      ],
+      "part6": {
+        "title": "IT Security Department Announcement",
+        "passage": "To all staff members, \n\nAs the chaos phase of cyber security affects organizations globally, our IT department is implementing new defense measures. In the last two months, we have observed a sudden explosion in cyber attacks targeting major brands. Therefore, all employees must 【1】 their passwords immediately. \n\nFurthermore, staff should avoid clicking on suspicious links to prevent malicious actors from breaching our defenses. We urge everyone to remain 【2】 while using digital systems under mounting pressure. \n\nRegular training sessions will be provided to help you adapt to the changing technological 【3】. Your cooperation is essential for safeguarding our company data. Should you notice any unusual activity, please report it to the IT helpdesk 【4】.\n\nBest regards, \nIT Security Team",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "update",
+              "updating",
+              "updated",
+              "updates"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"must 【1】 their passwords\"",
+            "explanation": "情態動詞「must」後面必須接原形動詞，因此選 (A) update。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "vigilant",
+              "vigilance",
+              "vigilantly",
+              "vigilance's"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"remain 【2】 while\"",
+            "explanation": "連綴動詞「remain」後面需要形容詞擔任主詞補語，因此選 (A) vigilant。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "environment",
+              "environmental",
+              "environments",
+              "environ"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"technological 【3】\"",
+            "explanation": "形容詞「technological」修飾名詞，且依上下文意指單一的科技環境，故選單數名詞 (A) environment。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "immediate",
+              "immediately",
+              "immorality",
+              "immense"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"helpdesk 【4】\"",
+            "explanation": "空格處用來修飾動詞片語「report it」，需要副詞，因此選 (B) immediately。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What has recently characterized the state of cyber security?",
+            "options": [
+              "A complete lack of digital threats",
+              "A chaos phase with a sudden explosion in hacking",
+              "A significant decrease in malicious activities",
+              "A stable technological environment"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The chaos phase of cyber security has officially arrived\"",
+            "explanation": "文章第一段與第二段指出網路安全已進入混亂階段，且過去兩個月駭客事件突然激增，故選 (B)。"
+          },
+          {
+            "prompt": "According to the text, who or what has been targeted by recent cyber attacks?",
+            "options": [
+              "Only small local businesses",
+              "Services and big brands alike",
+              "Only government agencies",
+              "Individual offline consumers"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"targeted multiple services and big brands alike\"",
+            "explanation": "第二段明確指出這些網路攻擊同時針對了多種服務與大品牌，故選 (B)。"
+          },
+          {
+            "prompt": "What are industry leaders urging companies to do?",
+            "options": [
+              "Reduce security measures",
+              "Ignore technological changes",
+              "Strengthen their security measures",
+              "Stop using digital systems"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"urging companies to strengthen their security measures\"",
+            "explanation": "第三段提到業界領袖敦促企業加強其安全措施以應對壓力，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-17": {
     "finance": {
       "title": "US Commerce Secretary Lutnick Faces Questions Over Nvidia Scandal",
