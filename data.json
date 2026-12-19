@@ -1,4 +1,819 @@
 {
+  "2026-12-19": {
+    "finance": {
+      "title": "Late Christmas Shopping Surge Essential for Retailers",
+      "summary": "蘇格蘭零售協會表示，生活成本危機打擊了零售業的交易，因此耶誕節前的最後衝刺購物顯得至關重要。",
+      "english": [
+        "The Scottish Retail Consortium recently reported that trading has been negatively impacted by the ongoing cost of living crisis.",
+        "Because financial pressures continue to affect consumers, business associations emphasize that a late Christmas shopping surge is essential for the industry.",
+        "Industry representatives noted that these upcoming sales are critical to helping merchants recover from previous losses during the holiday season."
+      ],
+      "translation": [
+        "蘇格蘭零售協會最近報告稱，持續的生活成本危機對交易造成了負面影響。",
+        "由於財務壓力繼續影響消費者，商業協會強調，耶誕節前的最後衝刺購物對該行業至關重要。",
+        "業界代表指出，這些即將到來的銷售對於幫助商家從假日期間先前的損失中恢復過來至關重要。"
+      ],
+      "vocabulary": [
+        {
+          "term": "consortium",
+          "pos": "noun",
+          "collocations": "retail consortium; industry consortium",
+          "meaning": "協會；財團",
+          "synonyms": [
+            "association; alliance",
+            "coalition; syndicate"
+          ],
+          "family": "consortia; consortiums",
+          "sentence": "The Scottish Retail Consortium recently reported that trading has been negatively impacted by the ongoing cost of living crisis."
+        },
+        {
+          "term": "impacted",
+          "pos": "adjective",
+          "collocations": "negatively impacted; heavily impacted",
+          "meaning": "受影響的",
+          "synonyms": [
+            "affected; influenced",
+            "touched; altered"
+          ],
+          "family": "impact; impacting",
+          "sentence": "The Scottish Retail Consortium recently reported that trading has been negatively impacted by the ongoing cost of living crisis."
+        },
+        {
+          "term": "ongoing",
+          "pos": "adjective",
+          "collocations": "ongoing crisis; ongoing project",
+          "meaning": "持續中的",
+          "synonyms": [
+            "continuous; continuing",
+            "current; persistent"
+          ],
+          "family": "ongoingness",
+          "sentence": "The Scottish Retail Consortium recently reported that trading has been negatively impacted by the ongoing cost of living crisis."
+        },
+        {
+          "term": "pressures",
+          "pos": "noun",
+          "collocations": "financial pressures; economic pressures",
+          "meaning": "壓力",
+          "synonyms": [
+            "strains; stresses",
+            "burdens; tensions"
+          ],
+          "family": "press; pressing",
+          "sentence": "Because financial pressures continue to affect consumers, business associations emphasize that a late Christmas shopping surge is essential for the industry."
+        },
+        {
+          "term": "consumers",
+          "pos": "noun",
+          "collocations": "local consumers; individual consumers",
+          "meaning": "消費者",
+          "synonyms": [
+            "buyers; purchasers",
+            "customers; shoppers"
+          ],
+          "family": "consume; consumption; consumerism",
+          "sentence": "Because financial pressures continue to affect consumers, business associations emphasize that a late Christmas shopping surge is essential for the industry."
+        },
+        {
+          "term": "associations",
+          "pos": "noun",
+          "collocations": "business associations; trade associations",
+          "meaning": "協會；公會",
+          "synonyms": [
+            "organizations; societies",
+            "unions; leagues"
+          ],
+          "family": "associate; associated",
+          "sentence": "Because financial pressures continue to affect consumers, business associations emphasize that a late Christmas shopping surge is essential for the industry."
+        },
+        {
+          "term": "essential",
+          "pos": "adjective",
+          "collocations": "truly essential; absolutely essential",
+          "meaning": "必要的；不可或缺的",
+          "synonyms": [
+            "crucial; vital",
+            "necessary; imperative"
+          ],
+          "family": "essentially; necessity",
+          "sentence": "Because financial pressures continue to affect consumers, business associations emphasize that a late Christmas shopping surge is essential for the industry."
+        },
+        {
+          "term": "representatives",
+          "pos": "noun",
+          "collocations": "industry representatives; company representatives",
+          "meaning": "代表",
+          "synonyms": [
+            "delegates; agents",
+            "spokespersons; emissaries"
+          ],
+          "family": "represent; representation; representative",
+          "sentence": "Industry representatives noted that these upcoming sales are critical to helping merchants recover from previous losses during the holiday season."
+        },
+        {
+          "term": "upcoming",
+          "pos": "adjective",
+          "collocations": "upcoming sales; upcoming events",
+          "meaning": "即將到來的",
+          "synonyms": [
+            "forthcoming; approaching",
+            "imminent; impending"
+          ],
+          "family": "upcome",
+          "sentence": "Industry representatives noted that these upcoming sales are critical to helping merchants recover from previous losses during the holiday season."
+        },
+        {
+          "term": "merchants",
+          "pos": "noun",
+          "collocations": "local merchants; retail merchants",
+          "meaning": "商人；商家",
+          "synonyms": [
+            "traders; vendors",
+            "retailers; dealers"
+          ],
+          "family": "merchantable; merchandise",
+          "sentence": "Industry representatives noted that these upcoming sales are critical to helping merchants recover from previous losses during the holiday season."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The Scottish Retail Consortium reported that trading has been negatively _______ by the crisis.",
+          "options": [
+            "impact",
+            "impacts",
+            "impacted",
+            "impacting"
+          ],
+          "answer": "C",
+          "locator": "受動態文法結構 (has been + 過去分詞)",
+          "explanation": "句型結構為現在完成式被動語態 (has been + 過去分詞)，因此必須填入過去分詞 impacted。"
+        },
+        {
+          "prompt": "Because financial pressures continue to affect consumers, business associations emphasize that a late shopping surge is _______ for the industry.",
+          "options": [
+            "essence",
+            "essentially",
+            "essential",
+            "essentials"
+          ],
+          "answer": "C",
+          "locator": "be動詞後方需接形容詞當主詞補語",
+          "explanation": "空格位於 be 動詞 is 之後，用來形容 shopping surge，因此需要形容詞 essential（必要的）。"
+        },
+        {
+          "prompt": "Industry representatives noted that these upcoming sales are critical to helping merchants _______ from previous losses.",
+          "options": [
+            "recover",
+            "recovered",
+            "recovers",
+            "recovering"
+          ],
+          "answer": "A",
+          "locator": "help + 受詞 + 原形動詞",
+          "explanation": "片語 help someone do something 中，help 後方接原形動詞作受詞補語，故選 recover。"
+        }
+      ],
+      "part6": {
+        "title": "Retail Association Notice to Members",
+        "passage": "Dear Members, \n\nAs we approach the final weeks of the year, recent reports indicate that trading conditions remain challenging. 【1】 financial pressures affect household spending, our association emphasizes that a late Christmas shopping surge is essential. 【2】 local merchants rely heavily on these holiday sales, we encourage all members to promote special offers. 【3】 customers will look for value during this period, competitive pricing can drive customer traffic. Please review your marketing strategies and ensure your stores are prepared for the rush. We wish everyone a successful trading season. 【4】 best regards, \n\nManagement Team",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Because",
+              "Although",
+              "Unless",
+              "Despite"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 financial pressures affect household spending\"",
+            "explanation": "空格前後為因果關係，因為財務壓力影響了家庭支出，所以協會強調最後衝刺很重要，故選表原因的 Because。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "Before",
+              "Since",
+              "During",
+              "Until"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【2】 local merchants rely heavily on these holiday sales\"",
+            "explanation": "此處需要連接詞引導原因子句，表達「既然／因為當地商家極度依賴這些假期銷售」，故選 Since。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "Because",
+              "However",
+              "Since",
+              "While"
+            ],
+            "answer": "D",
+            "locator": "第 1 段 \"【3】 customers will look for value during this period\"",
+            "explanation": "此處表達「雖然／儘管顧客在此期間會尋找超值商品」，引導讓步子句，故選 While。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Our",
+              "Their",
+              "Your",
+              "Its"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【4】 best regards\"",
+            "explanation": "信件結語的固定搭配為「誠摯的／我們的問候」，在此處使用 Our best regards 最合乎商務信件書寫習慣。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did the Scottish Retail Consortium report about trading?",
+            "options": [
+              "It has grown significantly due to shopping surges.",
+              "It has been negatively impacted by the cost of living crisis.",
+              "It has remained completely unaffected by economic changes.",
+              "It has shifted entirely to online marketplaces."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"trading has been negatively impacted by the ongoing cost of living crisis\"",
+            "explanation": "根據第一段內容，蘇格蘭零售協會指出交易受到了持續生活成本危機的負面影響。"
+          },
+          {
+            "prompt": "Why do business associations emphasize a late Christmas shopping surge?",
+            "options": [
+              "Because financial pressures continue to affect consumers.",
+              "Because holiday celebrations have been canceled.",
+              "Because merchants have already exceeded profit goals.",
+              "Because transportation costs have dropped."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Because financial pressures continue to affect consumers, business associations emphasize that a late Christmas shopping surge is essential for the industry.\"",
+            "explanation": "第二段明確指出，因為財務壓力持續影響消費者，商業協會才強調耶誕節前衝刺購物至關重要。"
+          },
+          {
+            "prompt": "What are upcoming sales considered critical for helping merchants do?",
+            "options": [
+              "Expand overseas operations instantly.",
+              "Recover from previous losses during the holiday season.",
+              "Hire additional corporate executives.",
+              "Lower their employee salaries."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"critical to helping merchants recover from previous losses during the holiday season\"",
+            "explanation": "第三段提到，即將到來的銷售對於幫助商家從假日期間先前的損失中恢復過來是至關重要的。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm879702nqwvo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "UK and Mauritius to Resume Chagos Islands Talks",
+      "summary": "英國與模里西斯官員於本週會面，針對查戈斯群島的未來進行討論，並預計於新的一年展開新一輪外交對話。",
+      "english": [
+        "Officials representing the United Kingdom and Mauritius held preliminary meetings this week to address the long-term future of the Chagos Islands. Both parties are working to establish a clear framework that will guide upcoming discussions.",
+        "The primary goal of these ongoing meetings is to negotiate a peaceful diplomatic solution regarding the territory. Representatives from both governments have expressed a mutual desire to maintain constructive dialogue throughout the negotiation process.",
+        "Additional talks are officially scheduled to begin in the new year. Leaders hope that these renewed efforts will lead to a mutually acceptable outcome for both nations in the near future."
+      ],
+      "translation": [
+        "代表英國與模里西斯的官員本週舉行了預備會議，以討論查戈斯群島的長期未來。雙方正努力建立一個明確的架構，以指導即將到來的討論。",
+        "這些持續進行的會議之主要目標，是就該領土談判出一項和平的外交解決方案。兩國政府代表均表示，希望在整個談判過程中保持建設性的對話。",
+        "更多的會談已正式排定於新的一年開始。領導人希望這些重新展開的努力能在不久的將來為兩國帶來彼此皆能接受的結果。"
+      ],
+      "vocabulary": [
+        {
+          "term": "officials",
+          "pos": "noun",
+          "collocations": "government officials; elected officials",
+          "meaning": "官員",
+          "synonyms": [
+            "representatives; delegates",
+            "authorities; administrators"
+          ],
+          "family": "official; officially; officiate",
+          "sentence": "Officials representing the United Kingdom and Mauritius held preliminary meetings this week to address the long-term future of the Chagos Islands."
+        },
+        {
+          "term": "representatives",
+          "pos": "noun",
+          "collocations": "trade representatives; company representatives",
+          "meaning": "代表",
+          "synonyms": [
+            "delegates; envoys",
+            "spokespersons; agents"
+          ],
+          "family": "represent; representation; representative",
+          "sentence": "Representatives from both governments have expressed a mutual desire to maintain constructive dialogue throughout the negotiation process."
+        },
+        {
+          "term": "preliminary",
+          "pos": "adjective",
+          "collocations": "preliminary talks; preliminary results",
+          "meaning": "初步的；預備的",
+          "synonyms": [
+            "initial; introductory",
+            "exploratory; preparatory"
+          ],
+          "family": "preliminarily; prelim",
+          "sentence": "Officials representing the United Kingdom and Mauritius held preliminary meetings this week to address the long-term future of the Chagos Islands."
+        },
+        {
+          "term": "future",
+          "pos": "noun",
+          "collocations": "long-term future; near future",
+          "meaning": "未來",
+          "synonyms": [
+            "outlook; prospect",
+            "destiny; forthcoming period"
+          ],
+          "family": "futuristic; futurity",
+          "sentence": "Officials representing the United Kingdom and Mauritius held preliminary meetings this week to address the long-term future of the Chagos Islands."
+        },
+        {
+          "term": "diplomatic",
+          "pos": "adjective",
+          "collocations": "diplomatic solution; diplomatic relations",
+          "meaning": "外交的",
+          "synonyms": [
+            "ambassadorial; consular",
+            "tactful; polite"
+          ],
+          "family": "diplomat; diplomacy; diplomatically",
+          "sentence": "The primary goal of these ongoing meetings is to negotiate a peaceful diplomatic solution regarding the territory."
+        },
+        {
+          "term": "solution",
+          "pos": "noun",
+          "collocations": "diplomatic solution; practical solution",
+          "meaning": "解決方案",
+          "synonyms": [
+            "resolution; answer",
+            "settlement; remedy"
+          ],
+          "family": "solve; solvable; solvent",
+          "sentence": "The primary goal of these ongoing meetings is to negotiate a peaceful diplomatic solution regarding the territory."
+        },
+        {
+          "term": "dialogue",
+          "pos": "noun",
+          "collocations": "constructive dialogue; open dialogue",
+          "meaning": "對話",
+          "synonyms": [
+            "discussion; conversation",
+            "negotiation; exchange"
+          ],
+          "family": "dialoguer",
+          "sentence": "Representatives from both governments have expressed a mutual desire to maintain constructive dialogue throughout the negotiation process."
+        },
+        {
+          "term": "negotiation",
+          "pos": "noun",
+          "collocations": "negotiation process; contract negotiation",
+          "meaning": "談判；協商",
+          "synonyms": [
+            "bargaining; deliberation",
+            "discussion; mediation"
+          ],
+          "family": "negotiate; negotiator; negotiable",
+          "sentence": "Representatives from both governments have expressed a mutual desire to maintain constructive dialogue throughout the negotiation process."
+        },
+        {
+          "term": "scheduled",
+          "pos": "adjective",
+          "collocations": "officially scheduled; scheduled flight",
+          "meaning": "預定的；已排程的",
+          "synonyms": [
+            "planned; arranged",
+            "slated; timetabled"
+          ],
+          "family": "schedule; rescheduling",
+          "sentence": "Additional talks are officially scheduled to begin in the new year."
+        },
+        {
+          "term": "outcome",
+          "pos": "noun",
+          "collocations": "acceptable outcome; final outcome",
+          "meaning": "結果",
+          "synonyms": [
+            "result; consequence",
+            "conclusion; effect"
+          ],
+          "family": "outcomes",
+          "sentence": "Leaders hope that these renewed efforts will lead to a mutually acceptable outcome for both nations in the near future."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Diplomatic representatives from both nations will meet next week to ________ a mutually beneficial trade agreement.",
+          "options": [
+            "negotiate",
+            "negotiated",
+            "negotiation",
+            "negotiable"
+          ],
+          "answer": "A",
+          "locator": "to + infinitive verb structure",
+          "explanation": "空格前有不定詞符號「to」，後方接受詞「a mutually beneficial trade agreement」，因此空格處應填入動詞原形「negotiate」（談判）。選項 (B) 為過去式動詞，(C) 為名詞，(D) 為形容詞。"
+        },
+        {
+          "prompt": "The official report on the international talks will be ________ published on the department's website tomorrow morning.",
+          "options": [
+            "official",
+            "officially",
+            "officials",
+            "officiate"
+          ],
+          "answer": "B",
+          "locator": "adverb modifying a passive verb phrase (will be ... published)",
+          "explanation": "空格位於助動詞組「will be」與被動態過去分詞「published」之間，需要填入副詞來修飾動詞「published」。因此應選擇副詞 (B) officially（正式地）。"
+        },
+        {
+          "prompt": "Both delegation leaders hope that the upcoming discussions will bring a peaceful ________ to the territorial debate.",
+          "options": [
+            "solve",
+            "solved",
+            "solution",
+            "solvable"
+          ],
+          "answer": "C",
+          "locator": "adjective + noun sequence (peaceful + noun)",
+          "explanation": "空格前有形容詞「peaceful」，後方需要填入名詞作受詞。選項 (C) solution（解決方案）為名詞，符合句意與文法。(A) 為動詞，(B) 為過去分詞，(D) 為形容詞。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Diplomatic Delegation Preparations",
+        "passage": "To: All Foreign Affairs Staff\nFrom: International Relations Directorate\nDate: December 19, 2026\nSubject: Preparations for Upcoming Bilateral Talks\n\nAs announced earlier this week, senior representatives from our ministry met with international delegates to begin preliminary discussions. These talks are aimed at establishing a clear framework for long-term territorial cooperation. We are pleased to report that the initial sessions were highly constructive. 【1】\n\nTo ensure that our objectives are met, all department teams must prepare updated policy briefing papers before the end of the month. 【2】 These documents will serve as the core reference material when formal talks resume in the new year. Please submit your drafts directly to the senior analyst by December 28.\n\nFurthermore, staff members are reminded that confidentiality is essential during this process. 【3】 Any public statements regarding the status of the negotiations must be approved by the press office prior to release.\n\nWe appreciate your dedication to supporting a successful diplomatic 【4】 for our nation.\n\nSincerely,\nDirectorate Office",
+        "questions": [
+          {
+            "prompt": "Which sentence best fits blank 【1】?",
+            "options": [
+              "Both sides expressed a strong commitment to finding a peaceful outcome.",
+              "The building will be closed for maintenance over the weekend.",
+              "All flight tickets must be booked through the company portal.",
+              "The budget report showed a significant increase in quarterly revenue."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"These talks are aimed at establishing a clear framework for long-term territorial cooperation.\"",
+            "explanation": "第一段後半提及「初步討論非常具有建設性」，選項 (A)「雙方均表達了尋求和平結果的強烈決心」延續了前文對雙邊外交對話積極進展的描述，最符合上下文語境。"
+          },
+          {
+            "prompt": "Which word best fits blank 【2】?",
+            "options": [
+              "However",
+              "Therefore",
+              "Otherwise",
+              "Meanwhile"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"To ensure that our objectives are met, all department teams must prepare updated policy briefing papers before the end of the month.\"",
+            "explanation": "前句指出為了確保目標達成，各團隊必須在月底前準備好最新簡報文件；後句說明「因此（Therefore）」這些文件將作為明年初重啟正式會談的核心參考資料，邏輯為因果關係。"
+          },
+          {
+            "prompt": "Which word best fits blank 【3】?",
+            "options": [
+              "accordingly",
+              "strictly",
+              "rarely",
+              "previously"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"confidentiality is essential during this process.\"",
+            "explanation": "此處強調在談判期間必須「嚴格」遵守保密規定。形容詞/副詞修飾保密重要性時，(B) strictly（嚴格地）最為合適。"
+          },
+          {
+            "prompt": "Which word best fits blank 【4】?",
+            "options": [
+              "solution",
+              "solver",
+              "solve",
+              "solving"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"supporting a successful diplomatic 【4】 for our nation.\"",
+            "explanation": "空格前有冠詞「a」與形容詞「successful diplomatic」，空格處需填入名詞。選項 (A) solution（解決方案）符合文法與「支持成功的外交解決方案」之句意。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the following news article and answer the questions.",
+        "questions": [
+          {
+            "prompt": "When were the preliminary meetings between the UK and Mauritius held?",
+            "options": [
+              "Earlier this week",
+              "In the new year",
+              "Last month",
+              "Next year"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Officials representing the United Kingdom and Mauritius held preliminary meetings this week\"",
+            "explanation": "根據文章第一段第一句「Officials representing the United Kingdom and Mauritius held preliminary meetings this week...」，代表兩國的官員是在本週（this week）舉行預備會議。"
+          },
+          {
+            "prompt": "What is the main objective of the meetings mentioned in the article?",
+            "options": [
+              "To arrange a cultural exchange program",
+              "To negotiate a peaceful diplomatic solution",
+              "To establish a commercial shipping route",
+              "To finalize an election schedule"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"The primary goal of these ongoing meetings is to negotiate a peaceful diplomatic solution regarding the territory.\"",
+            "explanation": "根據文章第二段第一句「The primary goal of these ongoing meetings is to negotiate a peaceful diplomatic solution regarding the territory」，會議的主要目標是談判出一項和平的外交解決方案。"
+          },
+          {
+            "prompt": "What is expected to happen in the new year?",
+            "options": [
+              "A final agreement will be signed immediately.",
+              "Further talks between the leaders will begin.",
+              "The Chagos Islands will be renamed.",
+              "Trade tariffs will be completely removed."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"Additional talks are officially scheduled to begin in the new year.\"",
+            "explanation": "根據文章第三段第一句「Additional talks are officially scheduled to begin in the new year」，在新的一年裡，已正式排定將開始進行更多的會談。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "New James Bond Video Game Sequel Confirmed to Be in Development",
+      "summary": "遊戲工作室主管證實全新的詹姆士龐德遊戲續作正在籌備中，並透露該作品將在諸多方面延續先前的故事情節。",
+      "english": [
+        "Gaming fans received exciting news as a new James Bond video game sequel was officially revealed to be in the works. The iconic British secret agent will return to digital platforms in a project aimed at expanding the interactive franchise. Industry analysts anticipate that this upcoming production will attract both longtime followers and newcomers who appreciate immersive storytelling.",
+        "Studio head Hakan Abrak announced that the planned release will serve as a direct continuation of First Light in many ways. While detailed technical specifications remain limited, the creative team intends to maintain narrative elements established in earlier chapters. The executive expressed confidence that players will appreciate how the ongoing story evolves across the new gaming environment.",
+        "Following this formal confirmation, the studio is preparing to allocate resources toward development and promotional campaigns. Team leaders expect to maintain quality standards throughout the entire production cycle. Although no specific launch date has been shared, enthusiasm surrounding the project reflects strong commercial demand for premium spy entertainment."
+      ],
+      "translation": [
+        "隨著一款全新的詹姆士龐德電玩遊戲續作正式透露正在製作中，遊戲愛好者們迎來了令人振奮的消息。這位具代表性的英國特務將重返數位平台，該專案旨在擴大此互動系列作品。產業分析師預期，這部即將推出的作品將吸引資深粉絲以及喜愛沉浸式故事敘述的新玩家。",
+        "工作室負責人 Hakan Abrak 宣布，這款計畫發行的作品在許多方面都將作為 First Light 的延續。儘管詳細的技術規格依然有限，但創意團隊打算延續先前篇章中所建立的敘事元素。該主管表示有信心玩家會喜歡這個持續發展的故事在新遊戲環境中展開的方式。",
+        "在獲得這項正式確認之後，該工作室正準備為開發和宣傳活動投入資源。團隊主管們期望在整個製作週期中保持品質標準。雖然尚未公布具體的發布日期，但圍繞該專案的熱情反映出市場對優質間諜娛樂作品的強烈商業需求。"
+      ],
+      "vocabulary": [
+        {
+          "term": "sequel",
+          "pos": "n.",
+          "collocations": "produce a sequel; direct sequel",
+          "meaning": "續集；續作",
+          "synonyms": [
+            "follow-up; continuation",
+            "next installment; successor"
+          ],
+          "family": "sequel; sequels",
+          "sentence": "Gaming fans received exciting news as a new James Bond video game sequel was officially revealed to be in the works."
+        },
+        {
+          "term": "revealed",
+          "pos": "v.",
+          "collocations": "be officially revealed; revealed to the public",
+          "meaning": "揭露；透露",
+          "synonyms": [
+            "disclosed; unveiled",
+            "announced; exposed"
+          ],
+          "family": "reveal; reveals; revealing; revelation",
+          "sentence": "Gaming fans received exciting news as a new James Bond video game sequel was officially revealed to be in the works."
+        },
+        {
+          "term": "continuation",
+          "pos": "n.",
+          "collocations": "direct continuation; continuation of service",
+          "meaning": "延續；持續",
+          "synonyms": [
+            "extension; progression",
+            "prolongation; succession"
+          ],
+          "family": "continue; continued; continuity; continuous",
+          "sentence": "Studio head Hakan Abrak announced that the planned release will serve as a direct continuation of First Light in many ways."
+        },
+        {
+          "term": "specifications",
+          "pos": "n.",
+          "collocations": "technical specifications; meet specifications",
+          "meaning": "規格；明細說明",
+          "synonyms": [
+            "requirements; parameters",
+            "details; standards"
+          ],
+          "family": "specify; specific; specifically; specification",
+          "sentence": "While detailed technical specifications remain limited, the creative team intends to maintain narrative elements established in earlier chapters."
+        },
+        {
+          "term": "intends",
+          "pos": "v.",
+          "collocations": "intends to maintain; firmly intends",
+          "meaning": "打算；意圖",
+          "synonyms": [
+            "plans; aims",
+            "proposes; designs"
+          ],
+          "family": "intend; intention; intentional; intentionally",
+          "sentence": "While detailed technical specifications remain limited, the creative team intends to maintain narrative elements established in earlier chapters."
+        },
+        {
+          "term": "executive",
+          "pos": "n.",
+          "collocations": "senior executive; company executive",
+          "meaning": "高階主管",
+          "synonyms": [
+            "director; manager",
+            "administrator; officer"
+          ],
+          "family": "execute; execution; managerial; executive",
+          "sentence": "The executive expressed confidence that players will appreciate how the ongoing story evolves across the new gaming environment."
+        },
+        {
+          "term": "confirmation",
+          "pos": "n.",
+          "collocations": "formal confirmation; receive confirmation",
+          "meaning": "確認；證實",
+          "synonyms": [
+            "verification; validation",
+            "affirmation; endorsement"
+          ],
+          "family": "confirm; confirmed; confirmative; confirmatory",
+          "sentence": "Following this formal confirmation, the studio is preparing to allocate resources toward development and promotional campaigns."
+        },
+        {
+          "term": "allocate",
+          "pos": "v.",
+          "collocations": "allocate resources; allocate funds",
+          "meaning": "分配；撥付",
+          "synonyms": [
+            "assign; distribute",
+            "allot; apportion"
+          ],
+          "family": "allocation; allocator; allocated; allocating",
+          "sentence": "Following this formal confirmation, the studio is preparing to allocate resources toward development and promotional campaigns."
+        },
+        {
+          "term": "promotional",
+          "pos": "adj.",
+          "collocations": "promotional campaigns; promotional material",
+          "meaning": "宣傳的；促銷的",
+          "synonyms": [
+            "advertising; marketing",
+            "publicity; sales"
+          ],
+          "family": "promote; promoter; promotion; promotional",
+          "sentence": "Following this formal confirmation, the studio is preparing to allocate resources toward development and promotional campaigns."
+        },
+        {
+          "term": "demand",
+          "pos": "n.",
+          "collocations": "commercial demand; strong demand",
+          "meaning": "需求",
+          "synonyms": [
+            "requirement; request",
+            "market desire; need"
+          ],
+          "family": "demand; demanding; demanded; demands",
+          "sentence": "Although no specific launch date has been shared, enthusiasm surrounding the project reflects strong commercial demand for premium spy entertainment."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Studio leadership confirmed that the project will serve as a direct continuation _______ the previous installment.",
+          "options": [
+            "of",
+            "by",
+            "at",
+            "over"
+          ],
+          "answer": "A",
+          "locator": "名詞搭配介系詞片語：continuation of",
+          "explanation": "名詞 continuation 通常與介系詞 of 連用，表示「……的延續或延續物」。因此選項 (A) 為正確答案。"
+        },
+        {
+          "prompt": "The development director is preparing to _______ additional financial resources to the technical department next month.",
+          "options": [
+            "allocating",
+            "allocate",
+            "allocation",
+            "allocated"
+          ],
+          "answer": "B",
+          "locator": "不定詞片語結構：is preparing to + 原形動詞",
+          "explanation": "句中 be preparing to 後方必須接原形動詞構成不定詞片語，表示「正準備去……」。因此應選原形動詞 (B) allocate。"
+        },
+        {
+          "prompt": "The marketing committee has organized several _______ campaigns to generate interest among global audiences.",
+          "options": [
+            "promote",
+            "promotion",
+            "promoted",
+            "promotional"
+          ],
+          "answer": "D",
+          "locator": "修飾名詞的形容詞：_______ campaigns",
+          "explanation": "空格位於名詞 campaigns 之前，需要一個形容詞來修飾名詞，意為「宣傳的活動」。因此選項 (D) promotional 符合文法與文意。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Development Notice",
+        "passage": "To: All Studio Personnel\nFrom: Executive Office\nDate: December 19, 2026\nSubject: Next Phase Project Update\n\nWe are pleased to inform the team that our upcoming gaming sequel has officially been confirmed. Following leadership meetings this week, management decided to 【1】 additional budget allocations to support our technical teams.\n\nThis project will function as a direct sequel to our earlier work. 【2】. Consequently, creative designers will work closely with narrative writers to ensure that characters remain consistent.\n\nWe ask all department managers to review the preliminary production timeline 【3】 submitting feedback by Friday. Maintaining high standards is essential for our studio's long-term reputation.\n\nThank you for your ongoing commitment to 【4】 entertainment experiences. More updates will be presented at the all-hands meeting next week.",
+        "questions": [
+          {
+            "prompt": "Choose the best word to fill in blank 【1】.",
+            "options": [
+              "approve",
+              "approves",
+              "approval",
+              "approving"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"management decided to 【1】 additional budget allocations\"",
+            "explanation": "動詞 decide 後方搭配 to 不定詞（decide to + 原形動詞），因此應選原形動詞 approve。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill in blank 【2】.",
+            "options": [
+              "Most studio computers were replaced earlier this morning.",
+              "Storytelling elements from previous chapters will therefore continue in many ways.",
+              "All public entertainment events have been postponed indefinitely.",
+              "Our accounting office will close early for the annual holiday."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"This project will function as a direct sequel to our earlier work. 【2】.\"",
+            "explanation": "前句提及該專案是早期作品的直接續作，後句提到設計師與編劇合作確保角色一致性，因此 (B)「先前篇章的敘事元素將以多種方式延續」最能承上啟下。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【3】.",
+            "options": [
+              "during",
+              "against",
+              "before",
+              "between"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"review the preliminary production timeline 【3】 submitting feedback\"",
+            "explanation": "此處表達時間先後關係，要求經理人在星期五提交反饋「之前」先行檢閱時程表，故介系詞 before 符合句意。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【4】.",
+            "options": [
+              "delivering",
+              "delivered",
+              "delivers",
+              "delivery"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"ongoing commitment to 【4】 entertainment experiences\"",
+            "explanation": "片語 commitment to 中的 to 是介系詞，後面接名詞或動名詞作為受詞，且其後帶有受詞 entertainment experiences，故選動名詞 delivering。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report.",
+        "questions": [
+          {
+            "prompt": "What was recently confirmed regarding the James Bond franchise?",
+            "options": [
+              "A brand-new film has begun shooting in London.",
+              "A sequel to a video game is currently in the works.",
+              "A classic title has been permanently cancelled.",
+              "A major gaming console has been released globally."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"a new James Bond video game sequel was officially revealed to be in the works\"",
+            "explanation": "新聞第一段明確指出，一款全新的詹姆士龐德電玩遊戲續作已被正式透露正在籌備製作中，因此選項 (B) 正確。"
+          },
+          {
+            "prompt": "According to Hakan Abrak, how is the new game connected to First Light?",
+            "options": [
+              "It completely discards the storyline of First Light.",
+              "It serves as a continuation of it in multiple ways.",
+              "It is a mobile-only remake of First Light.",
+              "It was developed by a completely different studio."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"serve as a direct continuation of First Light in many ways\"",
+            "explanation": "第二段提到工作室負責人 Hakan Abrak 表示該作在許多方面將作為 First Light 的直接延續，故選 (B)。"
+          },
+          {
+            "prompt": "What action is the studio preparing to take following the announcement?",
+            "options": [
+              "Distribute resources for development and marketing.",
+              "Delay all scheduled video game releases indefinitely.",
+              "Discontinue production on all spy-themed titles.",
+              "Hire an entirely new executive management team."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"the studio is preparing to allocate resources toward development and promotional campaigns\"",
+            "explanation": "第三段第一句說明在獲得正式確認後，工作室正準備將資源分配給開發與宣傳活動（promotional campaigns 即 marketing），故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-18": {
     "finance": {
       "title": "Amazon Versus Walmart: The Race for Faster Delivery",
