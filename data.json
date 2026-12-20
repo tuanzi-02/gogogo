@@ -1,4 +1,819 @@
 {
+  "2026-12-20": {
+    "finance": {
+      "title": "Student Affordability in Bristol",
+      "summary": "學生們講述他們如何應對英國租屋最難負擔的地區之一生活。",
+      "english": [
+        "Students in Bristol continue to face difficult financial conditions regarding housing costs. Many individuals find it challenging to manage their daily expenses while living in one of the least affordable places to rent across the UK. Local universities and student communities often discuss how high accommodation expenses impact student life.",
+        "Young learners explain their personal strategies to cope with these steep market prices. Some students share apartments, while others rely on part-time work or strict budgeting to afford their monthly rent. These coping mechanisms help them navigate the ongoing financial pressure during their academic terms.",
+        "Researchers and housing advocates continue to monitor these rental trends closely. The high cost of living affects overall student well-being and academic focus. Observers note that affordable housing remains a critical issue for anyone pursuing higher education in the region."
+      ],
+      "translation": [
+        "布里斯托的學生持續面臨關於房屋成本的困難財務狀況。許多個人發現在英國各地租金最難負擔的地方之一生活時，管理日常開支具有挑戰性。當地大學與學生社群經常討論高額住宿開支如何影響學生生活。",
+        "年輕學子解釋他們應對這些高昂市場價格的個人策略。有些學生合租公寓，其他人則依靠兼職工作或嚴格預算來負擔每月租金。這些應對機制幫助他們在學期期間應對持續的財務壓力。",
+        "研究人員與房屋倡議者持續密切監控這些租賃趨勢。高昂的生活成本影響整體學生的福祉與學術專注力。觀察家指出，平價房屋對於在該地區追求高等教育的任何人來說仍然是一個關鍵議題。"
+      ],
+      "vocabulary": [
+        {
+          "term": "financial",
+          "pos": "adj.",
+          "collocations": "financial conditions; financial pressure",
+          "meaning": "財務的；金融的",
+          "synonyms": [
+            "fiscal; economic",
+            "monetary; pecuniary"
+          ],
+          "family": "finance; financially",
+          "sentence": "Students in Bristol continue to face difficult financial conditions regarding housing costs."
+        },
+        {
+          "term": "housing",
+          "pos": "n.",
+          "collocations": "housing costs; affordable housing",
+          "meaning": "房屋；住宅",
+          "synonyms": [
+            "accommodation; lodging",
+            "shelter; dwelling"
+          ],
+          "family": "house; housed",
+          "sentence": "Students in Bristol continue to face difficult financial conditions regarding housing costs."
+        },
+        {
+          "term": "expenses",
+          "pos": "n.",
+          "collocations": "daily expenses; accommodation expenses",
+          "meaning": "費用；支出",
+          "synonyms": [
+            "costs; expenditure",
+            "outlays; spending"
+          ],
+          "family": "expense; expensive",
+          "sentence": "Many individuals find it challenging to manage their daily expenses while living in one of the least affordable places to rent across the UK."
+        },
+        {
+          "term": "affordable",
+          "pos": "adj.",
+          "collocations": "least affordable; affordable housing",
+          "meaning": "負擔得起的",
+          "synonyms": [
+            "reasonable; economical",
+            "inexpensive; moderate"
+          ],
+          "family": "afford; affordability",
+          "sentence": "Many individuals find it challenging to manage their daily expenses while living in one of the least affordable places to rent across the UK."
+        },
+        {
+          "term": "strategies",
+          "pos": "n.",
+          "collocations": "personal strategies; coping strategies",
+          "meaning": "策略；對策",
+          "synonyms": [
+            "tactics; plans",
+            "approaches; methods"
+          ],
+          "family": "strategy; strategic",
+          "sentence": "Young learners explain their personal strategies to cope with these steep market prices."
+        },
+        {
+          "term": "budgeting",
+          "pos": "n.",
+          "collocations": "strict budgeting; monthly budgeting",
+          "meaning": "編列預算；預算規劃",
+          "synonyms": [
+            "financial planning; accounting",
+            "cost control; estimation"
+          ],
+          "family": "budget; budgeted",
+          "sentence": "Some students share apartments, while others rely on part-time work or strict budgeting to afford their monthly rent."
+        },
+        {
+          "term": "pressure",
+          "pos": "n.",
+          "collocations": "financial pressure; rental pressure",
+          "meaning": "壓力",
+          "synonyms": [
+            "stress; tension",
+            "strain; burden"
+          ],
+          "family": "press; pressured",
+          "sentence": "These coping mechanisms help them navigate the ongoing financial pressure during their academic terms."
+        },
+        {
+          "term": "trends",
+          "pos": "n.",
+          "collocations": "rental trends; market trends",
+          "meaning": "趨勢；走向",
+          "synonyms": [
+            "tendencies; movements",
+            "directions; patterns"
+          ],
+          "family": "trend; trendy",
+          "sentence": "Researchers and housing advocates continue to monitor these rental trends closely."
+        },
+        {
+          "term": "focus",
+          "pos": "n.",
+          "collocations": "academic focus; main focus",
+          "meaning": "焦點；專注",
+          "synonyms": [
+            "attention; concentration",
+            "emphasis; center"
+          ],
+          "family": "focus; focused",
+          "sentence": "The high cost of living affects overall student well-being and academic focus."
+        },
+        {
+          "term": "education",
+          "pos": "n.",
+          "collocations": "higher education; student education",
+          "meaning": "教育",
+          "synonyms": [
+            "instruction; schooling",
+            "learning; training"
+          ],
+          "family": "educate; educational",
+          "sentence": "Observers note that affordable housing remains a critical issue for anyone pursuing higher education in the region."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Students find it challenging _______ their daily expenses while living in high-cost areas.",
+          "options": [
+            "manage",
+            "to manage",
+            "managing",
+            "managed"
+          ],
+          "answer": "B",
+          "locator": "虛主詞構句：find it + adj. + to V",
+          "explanation": "句型 'find it + 形容詞 + to V' 中，it 為虛受詞，真正的受詞是不定詞片語 'to manage their daily expenses'，因此應選 (B) to manage。"
+        },
+        {
+          "prompt": "Many individuals rely on part-time work or strict budgeting _______ their monthly rent.",
+          "options": [
+            "afford",
+            "affording",
+            "to afford",
+            "afforded"
+          ],
+          "answer": "C",
+          "locator": "表目的的不定詞片語",
+          "explanation": "此處需要用不定詞 'to afford' 來表達依賴兼職工作或預算規劃的「目的」，意即「為了負擔每月租金」，故選 (C)。"
+        },
+        {
+          "prompt": "Observers note that affordable housing _______ a critical issue in the region.",
+          "options": [
+            "remain",
+            "remains",
+            "remaining",
+            "remained"
+          ],
+          "answer": "B",
+          "locator": "主詞與動詞一致性 (Subject-Verb Agreement)",
+          "explanation": "子句的主詞 'affordable housing' 為不可數名詞，視為第三人稱單數，且敘述目前的事實應使用現在式動詞 'remains'，故選 (B)。"
+        }
+      ],
+      "part6": {
+        "title": "University Housing Office Notice",
+        "passage": "Dear Students, The university housing office understands that rental costs in Bristol continue to be very high. We want to help you 【1】 your monthly expenses effectively. Students can visit our office to review budget plans and housing resources. We offer helpful advice on how to share apartments and lower your living costs. Please remember that our support team is available to assist you 【2】 your academic terms. Do not hesitate to contact us if you need guidance. We are committed to ensuring that affordable housing remains accessible. We encourage everyone to check our website for updated rental guides and financial tips. Working together, we can navigate these challenges and make your student life smoother. Best regards, Campus Housing Support Team 【3】 December 20, 2026 【4】",
+        "questions": [
+          {
+            "prompt": "選擇最適當的選項填入 【1】。",
+            "options": [
+              "manage",
+              "managing",
+              "managed",
+              "manager"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"We want to help you 【1】 your monthly expenses effectively.\"",
+            "explanation": "助動詞與原形動詞：help sb. 後面常接原形動詞或帶 to 的不定詞，選項中只有 (A) manage 是原形動詞。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【2】。",
+            "options": [
+              "at",
+              "in",
+              "on",
+              "during"
+            ],
+            "answer": "D",
+            "locator": "第 1 段 \"assist you 【2】 your academic terms.\"",
+            "explanation": "介系詞用法：表示「在……期間」應用介系詞 during，故選 (D) during。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【3】。",
+            "options": [
+              "Sincerely",
+              "Sincere",
+              "Sincerity",
+              "More sincerely"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Campus Housing Support Team 【3】\"",
+            "explanation": "書信結語慣用語：信件結尾署名前常用副詞 Sincerely，故選 (A)。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入 【4】。",
+            "options": [
+              "Issued",
+              "Issuing",
+              "Issue",
+              "Issues"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"December 20, 2026 【4】\"",
+            "explanation": "分詞構句或被動修飾：此處表示「發布於 2026 年 12 月 20 日」，應用過去分詞 Issued 作後置修飾，故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "根據文章內容，回答下列三題閱讀理解問題：",
+        "questions": [
+          {
+            "prompt": "What do students in Bristol face regarding housing costs?",
+            "options": [
+              "Easy financial conditions",
+              "Difficult financial conditions",
+              "Free accommodation",
+              "Decreasing rent prices"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Students in Bristol continue to face difficult financial conditions regarding housing costs.\"",
+            "explanation": "文章第一段明確指出布里斯托的學生在房屋成本方面持續面臨困難的財務狀況，因此選項 (B) 正確。"
+          },
+          {
+            "prompt": "How do some students try to afford their monthly rent?",
+            "options": [
+              "By buying large houses",
+              "By living completely alone",
+              "By sharing apartments or working part-time",
+              "By moving out of the UK"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"Some students share apartments, while others rely on part-time work or strict budgeting to afford their monthly rent.\"",
+            "explanation": "第二段提到有些學生合租公寓，其他人則依靠兼職工作或嚴格預算來負擔租金，故選 (C)。"
+          },
+          {
+            "prompt": "What does the high cost of living affect according to the text?",
+            "options": [
+              "Only student sports",
+              "Student well-being and academic focus",
+              "University sports teams only",
+              "Weather conditions"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"The high cost of living affects overall student well-being and academic focus.\"",
+            "explanation": "第三段指出高昂的生活成本會影響整體學生的福祉與學術專注力，因此選項 (B) 與文章相符。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c62emdly9vqo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Nandy's Business Class Flights",
+      "summary": "根據BBC報導，麗莎·南迪參加世界盃的商務艙機票花費了25,000英鎊，這項資訊是透過資訊自由法披露的，此前蘇格蘭首席部長約翰·斯威尼也曾因類似的航班引發爭議。",
+      "english": [
+        "According to a recent report by the BBC, political figures often face public scrutiny regarding travel expenses. In this case, records show that Nandy incurred substantial costs for business class flights to the World Cup. The total expense reached twenty-five thousand pounds, drawing attention from various groups.",
+        "This revelation came to light following a Freedom of Information disclosure. Such disclosures frequently expose official spending habits and government operations. Citizens and media outlets closely examine these documents to ensure transparency and accountability.",
+        "The current political discussion follows a previous controversy involving similar flights taken by Scottish First Minister John Swinney. Observers note that leaders traveling in premium cabins often trigger public debate about the appropriate use of public funds."
+      ],
+      "translation": [
+        "根據BBC的最新報導，政治人物在差旅費常面臨公眾審查。在此案中，記錄顯示南迪前往世界盃的商務艙航班產生了巨額費用。總支出達到兩萬五千英鎊，引起了各界的關注。",
+        "這項消息是在資訊自由法披露後曝光的。此類披露經常揭露官方的開支習慣與政府運作。公民與媒體密切檢視這些文件，以確保透明度與課責性。",
+        "當前的政治討論緊隨先前涉及蘇格蘭首席部長約翰·斯威尼搭乘類似航班的爭議之後. 觀察家指出，領導人搭乘高艙等旅行經常引發公眾對公帑使用恰當性的辯論。"
+      ],
+      "vocabulary": [
+        {
+          "term": "report",
+          "pos": "noun",
+          "collocations": "news report; official report",
+          "meaning": "報導、報告",
+          "synonyms": [
+            "account; article",
+            "coverage; broadcast"
+          ],
+          "family": "reporter; reporting",
+          "sentence": "According to a recent report by the BBC, political figures often face public scrutiny regarding travel expenses."
+        },
+        {
+          "term": "expenses",
+          "pos": "noun",
+          "collocations": "travel expenses; business expenses",
+          "meaning": "費用、開支",
+          "synonyms": [
+            "costs; expenditures",
+            "outlays; spending"
+          ],
+          "family": "expense; expensive",
+          "sentence": "According to a recent report by the BBC, political figures often face public scrutiny regarding travel expenses."
+        },
+        {
+          "term": "flights",
+          "pos": "noun",
+          "collocations": "business flights; international flights",
+          "meaning": "航班",
+          "synonyms": [
+            "air travel; journeys",
+            "trips; connections"
+          ],
+          "family": "flight",
+          "sentence": "In this case, records show that Nandy incurred substantial costs for business class flights to the World Cup."
+        },
+        {
+          "term": "expense",
+          "pos": "noun",
+          "collocations": "total expense; major expense",
+          "meaning": "費用、支出",
+          "synonyms": [
+            "cost; expenditure",
+            "outlay; charge"
+          ],
+          "family": "expenses; expensive",
+          "sentence": "The total expense reached twenty-five thousand pounds, drawing attention from various groups."
+        },
+        {
+          "term": "disclosure",
+          "pos": "noun",
+          "collocations": "official disclosure; public disclosure",
+          "meaning": "披露、透露",
+          "synonyms": [
+            "revelation; release",
+            "exposure; announcement"
+          ],
+          "family": "disclose",
+          "sentence": "This revelation came to light following a Freedom of Information disclosure."
+        },
+        {
+          "term": "spending",
+          "pos": "noun",
+          "collocations": "government spending; public spending",
+          "meaning": "花費、開支",
+          "synonyms": [
+            "expenditure; outlays",
+            "costs; consumption"
+          ],
+          "family": "spend; spender",
+          "sentence": "Such disclosures frequently expose official spending habits and government operations."
+        },
+        {
+          "term": "transparency",
+          "pos": "noun",
+          "collocations": "ensure transparency; corporate transparency",
+          "meaning": "透明度",
+          "synonyms": [
+            "openness; clarity",
+            "visibility; candor"
+          ],
+          "family": "transparent; transparently",
+          "sentence": "Citizens and media outlets closely examine these documents to ensure transparency and accountability."
+        },
+        {
+          "term": "discussion",
+          "pos": "noun",
+          "collocations": "political discussion; public discussion",
+          "meaning": "討論",
+          "synonyms": [
+            "debate; conversation",
+            "talks; dialogue"
+          ],
+          "family": "discuss",
+          "sentence": "The current political discussion follows a previous controversy involving similar flights taken by Scottish First Minister John Swinney."
+        },
+        {
+          "term": "controversy",
+          "pos": "noun",
+          "collocations": "major controversy; political controversy",
+          "meaning": "爭議",
+          "synonyms": [
+            "dispute; debate",
+            "argument; disagreement"
+          ],
+          "family": "controversial",
+          "sentence": "The current political discussion follows a previous controversy involving similar flights taken by Scottish First Minister John Swinney."
+        },
+        {
+          "term": "debate",
+          "pos": "noun",
+          "collocations": "public debate; political debate",
+          "meaning": "辯論、討論",
+          "synonyms": [
+            "discussion; argument",
+            "controversy; dispute"
+          ],
+          "family": "debate",
+          "sentence": "Observers note that leaders traveling in premium cabins often trigger public debate about the appropriate use of public funds."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "According to the recent report, political figures often face public scrutiny regarding travel ________.",
+          "options": [
+            "expense",
+            "expenses",
+            "expensive",
+            "expensively"
+          ],
+          "answer": "B",
+          "locator": "名詞複數與複合名詞用法",
+          "explanation": "句意表示「旅行費用」，travel expenses 為固定商業片語，且前面沒有冠詞時常用複數名詞表示各項開支，故選 (B)。"
+        },
+        {
+          "prompt": "The total expense reached twenty-five thousand pounds, ________ attention from various groups.",
+          "options": [
+            "draw",
+            "drew",
+            "drawing",
+            "drawn"
+          ],
+          "answer": "C",
+          "locator": "分詞構句表結果",
+          "explanation": "句子前半部已有完整動詞 reached，空格處應用現在分詞 drawing 表導出自然結果的附帶狀況，故選 (C)。"
+        },
+        {
+          "prompt": "Citizens and media outlets closely examine these documents to ensure transparency and ________.",
+          "options": [
+            "account",
+            "accountant",
+            "accountability",
+            "accountable"
+          ],
+          "answer": "C",
+          "locator": "對等連接詞與詞性平行",
+          "explanation": "and 連接兩個名詞，前面 transparency 是名詞，因此後面也必須接名詞 accountability（當責、問責），故選 (C)。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Travel Policy",
+        "passage": "To all department heads,\n\nWe would like to remind everyone about our updated travel guidelines. Recently, public scrutiny regarding travel expenses has increased significantly. Therefore, all staff members must review their upcoming travel plans 【1】 ensure full compliance.\n\nFirst, any business class flights require prior approval from the finance director. Submitting your requests early will help us maintain complete financial 【2】.\n\nSecond, please attach all original receipts to your expense reports. Missing receipts may cause delays in your reimbursement process. We appreciate your cooperation in maintaining strict 【3】.\n\nIf you have any questions concerning these rules, please contact the administrative office. Thank you for your continued dedication and 【4】.\n\nBest regards,\nOperations Management",
+        "questions": [
+          {
+            "prompt": "Choose the best word for 【1】.",
+            "options": [
+              "so",
+              "to",
+              "for",
+              "at"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"must review their upcoming travel plans 【1】 ensure\"",
+            "explanation": "表示「為了確保全面合規」，需使用不定詞 to 引出目的，故選 (B)。"
+          },
+          {
+            "prompt": "Choose the best word for 【2】.",
+            "options": [
+              "transparent",
+              "transparency",
+              "transparently",
+              "transpire"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"financial 【2】\"",
+            "explanation": "形容詞 financial 後面需接名詞，選項中 transparency 為名詞，意指「財務透明」，故選 (C)。"
+          },
+          {
+            "prompt": "Choose the best word for 【3】.",
+            "options": [
+              "account",
+              "accountable",
+              "accountability",
+              "accountably"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"strict 【3】\"",
+            "explanation": "形容詞 strict 後面需接名詞，accountability 意指「當責性／問責制」，符合上下文，故選 (C)。"
+          },
+          {
+            "prompt": "Choose the best word for 【4】.",
+            "options": [
+              "support",
+              "supporting",
+              "supporter",
+              "supported"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"dedication and 【4】\"",
+            "explanation": "and 連接名詞 dedication 與另一個名詞，support 在此作名詞表「支持」，故選 (A)。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following questions.",
+        "questions": [
+          {
+            "prompt": "How much did Nandy's flights to the World Cup cost according to the report?",
+            "options": [
+              "£2,500",
+              "£25,000",
+              "£50,000",
+              "£20,000"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The total expense reached twenty-five thousand pounds\"",
+            "explanation": "文章第一段明確指出總費用達到了兩萬五千英鎊（twenty-five thousand pounds），故選 (B)。"
+          },
+          {
+            "prompt": "How was this travel information revealed?",
+            "options": [
+              "Through a Freedom of Information disclosure",
+              "Through a direct leak from the airline",
+              "Through a social media post by Nandy",
+              "Through an internal company audit"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"following a Freedom of Information disclosure\"",
+            "explanation": "文章第二段指出這項揭露是在資訊自由法披露後曝光的，故選 (A)。"
+          },
+          {
+            "prompt": "Whose previous flights were involved in a similar prior controversy?",
+            "options": [
+              "John Swinney's",
+              "The Prime Minister's",
+              "The Finance Director's",
+              "An anonymous journalist's"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"similar flights taken by Scottish First Minister John Swinney\"",
+            "explanation": "文章第三段提到此前的爭議涉及蘇格蘭首席部長約翰·斯威尼（John Swinney）所搭乘的類似航班，故選 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9872g0z686o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "AI Bots Making Phone Calls for Humans",
+      "summary": "AI機器人正代表人類撥打數以百萬計的電話，但專家提出了一項警告。",
+      "english": [
+        "Artificial intelligence systems are now handling phone calls for millions of users worldwide. These automated agents interact with businesses and service providers on behalf of individuals. Many people adopt these tools to save time and manage daily communications.",
+        "However, this rapid growth brings significant risks and challenges. Experts have issued urgent warnings regarding privacy, security, and potential misuse. The widespread use of automated callers creates new problems for customer service systems and traditional telephone networks.",
+        "As technology continues to advance, society must carefully evaluate these developments. Industry leaders and policymakers are discussing proper regulations to ensure safe operations. Future updates will likely introduce stricter guidelines for artificial intelligence applications."
+      ],
+      "translation": [
+        "人工智慧系統目前正在為全球數百萬用戶處理電話。這些自動化代理人代表個人與企業及服務提供者互動。許多人採用這些工具來節省時間並管理日常通訊。",
+        "然而，這種快速增長帶來了重大的風險與挑戰。專家們針對隱私、安全及潛在的誤用發出了緊急警告。自動撥號器的廣泛使用為客服系統和傳統電話網路帶來了新問題。",
+        "隨著技術持續進步，社會必須審慎評估這些發展。業界領袖與政策制定者正在討論適當的規章以確保安全運作。未來的更新可能會為人工智慧應用程式引入更嚴格的指南。"
+      ],
+      "vocabulary": [
+        {
+          "term": "systems",
+          "pos": "noun",
+          "collocations": "computer systems; operating systems",
+          "meaning": "系統",
+          "synonyms": [
+            "networks; structures",
+            "frameworks; methods"
+          ],
+          "family": "system; systematic; systematically",
+          "sentence": "Artificial intelligence systems are now handling phone calls for millions of users worldwide."
+        },
+        {
+          "term": "users",
+          "pos": "noun",
+          "collocations": "active users; system users",
+          "meaning": "使用者",
+          "synonyms": [
+            "customers; clients",
+            "consumers; subscribers"
+          ],
+          "family": "use; user; useful",
+          "sentence": "Artificial intelligence systems are now handling phone calls for millions of users worldwide."
+        },
+        {
+          "term": "agents",
+          "pos": "noun",
+          "collocations": "automated agents; travel agents",
+          "meaning": "代理人；經紀人",
+          "synonyms": [
+            "representatives; deputies",
+            "brokers; middlemen"
+          ],
+          "family": "agent; agency; agenda",
+          "sentence": "These automated agents interact with businesses and service providers on behalf of individuals."
+        },
+        {
+          "term": "businesses",
+          "pos": "noun",
+          "collocations": "local businesses; business partners",
+          "meaning": "企業；商業",
+          "synonyms": [
+            "companies; enterprises",
+            "firms; corporations"
+          ],
+          "family": "business; busy; busily",
+          "sentence": "These automated agents interact with businesses and service providers on behalf of individuals."
+        },
+        {
+          "term": "individuals",
+          "pos": "noun",
+          "collocations": "private individuals; multiple individuals",
+          "meaning": "個人",
+          "synonyms": [
+            "persons; people",
+            "citizens; humans"
+          ],
+          "family": "individual; individuality; individually",
+          "sentence": "These automated agents interact with businesses and service providers on behalf of individuals."
+        },
+        {
+          "term": "challenges",
+          "pos": "noun",
+          "collocations": "major challenges; facing challenges",
+          "meaning": "挑戰",
+          "synonyms": [
+            "difficulties; obstacles",
+            "problems; trials"
+          ],
+          "family": "challenge; challenging; challenger",
+          "sentence": "However, this rapid growth brings significant risks and challenges."
+        },
+        {
+          "term": "warnings",
+          "pos": "noun",
+          "collocations": "urgent warnings; issue warnings",
+          "meaning": "警告",
+          "synonyms": [
+            "alerts; cautions",
+            "notices; notifications"
+          ],
+          "family": "warn; warning; warningly",
+          "sentence": "Experts have issued urgent warnings regarding privacy, security, and potential misuse."
+        },
+        {
+          "term": "society",
+          "pos": "noun",
+          "collocations": "modern society; civil society",
+          "meaning": "社會",
+          "synonyms": [
+            "community; public",
+            "population; civilization"
+          ],
+          "family": "society; social; socially",
+          "sentence": "As technology continues to advance, society must carefully evaluate these developments."
+        },
+        {
+          "term": "regulations",
+          "pos": "noun",
+          "collocations": "strict regulations; safety regulations",
+          "meaning": "規章；法規",
+          "synonyms": [
+            "rules; laws",
+            "policies; guidelines"
+          ],
+          "family": "regulate; regulation; regulatory",
+          "sentence": "Industry leaders and policymakers are discussing proper regulations to ensure safe operations."
+        },
+        {
+          "term": "applications",
+          "pos": "noun",
+          "collocations": "software applications; mobile applications",
+          "meaning": "應用程式；申請",
+          "synonyms": [
+            "programs; software",
+            "uses; utilities"
+          ],
+          "family": "apply; application; applicant",
+          "sentence": "Future updates will likely introduce stricter guidelines for artificial intelligence applications."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Artificial intelligence systems are now handling phone calls for millions of users ------.",
+          "options": [
+            "global",
+            "globally",
+            "globalize",
+            "globalization"
+          ],
+          "answer": "B",
+          "locator": "副詞修飾動詞片語",
+          "explanation": "空格處用來修飾前面的動詞片語 handling phone calls，因此需要副詞 globally（全球地）。選項 A 是形容詞，選項 C 是動詞，選項 D 是名詞，故選 B。"
+        },
+        {
+          "prompt": "Experts have issued urgent warnings ------ privacy, security, and potential misuse.",
+          "options": [
+            "regards",
+            "regarding",
+            "regard",
+            "regarded"
+          ],
+          "answer": "B",
+          "locator": "介系詞的用法",
+          "explanation": "句子已有主要動詞 have issued，空格處需要介系詞或分詞來引導受詞 privacy。regarding 作為介系詞時意指「關於」，符合語意與文法結構，故選 B。"
+        },
+        {
+          "prompt": "As technology continues ------, society must carefully evaluate these developments.",
+          "options": [
+            "advancing",
+            "advanced",
+            "advance",
+            "advancement"
+          ],
+          "answer": "A",
+          "locator": "動詞 continue 的受詞變化",
+          "explanation": "動詞 continue 後方常接不定詞（to advance）或動名詞（advancing）表示持續進行某事。選項 A 的 advancing 符合文法與語意，故選 A。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on AI Phone Assistants",
+        "passage": "To all staff members: Please be advised that our customer service department is experiencing high volumes of calls handled by AI bots. 【1】 of these automated calls requires proper verification procedures. Supervisors ask all employees to remain vigilant against potential security risks. 【2】 you receive a suspicious call, please report it immediately. Management will provide further updates as 【3】 policy guidelines change. Thank you for your cooperation and dedication to maintaining high security 【4】.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "Each",
+              "All",
+              "Both",
+              "Few"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 of these automated calls\"",
+            "explanation": "後面接單數動詞 requires，因此前方代名詞必須是單數的 Each（每一個），故選 A。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "Unless",
+              "If",
+              "Although",
+              "Because"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【2】 you receive a suspicious call\"",
+            "explanation": "語意表示假設條件「如果您收到可疑電話」，因此需使用連接詞 If，故選 B。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "our",
+              "we",
+              "us",
+              "ours"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"as 【4】 policy guidelines change\" (註: 依據文章脈絡為 policy guidelines)",
+            "explanation": "空格後方為名詞 policy guidelines，前方需要所有格修飾，故選所有格形容詞 our（我們的）。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "standards",
+              "standardize",
+              "standard",
+              "standardized"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"high security 【4】\"",
+            "explanation": "形容詞 security 後方需要名詞來構成複合名詞片語。standards（標準）為複數名詞，符合語意，故選 A。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the passage and answer the reading comprehension questions based on the text.",
+        "questions": [
+          {
+            "prompt": "What are artificial intelligence systems currently doing for millions of users?",
+            "options": [
+              "Repairing broken telephone lines",
+              "Handling phone calls",
+              "Selling mobile phones",
+              "Writing customer service software"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"handling phone calls for millions of users worldwide\"",
+            "explanation": "根據第一段第一句提到人工智慧系統目前正在為全球數百萬用戶處理電話，因此選 B。"
+          },
+          {
+            "prompt": "What have experts issued regarding the use of automated callers?",
+            "options": [
+              "Financial rewards",
+              "Employment contracts",
+              "Urgent warnings",
+              "Software updates"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"Experts have issued urgent warnings regarding privacy\"",
+            "explanation": "根據第二段第二句指出，專家已針對隱私、安全及潛在誤用發出緊急警告，故選 C。"
+          },
+          {
+            "prompt": "What are industry leaders and policymakers discussing?",
+            "options": [
+              "Proper regulations",
+              "New smartphone designs",
+              "Lower telephone rates",
+              "Customer service training"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"discussing proper regulations to ensure safe operations\"",
+            "explanation": "根據第三段第二句，業界領袖與政策制定者正在討論適當的規章以確保安全運作，故選 A。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-19": {
     "finance": {
       "title": "Late Christmas Shopping Surge Essential for Retailers",
