@@ -1,4 +1,819 @@
 {
+  "2026-12-21": {
+    "finance": {
+      "title": "Iranian Regulators Prohibit Retail Sales of GTA 6 Over Content Concerns",
+      "summary": "伊朗主管機關因遊戲內容涉及暴力、裸露及被認為不適合兒童的非傳統人際關係，已正式禁止銷售電子遊戲《俠盜獵車手 6》。",
+      "english": [
+        "Officials in Iran have officially banned the commercial sale of the upcoming video game GTA 6 across the country. The decision was announced by the national gaming regulator following an official evaluation of the product's themes. Authorities confirmed that the prohibition directly targets commercial distribution within domestic retail and digital markets.",
+        "According to regulatory statements, the restriction was implemented primarily due to concerns regarding intense violence and graphic nudity. In addition, the gaming authority emphasized that the title depicts unconventional relationships deemed wholly unsuitable for younger audiences. Regulators maintained that these specific elements conflict with the country's established standards for youth protection.",
+        "The regulatory intervention effectively prevents retail vendors from distributing the title legally to local consumers. Industry observers note that such regulatory actions can affect revenue projections for digital entertainment imports in regional markets. Meanwhile, market distributors are expected to comply with the official restriction to avoid regulatory penalties."
+      ],
+      "translation": [
+        "伊朗官方已正式在全國範圍內禁止即將推出的電子遊戲《俠盜獵車手 6》之商業銷售。該決定是由國家遊戲監管機構在對該產品的主題進行官方評估後宣布的。當局證實，該禁令直接針對國內零售和數位市場內的商業分銷。",
+        "根據監管機構的聲明，實施該項限制主要是出於對劇烈暴力和露骨裸露內容的擔憂。此外，遊戲主管機關強調，該遊戲描繪了被認為完全不適合年輕受眾的非傳統關係。監管機構堅持認為，這些特定元素與該國既定的青少年保護標準相衝突。",
+        "這項監管干預措施有效地阻止了零售商合法地將該遊戲分銷給當地消費者。產業觀察家指出，此類監管行動可能會影響區域市場中數位娛樂進口商品的營收預測。同時，市場分銷商預計將遵守官方限制，以避免遭受監管處罰。"
+      ],
+      "vocabulary": [
+        {
+          "term": "commercial",
+          "pos": "adj.",
+          "collocations": "commercial sale; commercial distribution",
+          "meaning": "商業的；商務的",
+          "synonyms": [
+            "business; mercantile",
+            "trade; market"
+          ],
+          "family": "commerce; commercially",
+          "sentence": "Officials in Iran have officially banned the commercial sale of the upcoming video game GTA 6 across the country."
+        },
+        {
+          "term": "regulator",
+          "pos": "n.",
+          "collocations": "gaming regulator; industry regulator",
+          "meaning": "監管機構；管理者",
+          "synonyms": [
+            "supervisor; monitor",
+            "controller; authority"
+          ],
+          "family": "regulate; regulation; regulatory",
+          "sentence": "The decision was announced by the national gaming regulator following an official evaluation of the product's themes."
+        },
+        {
+          "term": "evaluation",
+          "pos": "n.",
+          "collocations": "official evaluation; performance evaluation",
+          "meaning": "評估；審查",
+          "synonyms": [
+            "assessment; appraisal",
+            "review; examination"
+          ],
+          "family": "evaluate; evaluative",
+          "sentence": "The decision was announced by the national gaming regulator following an official evaluation of the product's themes."
+        },
+        {
+          "term": "prohibition",
+          "pos": "n.",
+          "collocations": "strict prohibition; official prohibition",
+          "meaning": "禁令；禁止",
+          "synonyms": [
+            "ban; restriction",
+            "embargo; veto"
+          ],
+          "family": "prohibit; prohibitive; prohibitively",
+          "sentence": "Authorities confirmed that the prohibition directly targets commercial distribution within domestic retail and digital markets."
+        },
+        {
+          "term": "distribution",
+          "pos": "n.",
+          "collocations": "commercial distribution; digital distribution",
+          "meaning": "分銷；經銷",
+          "synonyms": [
+            "delivery; allocation",
+            "supply; circulation"
+          ],
+          "family": "distribute; distributor; distributive",
+          "sentence": "Authorities confirmed that the prohibition directly targets commercial distribution within domestic retail and digital markets."
+        },
+        {
+          "term": "violence",
+          "pos": "n.",
+          "collocations": "intense violence; graphic violence",
+          "meaning": "暴力",
+          "synonyms": [
+            "brutality; force",
+            "aggression; ferocity"
+          ],
+          "family": "violent; violently",
+          "sentence": "According to regulatory statements, the restriction was implemented primarily due to concerns regarding intense violence and graphic nudity."
+        },
+        {
+          "term": "unsuitable",
+          "pos": "adj.",
+          "collocations": "wholly unsuitable; unsuitable for children",
+          "meaning": "不適合的；不恰當的",
+          "synonyms": [
+            "inappropriate; unfit",
+            "improper; inadequate"
+          ],
+          "family": "suit; suitable; suitably",
+          "sentence": "In addition, the gaming authority emphasized that the title depicts unconventional relationships deemed wholly unsuitable for younger audiences."
+        },
+        {
+          "term": "intervention",
+          "pos": "n.",
+          "collocations": "regulatory intervention; market intervention",
+          "meaning": "干預；介入",
+          "synonyms": [
+            "involvement; interference",
+            "mediation; intercession"
+          ],
+          "family": "intervene; interventional",
+          "sentence": "The regulatory intervention effectively prevents retail vendors from distributing the title legally to local consumers."
+        },
+        {
+          "term": "consumers",
+          "pos": "n.",
+          "collocations": "local consumers; target consumers",
+          "meaning": "消費者；客戶",
+          "synonyms": [
+            "buyers; customers",
+            "purchasers; clients"
+          ],
+          "family": "consume; consumption; consumerism",
+          "sentence": "The regulatory intervention effectively prevents retail vendors from distributing the title legally to local consumers."
+        },
+        {
+          "term": "penalties",
+          "pos": "n.",
+          "collocations": "regulatory penalties; financial penalties",
+          "meaning": "罰款；處罰",
+          "synonyms": [
+            "fines; sanctions",
+            "punishments; forfeits"
+          ],
+          "family": "penal; penalize",
+          "sentence": "Meanwhile, market distributors are expected to comply with the official restriction to avoid regulatory penalties."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The regional trade office affirmed that any merchant attempting unauthorized importation of the title will face severe financial _______.",
+          "options": [
+            "penalty",
+            "penalties",
+            "penalize",
+            "penalizing"
+          ],
+          "answer": "B",
+          "locator": "face severe financial _______ [Noun phrase after adjective]",
+          "explanation": "形容詞 financial 後方需要名詞作為動詞 face 的受詞。此處 penalties 為可數名詞複數型，合乎語意與語法搭配；penalty 為單數可數名詞，前面缺乏冠詞，故選 B。"
+        },
+        {
+          "prompt": "Local entertainment retailers must immediately _______ with all official directives issued by the national licensing agency.",
+          "options": [
+            "comply",
+            "compliance",
+            "compliant",
+            "complying"
+          ],
+          "answer": "A",
+          "locator": "must immediately _______ with [Modal auxiliary verb + base verb]",
+          "explanation": "助動詞 must 加上副詞 immediately 後，必須接原形動詞。搭配介係詞 with 的常用商業片語為 comply with（遵守），故選 A。"
+        },
+        {
+          "prompt": "The agency conducted a rigorous _______ of digital software products to guarantee youth safety standards across regional markets.",
+          "options": [
+            "evaluates",
+            "evaluated",
+            "evaluation",
+            "evaluative"
+          ],
+          "answer": "C",
+          "locator": "conducted a rigorous _______ of [Noun phrase after adjective]",
+          "explanation": "不定冠詞 a 及形容詞 rigorous 後方需要單數名詞作為動詞 conducted 的受詞。名詞 evaluation（評估、審查）符合文意與文法結構，故選 C。"
+        }
+      ],
+      "part6": {
+        "title": "Notice of Immediate Import Compliance",
+        "passage": "To All Branch Managers,\n\nPlease be advised that our regional compliance office has updated our catalog distribution policy following recent state announcements. The national gaming regulator has enacted a comprehensive ban on GTA 6 due to concerns regarding violence, nudity, and unconventional relationships. Consequently, all scheduled local shipments and pre-orders must be suspended 【1】.\n\nAll store supervisors are instructed to conduct an immediate inventory check. You must ensure that no promotional assets or physical copies are displayed in public retail spaces. Failure to obey this governmental directive could result in substantial legal 【2】 for our enterprise.\n\n【3】. Our regional supply coordinators are already working with our logistics partners to redirect affected inventory toward other authorized overseas markets.\n\nWe appreciate your rapid cooperation in maintaining full regulatory 【4】 during this transition period.\n\nSincerely,\nDepartment of Retail Operations",
+        "questions": [
+          {
+            "prompt": "Choose the best word to fill in blank 【1】.",
+            "options": [
+              "completely",
+              "complete",
+              "completing",
+              "completion"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"must be suspended 【1】\"",
+            "explanation": "被動語態動詞片語 must be suspended 後方需要副詞 completely 來修飾動詞，表示「完全暫停」，故選 A。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【2】.",
+            "options": [
+              "penalties",
+              "benefits",
+              "rewards",
+              "agreements"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"could result in substantial legal 【2】\"",
+            "explanation": "未遵守政府禁令（Failure to obey this governmental directive）會引發法律處罰。penalties（處罰、罰鍰）符合商業管理情境，故選 A。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill in blank 【3】.",
+            "options": [
+              "We will continue to sell remaining stock to domestic customers without changes.",
+              "Further instructions regarding product reallocation will be shared shortly.",
+              "Customer demand for video games has declined significantly this quarter.",
+              "The state regulator plans to remove all product restrictions next week."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"【3】. Our regional supply coordinators are already working with our logistics partners to redirect affected inventory\"",
+            "explanation": "空格後文提到供應協調員正在與物流夥伴合作重新調配受影響的庫存（redirect affected inventory），因此選項 B「關於產品重新分配的進一步指示將於近期公布」具有最順暢的承上啟下關聯。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【4】.",
+            "options": [
+              "compliance",
+              "comply",
+              "complied",
+              "compliant"
+            ],
+            "answer": "A",
+            "locator": "第 4 段 \"maintaining full regulatory 【4】\"",
+            "explanation": "形容詞 full 及 regulatory 後方需要名詞。compliance（合規、遵守）在此與 maintain 搭配，形成 maintain compliance（維持法規遵循），故選 A。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news article.",
+        "questions": [
+          {
+            "prompt": "Why was the commercial sale of GTA 6 banned in Iran?",
+            "options": [
+              "The publisher failed to submit tax documents on time.",
+              "Regulators cited concerns over violence, nudity, and relationship depictions.",
+              "The local price exceeded national consumer protection limits.",
+              "The domestic distribution network experienced logistics delays."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"primarily due to concerns regarding intense violence and graphic nudity\"",
+            "explanation": "根據第二段，限制實施的主因是考量該遊戲含有劇烈暴力、露骨裸露以及被認為不適合年輕受眾的非傳統關係，因此選項 B 為正確答案。"
+          },
+          {
+            "prompt": "Which party announced the restriction on the video game?",
+            "options": [
+              "A regional shipping company",
+              "An international retail association",
+              "The national gaming regulator",
+              "A foreign consumer advocacy board"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"The decision was announced by the national gaming regulator\"",
+            "explanation": "第一段明確指出，該項決定是由「national gaming regulator」（國家遊戲監管機構）在對產品評估後正式宣布的，故選 C。"
+          },
+          {
+            "prompt": "What are market distributors expected to do according to the article?",
+            "options": [
+              "Comply with the official ban to avoid regulatory penalties",
+              "Launch an appeal to reverse the gaming regulator's decision",
+              "Lower their retail prices to clear existing warehouse stock",
+              "Expand advertisement campaigns across overseas markets"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"market distributors are expected to comply with the official restriction to avoid regulatory penalties\"",
+            "explanation": "第三段末句明確提到，市場分銷商預計將配合遵守該官方限制（comply with the official restriction），以避免受到監管裁罰（avoid regulatory penalties），故選 A。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "No 10 Demands End to Criticisms Over Lords Plan",
+      "summary": "英國政府發布聲明表示，針對國王推動上議院改革計畫的批評必須停止，此前保守黨曾要求對匿名政府消息來源的批評展開調查。",
+      "english": [
+        "Number 10 has stated firmly that briefings against the King regarding the proposed Lords plan must stop immediately. This development follows recent tensions surrounding reported criticisms from an unnamed government source.",
+        "The Conservatives previously called for a formal investigation after the monarch faced criticism. Officials at Downing Street emphasized the need to protect the institution from ongoing political disputes.",
+        "Government representatives insist that constructive cooperation remains the priority. They urge all political actors to maintain proper respect for the royal office as legislative debates continue."
+      ],
+      "translation": [
+        "唐寧街十號堅決表示，針對國王有關上議院計畫的簡報批評必須立即停止。這一事態發展出現在針對來自匿名政府消息來源之報導批評的近期緊張局勢之後。",
+        "在君主面臨批評之後，保守黨先前曾呼籲展開正式調查。唐寧街的官員強調了保護該機構免受持續政治爭端影響的必要性。",
+        "政府代表堅持認為，建設性合作仍然是優先事項。他們敦促所有政治參與者在立法辯論持續進行的同時，對王室辦公室保持適當的尊重。"
+      ],
+      "vocabulary": [
+        {
+          "term": "briefing",
+          "pos": "noun",
+          "collocations": "press briefing; media briefing",
+          "meaning": "簡報；情況介紹",
+          "synonyms": [
+            "meeting; conference",
+            "update; report"
+          ],
+          "family": "brief; briefly; briefed",
+          "sentence": "Number 10 has stated firmly that briefings against the King regarding the proposed Lords plan must stop immediately."
+        },
+        {
+          "term": "proposed",
+          "pos": "adjective",
+          "collocations": "proposed plan; proposed change",
+          "meaning": "擬議中的；被提議的",
+          "synonyms": [
+            "suggested; planned",
+            "intended; projected"
+          ],
+          "family": "propose; proposal",
+          "sentence": "Number 10 has stated firmly that briefings against the King regarding the proposed Lords plan must stop immediately."
+        },
+        {
+          "term": "development",
+          "pos": "noun",
+          "collocations": "recent development; new development",
+          "meaning": "事態發展；進展",
+          "synonyms": [
+            "event; occurrence",
+            "progress; evolution"
+          ],
+          "family": "develop; developing",
+          "sentence": "This development follows recent tensions surrounding reported criticisms from an unnamed government source."
+        },
+        {
+          "term": "investigation",
+          "pos": "noun",
+          "collocations": "formal investigation; launch investigation",
+          "meaning": "調查",
+          "synonyms": [
+            "inquiry; probe",
+            "examination; check"
+          ],
+          "family": "investigate; investigative",
+          "sentence": "The Conservatives previously called for a formal investigation after the monarch faced criticism."
+        },
+        {
+          "term": "institution",
+          "pos": "noun",
+          "collocations": "financial institution; public institution",
+          "meaning": "機構；體制",
+          "synonyms": [
+            "organization; establishment",
+            "body; foundation"
+          ],
+          "family": "institute; institutional",
+          "sentence": "Officials at Downing Street emphasized the need to protect the institution from ongoing political disputes."
+        },
+        {
+          "term": "dispute",
+          "pos": "noun",
+          "collocations": "political dispute; labor dispute",
+          "meaning": "爭端；紛爭",
+          "synonyms": [
+            "conflict; argument",
+            "controversy; disagreement"
+          ],
+          "family": "disputant; disputatious",
+          "sentence": "Officials at Downing Street emphasized the need to protect the institution from ongoing political disputes."
+        },
+        {
+          "term": "representative",
+          "pos": "noun",
+          "collocations": "government representative; sales representative",
+          "meaning": "代表",
+          "synonyms": [
+            "delegate; agent",
+            "spokesperson; envoy"
+          ],
+          "family": "represent; representation",
+          "sentence": "Government representatives insist that constructive cooperation remains the priority."
+        },
+        {
+          "term": "cooperation",
+          "pos": "noun",
+          "collocations": "constructive cooperation; close cooperation",
+          "meaning": "合作；配合",
+          "synonyms": [
+            "collaboration; teamwork",
+            "partnership; alliance"
+          ],
+          "family": "cooperate; cooperative",
+          "sentence": "Government representatives insist that constructive cooperation remains the priority."
+        },
+        {
+          "term": "priority",
+          "pos": "noun",
+          "collocations": "top priority; main priority",
+          "meaning": "優先事項；首要任務",
+          "synonyms": [
+            "focus; preference",
+            "urgency; precedence"
+          ],
+          "family": "prioritize; prior",
+          "sentence": "Government representatives insist that constructive cooperation remains the priority."
+        },
+        {
+          "term": "respect",
+          "pos": "noun",
+          "collocations": "proper respect; mutual respect",
+          "meaning": "尊重；敬意",
+          "synonyms": [
+            "regard; admiration",
+            "esteem; deference"
+          ],
+          "family": "respectful; respectable",
+          "sentence": "They urge all political actors to maintain proper respect for the royal office as legislative debates continue."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Number 10 has stated firmly that briefings against the King regarding the proposed Lords plan must stop ______.",
+          "options": [
+            "immediate",
+            "immediately",
+            "immediacy",
+            "immigrant"
+          ],
+          "answer": "B",
+          "locator": "副詞修飾動詞 stop",
+          "explanation": "空格處需要修飾動詞 stop，表「立刻停止」，因此應使用副詞 immediately。"
+        },
+        {
+          "prompt": "The Conservatives previously called for a formal investigation ______ the monarch faced criticism.",
+          "options": [
+            "after",
+            "during",
+            "while",
+            "since"
+          ],
+          "answer": "A",
+          "locator": "連接詞引導時間子句",
+          "explanation": "句意表示保守黨在君主面臨批評「之後」呼籲調查，引導完整子句 the monarch faced criticism 的適當連接詞為 after。"
+        },
+        {
+          "prompt": "Government representatives insist that constructive cooperation ______ the priority.",
+          "options": [
+            "remain",
+            "remains",
+            "remaining",
+            "remained"
+          ],
+          "answer": "B",
+          "locator": "主詞與現在式動詞的一致性",
+          "explanation": "主詞 constructive cooperation 為不可數單數名詞，且敘述現在的事實，動詞需使用現在式單數 remains。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Political Policy",
+        "passage": "To all staff members. We are writing to remind everyone regarding our communication protocols. Official statements must always reflect accuracy and professional standards. Any unauthorized remarks regarding 【1】 initiatives will face immediate review. We ask all departments to 【2】 strict compliance with these guidelines. Furthermore, supervisors will conduct brief training sessions to clarify our policies. Please ensure your attendance is recorded. We appreciate your cooperation as we navigate these administrative 【3】 together. Thank you for your continued dedication and hard work. Should you have any questions, please contact the administrative office 【4】.",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 【1】.",
+            "options": [
+              "governmental",
+              "govern",
+              "government",
+              "governor"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Any unauthorized remarks regarding 【1】 initiatives\"",
+            "explanation": "空格前為介系詞 regarding，後接名词 initiatives，故需形容詞 governmental 修飾政策倡議。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【2】.",
+            "options": [
+              "maintain",
+              "maintains",
+              "maintaining",
+              "maintained"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"ask all departments to 【2】 strict compliance\"",
+            "explanation": "句型為 ask someone to do something，故需使用原形動詞 maintain。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【3】.",
+            "options": [
+              "challenge",
+              "challenges",
+              "challenged",
+              "challenging"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"administrative 【3】 together\"",
+            "explanation": "形容詞 administrative 修飾複數名詞 challenges，表示行政挑戰。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【4】.",
+            "options": [
+              "direct",
+              "directly",
+              "direction",
+              "director"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"contact the administrative office 【4】\"",
+            "explanation": "空格用來修飾動詞片語 contact the administrative office，故需使用副詞 directly。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did Number 10 state about briefings against the King?",
+            "options": [
+              "They should be expanded.",
+              "They must stop immediately.",
+              "They are confidential.",
+              "They require funding."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"must stop immediately\"",
+            "explanation": "文章第一段明確指出，針對國王的簡報批評必須立即停止。"
+          },
+          {
+            "prompt": "Who called for a formal investigation after the monarch faced criticism?",
+            "options": [
+              "The Conservatives",
+              "The Labour Party",
+              "Foreign diplomats",
+              "Independent journalists"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"The Conservatives previously called for a formal investigation\"",
+            "explanation": "文章第二段指出，在君主面臨批評之後，保守黨曾呼籲進行正式調查。"
+          },
+          {
+            "prompt": "What do government representatives insist remains the priority?",
+            "options": [
+              "Financial reform",
+              "Legislative delay",
+              "Constructive cooperation",
+              "Public election"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"constructive cooperation remains the priority\"",
+            "explanation": "文章第三段提及，政府代表堅稱建設性合作仍然是首要任務。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Exam Pressure and Tragedy in South Korea",
+      "summary": "韓國學習教練李振宇（Lee Jin-woo）在考試成績優異引發AI作弊懷疑後被發現死亡，這起事件凸顯了考試對南韓年輕人未來命運的巨大影響。",
+      "english": [
+        "The stunning exam results achieved by a young scholar sparked immediate suspicions of artificial intelligence cheating among observers. Because standardized testing remains a critical determinant of career paths in South Korea, such achievements often draw intense scrutiny from the public and academic authorities alike. Observers noted that exceptional academic scores can sometimes trigger unexpected controversy rather than pure celebration.",
+        "Tragically, shortly after these events unfolded, the individual at the center of the controversy was found dead. The sudden and devastating loss immediately cast a bright spotlight on the immense pressure placed on students within the educational system. Many educational experts pointed out that the pursuit of perfection often takes a severe toll on the mental well-being of young scholars.",
+        "This heartbreaking incident has reignited urgent national discussions regarding the massive role that examinations play in determining young Koreans' futures. Community leaders and educators are now calling for a comprehensive evaluation of testing standards and student support networks. The ongoing dialogue highlights an urgent need to reform competitive academic structures to prevent future tragedies."
+      ],
+      "translation": [
+        "一位年輕學者取得的驚人考試成績，引起了觀察家對人工智慧作弊的立即懷疑。由於標準化測驗仍然是南韓職涯發展的關鍵決定因素，此類成就往往會引起公眾和學術當局的強烈審查。觀察家指出，傑出的學術成績有時會引發意料之外的爭議，而非單純的慶祝。",
+        "不幸的是，在這些事件發展後不久，身處爭議中心的個人被發現已經死亡。這場突如其來且毀滅性的損失，立即將聚光燈投向了教育體系內學生所承受的巨大壓力。許多教育專家指出，對完美的追求往往會對年輕學者的心理健康造成嚴重損害。",
+        "這起令人心碎的事件重新點燃了全國對於考試在決定南韓年輕人未來中扮演巨大角色的緊急討論。社區領袖和教育工作者現在呼籲對考試標準和學生支持網路進行全面評估。持續進行的對話凸顯了改革競爭性學術結構以防止未來悲劇發生的迫切需求。"
+      ],
+      "vocabulary": [
+        {
+          "term": "suspicion",
+          "pos": "noun",
+          "collocations": "arouse suspicion; under suspicion",
+          "meaning": "懷疑，嫌疑",
+          "synonyms": [
+            "doubt; distrust",
+            "skepticism; disbelief"
+          ],
+          "family": "suspicious; suspiciously",
+          "sentence": "The stunning exam results achieved by a young scholar sparked immediate suspicions of artificial intelligence cheating among observers."
+        },
+        {
+          "term": "determinant",
+          "pos": "noun",
+          "collocations": "key determinant; major determinant",
+          "meaning": "決定因素",
+          "synonyms": [
+            "factor; cause",
+            "driver; influencer"
+          ],
+          "family": "determine; determined",
+          "sentence": "Because standardized testing remains a critical determinant of career paths in South Korea, such achievements often draw intense scrutiny from the public and academic authorities alike."
+        },
+        {
+          "term": "scrutiny",
+          "pos": "noun",
+          "collocations": "under scrutiny; intense scrutiny",
+          "meaning": "詳細審查，仔細檢查",
+          "synonyms": [
+            "inspection; examination",
+            "investigation; analysis"
+          ],
+          "family": "scrutinize; scrutinizer",
+          "sentence": "Because standardized testing remains a critical determinant of career paths in South Korea, such achievements often draw intense scrutiny from the public and academic authorities alike."
+        },
+        {
+          "term": "controversy",
+          "pos": "noun",
+          "collocations": "cause controversy; spark controversy",
+          "meaning": "爭議，辯論",
+          "synonyms": [
+            "dispute; debate",
+            "argument; quarrel"
+          ],
+          "family": "controversial; controversially",
+          "sentence": "Observers noted that exceptional academic scores can sometimes trigger unexpected controversy rather than pure celebration."
+        },
+        {
+          "term": "devastating",
+          "pos": "adjective",
+          "collocations": "devastating loss; devastating impact",
+          "meaning": "毀滅性的，極具破壞力的",
+          "synonyms": [
+            "destructive; ruinous",
+            "catastrophic; damaging"
+          ],
+          "family": "devastate; devastation",
+          "sentence": "The sudden and devastating loss immediately cast a bright spotlight on the immense pressure placed on students within the educational system."
+        },
+        {
+          "term": "immense",
+          "pos": "adjective",
+          "collocations": "immense pressure; immense value",
+          "meaning": "極大的，巨大的",
+          "synonyms": [
+            "massive; enormous",
+            "vast; tremendous"
+          ],
+          "family": "immensity; immensely",
+          "sentence": "The sudden and devastating loss immediately cast a bright spotlight on the immense pressure placed on students within the educational system."
+        },
+        {
+          "term": "pursuit",
+          "pos": "noun",
+          "collocations": "in pursuit of; relentless pursuit",
+          "meaning": "追求，尋求",
+          "synonyms": [
+            "quest; chase",
+            "search; endeavor"
+          ],
+          "family": "pursue; pursuer",
+          "sentence": "Many educational experts pointed out that the pursuit of perfection often takes a severe toll on the mental well-being of young scholars."
+        },
+        {
+          "term": "evaluation",
+          "pos": "noun",
+          "collocations": "comprehensive evaluation; performance evaluation",
+          "meaning": "評估，評價",
+          "synonyms": [
+            "assessment; appraisal",
+            "review; estimation"
+          ],
+          "family": "evaluate; evaluator",
+          "sentence": "Community leaders and educators are now calling for a comprehensive evaluation of testing standards and student support networks."
+        },
+        {
+          "term": "comprehensive",
+          "pos": "adjective",
+          "collocations": "comprehensive evaluation; comprehensive review",
+          "meaning": "全面的，綜合的",
+          "synonyms": [
+            "thorough; exhaustive",
+            "complete; extensive"
+          ],
+          "family": "comprehend; comprehension",
+          "sentence": "Community leaders and educators are now calling for a comprehensive evaluation of testing standards and student support networks."
+        },
+        {
+          "term": "dialogue",
+          "pos": "noun",
+          "collocations": "ongoing dialogue; open dialogue",
+          "meaning": "對話，談話",
+          "synonyms": [
+            "conversation; discussion",
+            "talk; negotiation"
+          ],
+          "family": "dialog; dialogued",
+          "sentence": "The ongoing dialogue highlights an urgent need to reform competitive academic structures to prevent future tragedies."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Because standardized testing remains a critical determinant of career paths, such achievements often draw intense scrutiny from ______ public and academic authorities.",
+          "options": [
+            "A) they",
+            "B) their",
+            "C) them",
+            "D) the"
+          ],
+          "answer": "D",
+          "locator": "定冠詞 the 的用法",
+          "explanation": "空格後面接有名詞片語 public and academic authorities，且上下文需要特指公眾與學術當局，因此應使用定冠詞 \"the\"。"
+        },
+        {
+          "prompt": "Observers noted that exceptional academic scores can sometimes trigger unexpected controversy ______ than pure celebration.",
+          "options": [
+            "A) rather",
+            "B) more",
+            "C) instead",
+            "D) other"
+          ],
+          "answer": "A",
+          "locator": "固定片語 rather than",
+          "explanation": "句型 \"rather than\" 表示「而不是」，用以連接兩個對比的概念（unexpected controversy 與 pure celebration），故選 (A)。"
+        },
+        {
+          "prompt": "Community leaders and educators are now calling for a comprehensive evaluation of testing standards and student support ______.",
+          "options": [
+            "A) network",
+            "B) networks",
+            "C) networking",
+            "D) networked"
+          ],
+          "answer": "B",
+          "locator": "名詞複數與複合名詞",
+          "explanation": "空格前方的 \"student support\" 修飾核心名詞，且句意泛指多個支援網路，因此需要使用複數名詞 \"networks\"。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on Academic Support and Counseling Services",
+        "passage": "To all staff and students, In light of recent events highlighting immense academic pressure, the institution is introducing new counseling initiatives. 【1】 Staff members are encouraged to monitor student well-being closely. 【2】 Counselors will be available every weekday to provide professional guidance. 【3】 We believe that creating a supportive environment is essential for academic success. 【4】 Please contact the administration office for more details.",
+        "questions": [
+          {
+            "prompt": "選擇最適當的選項填入【1】中。",
+            "options": [
+              "A) However",
+              "B) Therefore",
+              "C) Meanwhile",
+              "D) Otherwise"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"In light of recent events highlighting immense academic pressure, the institution is introducing new counseling initiatives.\"",
+            "explanation": "前句提及鑑於最近凸顯龐大學術壓力的事件，因此機構「因此（Therefore）」推出新的諮商計畫，前後具因果關係。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入【2】中。",
+            "options": [
+              "A) Additionally",
+              "B) Instead",
+              "C) Otherwise",
+              "D) Instead"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Staff members are encouraged to monitor student well-being closely.\"",
+            "explanation": "此處是在提出進一步的建議，使用 \"Additionally\"（此外）來補充說明教職員應密切關注學生的身心狀況。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入【3】中。",
+            "options": [
+              "A) Counselors will be available every weekday to provide professional guidance.",
+              "B) Tuition fees will increase next semester.",
+              "C) All examinations are cancelled permanently.",
+              "D) Parking lots will be closed for maintenance."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Counselors will be available every weekday to provide professional guidance.\"",
+            "explanation": "前後文皆在討論諮商服務與學生支持，選項 (A) 符合上下文的主題一致性。"
+          },
+          {
+            "prompt": "選擇最適當的選項填入【4】中。",
+            "options": [
+              "A) Please contact the administration office for more details.",
+              "B) You must submit your resignation today.",
+              "C) The cafeteria is now open for lunch.",
+              "D) Books should be returned immediately."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Please contact the administration office for more details.\"",
+            "explanation": "通知的結尾通常會指示讀者如何獲得更多資訊，選項 (A) 符合商務與校園公告的慣用語氣。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the passage about exam pressure and answer the questions.",
+        "questions": [
+          {
+            "prompt": "What caused suspicions among observers in the first paragraph?",
+            "options": [
+              "A) The stunning exam results",
+              "B) A sudden change in school policy",
+              "C) The cancellation of all classes",
+              "D) A protest outside the university"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"The stunning exam results achieved by a young scholar sparked immediate suspicions\"",
+            "explanation": "文章第一段明確指出，年輕學者所取得的驚人考試成績引發了立即的懷疑。"
+          },
+          {
+            "prompt": "According to the second paragraph, what did the sudden loss cast a spotlight on?",
+            "options": [
+              "A) The lack of modern technology",
+              "B) The immense pressure placed on students",
+              "C) The benefits of online learning",
+              "D) The need for higher tuition fees"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"cast a bright spotlight on the immense pressure placed on students within the educational system.\"",
+            "explanation": "第二段提到，這場突如其來的損失將聚光燈投向了教育體系內學生所承受的巨大壓力。"
+          },
+          {
+            "prompt": "What are community leaders and educators calling for in the third paragraph?",
+            "options": [
+              "A) A complete ban on examinations",
+              "B) A comprehensive evaluation of testing standards",
+              "C) The immediate replacement of school principals",
+              "D) Longer school hours for all students"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"calling for a comprehensive evaluation of testing standards and student support networks.\"",
+            "explanation": "第三段指出，社區領袖和教育工作者正呼籲對考試標準和學生支持網路進行全面評估。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-20": {
     "finance": {
       "title": "Student Affordability in Bristol",
