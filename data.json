@@ -1,4 +1,819 @@
 {
+  "2026-12-23": {
+    "finance": {
+      "title": "Understanding Price Trends in Consumer Electronics",
+      "summary": "當多數商品價格上漲時，電視機卻變得更加物超所值。本文探討此一財務現象背後的定價趨勢與市場動態。",
+      "english": [
+        "While general market inflation drives up the cost of most everyday products, televisions have notably become better value for consumers. Financial analysts monitor these price trends to evaluate how manufacturing improvements and competition influence retail costs.",
+        "Companies often adjust their corporate strategy when production costs fall or supply chains become more efficient. Consequently, shoppers can buy advanced technology at lower prices even during periods of broader economic inflation.",
+        "Understanding these shifts helps business leaders make informed budget decisions. As consumer electronics remain affordable, firms must analyze revenue models to maintain long-term profitability."
+      ],
+      "translation": [
+        "當整體市場通貨膨脹推高大多數日常商品的成本時，電視機對消費者而言顯著變得更加物超所值。財務分析師密切關注這些價格趨勢，以評估製造技術的改進與競爭如何影響零售成本。",
+        "當生產成本下降或供應鏈變得更有效率時，企業往往會調整其公司策略。因此，即使在更廣泛的經濟通貨膨脹時期，購物者也能以更低廉的價格購買先進技術。",
+        "瞭解這些轉變有助於企業領導者做出明智的預算決策。隨著消費性電子產品保持實惠，公司必須分析營收模式以維持長期獲利能力。"
+      ],
+      "vocabulary": [
+        {
+          "term": "inflation",
+          "pos": "n.",
+          "collocations": "economic inflation; broader economic inflation",
+          "meaning": "通貨膨脹",
+          "synonyms": [
+            "price increases; rising costs",
+            "monetary expansion; currency devaluation"
+          ],
+          "family": "inflate; inflationary; inflatable",
+          "sentence": "While general market inflation drives up the cost of most everyday products, televisions have notably become better value for consumers."
+        },
+        {
+          "term": "trends",
+          "pos": "n.",
+          "collocations": "price trends; market trends",
+          "meaning": "趨勢；動向",
+          "synonyms": [
+            "patterns; tendencies",
+            "movements; developments"
+          ],
+          "family": "trend; trendy; trendsetting",
+          "sentence": "Financial analysts monitor these price trends to evaluate how manufacturing improvements and competition influence retail costs."
+        },
+        {
+          "term": "competition",
+          "pos": "n.",
+          "collocations": "market competition; severe competition",
+          "meaning": "競爭",
+          "synonyms": [
+            "rivalry; contention",
+            "competitiveness; opposition"
+          ],
+          "family": "compete; competitive; competitor",
+          "sentence": "Financial analysts monitor these price trends to evaluate how manufacturing improvements and competition influence retail costs."
+        },
+        {
+          "term": "strategy",
+          "pos": "n.",
+          "collocations": "corporate strategy; business strategy",
+          "meaning": "策略；戰略",
+          "synonyms": [
+            "plan; scheme",
+            "policy; approach"
+          ],
+          "family": "strategic; strategically; strategist",
+          "sentence": "Companies often adjust their corporate strategy when production costs fall or supply chains become more efficient."
+        },
+        {
+          "term": "efficient",
+          "pos": "adj.",
+          "collocations": "more efficient; highly efficient",
+          "meaning": "有效率的",
+          "synonyms": [
+            "productive; effective",
+            "streamlined; competent"
+          ],
+          "family": "efficiency; efficiently; inefficent",
+          "sentence": "Companies often adjust their corporate strategy when production costs fall or supply chains become more efficient."
+        },
+        {
+          "term": "technology",
+          "pos": "n.",
+          "collocations": "advanced technology; modern technology",
+          "meaning": "科技；技術",
+          "synonyms": [
+            "innovation; high-tech",
+            "equipment; systems"
+          ],
+          "family": "technological; technologically; technologist",
+          "sentence": "Consequently, shoppers can buy advanced technology at lower prices even during periods of broader economic inflation."
+        },
+        {
+          "term": "shifts",
+          "pos": "n.",
+          "collocations": "these shifts; market shifts",
+          "meaning": "轉變；變動",
+          "synonyms": [
+            "changes; transitions",
+            "alterations; movements"
+          ],
+          "family": "shift; shifting; shiftable",
+          "sentence": "Understanding these shifts helps business leaders make informed budget decisions."
+        },
+        {
+          "term": "affordable",
+          "pos": "adj.",
+          "collocations": "remain affordable; highly affordable",
+          "meaning": "負擔得起的；價格實惠的",
+          "synonyms": [
+            "economical; reasonably priced",
+            "inexpensive; low-cost"
+          ],
+          "family": "afford; affordability; affordably",
+          "sentence": "As consumer electronics remain affordable, firms must analyze revenue models to maintain long-term profitability."
+        },
+        {
+          "term": "revenue",
+          "pos": "n.",
+          "collocations": "revenue models; revenue growth",
+          "meaning": "收益；營收",
+          "synonyms": [
+            "income; earnings",
+            "proceeds; yield"
+          ],
+          "family": "revenues; revenue-generating",
+          "sentence": "As consumer electronics remain affordable, firms must analyze revenue models to maintain long-term profitability."
+        },
+        {
+          "term": "profitability",
+          "pos": "n.",
+          "collocations": "long-term profitability; business profitability",
+          "meaning": "獲利能力；利潤率",
+          "synonyms": [
+            "gainfulness; lucrativeness",
+            "financial return; commercial viability"
+          ],
+          "family": "profit; profitable; profitably",
+          "sentence": "As consumer electronics remain affordable, firms must analyze revenue models to maintain long-term profitability."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Financial experts closely analyze market movements to help management make ______ budget decisions.",
+          "options": [
+            "inform",
+            "informed",
+            "informing",
+            "information"
+          ],
+          "answer": "B",
+          "locator": "Participle modifier test: 'informed budget decisions'",
+          "explanation": "此處需要一個分詞形容詞來修飾名詞『budget decisions』（預算決策）。『informed』表示『明智的、有根據的』，符合句意。選項 (A) 為動詞原型，(C) 為現在分詞，(D) 為名詞。"
+        },
+        {
+          "prompt": "Although raw material prices increased, the company managed to keep its products ______ for retail customers.",
+          "options": [
+            "afford",
+            "affordably",
+            "affordable",
+            "affordability"
+          ],
+          "answer": "C",
+          "locator": "Complement test: 'keep its products affordable'",
+          "explanation": "句型為『keep + 受詞 + 受詞補語』，受詞補語應使用形容詞。『affordable』（價格實惠的）符合文法與句意。選項 (A) 為動詞，(B) 為副詞，(D) 為名詞。"
+        },
+        {
+          "prompt": "Suppliers must streamline their distribution network so that products are shipped more ______ to store locations.",
+          "options": [
+            "efficiently",
+            "efficient",
+            "efficiency",
+            "efficiencies"
+          ],
+          "answer": "A",
+          "locator": "Adverb modifying a verb phrase: 'shipped more efficiently'",
+          "explanation": "此處修飾被動語態動詞『are shipped』，需要一個副詞，故選擇『efficiently』（有效率地）。選項 (B) 為形容詞，(C) 和 (D) 為名詞。"
+        }
+      ],
+      "part6": {
+        "title": "Memo: Quarterly Retail Electronics Report",
+        "passage": "To: All Financial Analysts\nFrom: Executive Committee\nDate: December 23, 2026\nSubject: Retail Electronics Pricing Trends\n\nOur latest quarterly review shows that market inflation continues to affect most sector costs. 【1】 However, television prices have declined relative to other consumer goods. This unique shift has enabled retail buyers to gain 【2】 value despite broader inflationary trends.\n\nTo address this change, our team will 【3】 corporate strategies across our retail divisions. 【4】 Maintaining long-term profit margins requires adjusting our overall revenue planning promptly.",
+        "questions": [
+          {
+            "prompt": "Which option best fits blank 【1】?",
+            "options": [
+              "Operational costs have reached historic highs across all industries.",
+              "Most everyday products have become noticeably more expensive.",
+              "Consumers are reducing their overall technology spending completely.",
+              "Manufacturing facilities have ceased production for the quarter."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 'market inflation continues to affect most sector costs.'",
+            "explanation": "前一句提到市場通膨持續影響大多數部門的成本，選項 (B)『大多數日常商品變得明顯更加昂貴』能完美承接文意，與後句的『然而電視價格下降』形成對比。"
+          },
+          {
+            "prompt": "Which option best fits blank 【2】?",
+            "options": [
+              "better",
+              "well",
+              "best",
+              "goodness"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 'gain 【2】 value despite broader inflationary trends.'",
+            "explanation": "這裡搭配名詞『value』，且文章強調電視比其他產品更划算，故應使用比較級形容詞『better』組成『better value』（更高的價值／物超所值）。"
+          },
+          {
+            "prompt": "Which option best fits blank 【3】?",
+            "options": [
+              "adjust",
+              "adjusted",
+              "adjusting",
+              "adjustment"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 'our team will 【3】 corporate strategies'",
+            "explanation": "助動詞『will』後面必須接原形動詞，故選 (A) 'adjust'。"
+          },
+          {
+            "prompt": "Which option best fits blank 【4】?",
+            "options": [
+              "We will suspend all market evaluations until next year.",
+              "Therefore, we must review our budget allocations immediately.",
+              "In contrast, television sales are expected to drop to zero.",
+              "This confirms that price increases are mandatory for all goods."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 'Maintaining long-term profit margins requires adjusting our overall revenue planning promptly.'",
+            "explanation": "前句提到團隊將調整企業策略，後句指出維持長期利潤需要及時調整營收規劃。選項 (B)『因此，我們必須立即審查我們的預算分配』最符合承上啟下的邏輯關係。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report about price trends in consumer electronics.",
+        "questions": [
+          {
+            "prompt": "What is happening to televisions compared to most other products during inflation?",
+            "options": [
+              "They are rapidly rising in production cost.",
+              "They are offering better value to consumers.",
+              "They are facing severe supply shortages.",
+              "They are being removed from retail markets."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 'televisions have notably become better value for consumers.'",
+            "explanation": "文章第一段明確提到，當通膨推高大多數產品成本時，電視機顯著地為消費者提供更好的價值（物超所值），故選 (B)。"
+          },
+          {
+            "prompt": "Why can shoppers buy advanced technology at lower prices?",
+            "options": [
+              "Because corporate inflation has stopped entirely.",
+              "Because government regulations cap retail pricing.",
+              "Because production costs fall or supply chains become more efficient.",
+              "Because manufacturing standards have declined globally."
+            ],
+            "answer": "C",
+            "locator": "第 2 段 'when production costs fall or supply chains become more efficient.'",
+            "explanation": "文章第二段指出，當生產成本下降或供應鏈變得更有效率時，購物者能夠以更低的價格購買先進技術，故選 (C)。"
+          },
+          {
+            "prompt": "According to the passage, why must businesses analyze revenue models?",
+            "options": [
+              "To keep television prices continuously rising.",
+              "To expand into foreign manufacturing markets.",
+              "To support high general inflation rates.",
+              "To sustain their profitability over the long term."
+            ],
+            "answer": "D",
+            "locator": "第 3 段 'firms must analyze revenue models to maintain long-term profitability.'",
+            "explanation": "文章第三段最後提到，由於消費電子產品維持實惠，公司必須分析營收模式以維持長期獲利能力（maintain long-term profitability），故選 (D)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Stormont Reaches Budget Agreement to Secure Stability",
+      "summary": "根據最新報導，Stormont 各部會大臣與 Prime Minister Andy Burnham 達成預算突破，成功解決困難的財務局勢，並為當地政府帶來即時的穩定性。",
+      "english": [
+        "Government ministers at Stormont have reached a major budget breakthrough that aims to provide immediate financial stability for the region. Prime Minister Andy Burnham expressed his gratitude to the local leaders for their willingness to collaborate under challenging political and economic circumstances.",
+        "The negotiations required all participating parties to work constructively together to resolve a difficult situation. Officials emphasized that this fiscal agreement is essential to ensure that public services continue to operate efficiently without unexpected disruptions.",
+        "While further planning will be necessary for long-term development, leaders expressed confidence that this milestone strengthens public trust. The successful agreement highlights the importance of cooperation between national and regional authorities during complex negotiations."
+      ],
+      "translation": [
+        "Stormont 的政府部長們達成了一項重大預算突破，旨在為該地區提供即時的財務穩定性。首相 Andy Burnham 對地方領導人表示感謝，讚揚他們在具挑戰性的政治與經濟情勢下展現合作意願。",
+        "談判過程要求所有參與方採取建設性合作，以解決困難的局勢。官員們強調，這項財政協議對於確保公共服務能在不受意外干擾的情況下高效運作至關重要。",
+        "雖然長期的發展仍需要進一步的規劃，但領導人們對此里程碑能增強公眾信任表示信心。這項成功的協議突顯了在複雜談判期間，中央與地方機關之間合作的重要性。"
+      ],
+      "vocabulary": [
+        {
+          "term": "breakthrough",
+          "pos": "n.",
+          "collocations": "budget breakthrough; major breakthrough",
+          "meaning": "突破；重大進展",
+          "synonyms": [
+            "advance; development",
+            "discovery; innovation"
+          ],
+          "family": "break through",
+          "sentence": "Government ministers at Stormont have reached a major budget breakthrough that aims to provide immediate financial stability for the region."
+        },
+        {
+          "term": "stability",
+          "pos": "n.",
+          "collocations": "immediate stability; financial stability",
+          "meaning": "穩定性；安定",
+          "synonyms": [
+            "steadiness; security",
+            "firmness; balance"
+          ],
+          "family": "stable; stabilize",
+          "sentence": "Government ministers at Stormont have reached a major budget breakthrough that aims to provide immediate financial stability for the region."
+        },
+        {
+          "term": "gratitude",
+          "pos": "n.",
+          "collocations": "express gratitude; deep gratitude",
+          "meaning": "感激；感謝",
+          "synonyms": [
+            "appreciation; thankfulness",
+            "acknowledgment; gratefulness"
+          ],
+          "family": "grateful; gratefully",
+          "sentence": "Prime Minister Andy Burnham expressed his gratitude to the local leaders for their willingness to collaborate under challenging political and economic circumstances."
+        },
+        {
+          "term": "constructively",
+          "pos": "adv.",
+          "collocations": "work constructively; engage constructively",
+          "meaning": "建設性地；積極地",
+          "synonyms": [
+            "productively; positively",
+            "effectively; beneficially"
+          ],
+          "family": "construct; constructive; construction",
+          "sentence": "The negotiations required all participating parties to work constructively together to resolve a difficult situation."
+        },
+        {
+          "term": "negotiations",
+          "pos": "n.",
+          "collocations": "complex negotiations; contract negotiations",
+          "meaning": "談判；協商",
+          "synonyms": [
+            "discussions; talks",
+            "bargaining; consultations"
+          ],
+          "family": "negotiate; negotiator",
+          "sentence": "The negotiations required all participating parties to work constructively together to resolve a difficult situation."
+        },
+        {
+          "term": "fiscal",
+          "pos": "adj.",
+          "collocations": "fiscal agreement; fiscal policy",
+          "meaning": "財政的；會計的",
+          "synonyms": [
+            "financial; monetary",
+            "budgetary; economic"
+          ],
+          "family": "fiscally",
+          "sentence": "Officials emphasized that this fiscal agreement is essential to ensure that public services continue to operate efficiently without unexpected disruptions."
+        },
+        {
+          "term": "disruptions",
+          "pos": "n.",
+          "collocations": "unexpected disruptions; service disruptions",
+          "meaning": "中斷；混亂",
+          "synonyms": [
+            "interruptions; disturbances",
+            "distortions; obstacles"
+          ],
+          "family": "disrupt; disruptive",
+          "sentence": "Officials emphasized that this fiscal agreement is essential to ensure that public services continue to operate efficiently without unexpected disruptions."
+        },
+        {
+          "term": "milestone",
+          "pos": "n.",
+          "collocations": "major milestone; achieve a milestone",
+          "meaning": "里程碑；重大事件",
+          "synonyms": [
+            "landmark; achievement",
+            "turning point; breakthrough"
+          ],
+          "family": "milestone",
+          "sentence": "While further planning will be necessary for long-term development, leaders expressed confidence that this milestone strengthens public trust."
+        },
+        {
+          "term": "strengthens",
+          "pos": "v.",
+          "collocations": "strengthens trust; strengthens ties",
+          "meaning": "加強；鞏固",
+          "synonyms": [
+            "reinforces; bolsters",
+            "enhances; fortifies"
+          ],
+          "family": "strength; strong; strongly",
+          "sentence": "While further planning will be necessary for long-term development, leaders expressed confidence that this milestone strengthens public trust."
+        },
+        {
+          "term": "authorities",
+          "pos": "n.",
+          "collocations": "regional authorities; national authorities",
+          "meaning": "官方機構；當局",
+          "synonyms": [
+            "officials; administrations",
+            "agencies; governments"
+          ],
+          "family": "authorize; authorization; authoritative",
+          "sentence": "The successful agreement highlights the importance of cooperation between national and regional authorities during complex negotiations."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The Prime Minister expressed his gratitude to the ministers who worked ------- to complete the proposal.",
+          "options": [
+            "constructive",
+            "constructively",
+            "construction",
+            "construct"
+          ],
+          "answer": "B",
+          "locator": "Grammar Structure: 副詞修飾動詞 (worked constructively)",
+          "explanation": "句中空格用來修飾動詞 'worked'，表達「建設性地工作」，因此必須使用副詞形式 'constructively'。選項 (A) 為形容詞，(C) 和 (D) 為名詞與動詞。"
+        },
+        {
+          "prompt": "Regional leaders expressed confidence that the new financial plan ------- public trust in local government.",
+          "options": [
+            "strengthening",
+            "strengthens",
+            "strengthenedly",
+            "strength"
+          ],
+          "answer": "B",
+          "locator": "Grammar Structure: 子句的主詞與動詞一致性 (the new financial plan strengthens)",
+          "explanation": "that 引導的名詞子句中，主詞為單數名詞 'the new financial plan'，因此需要搭配第三人稱單數現在式動詞 'strengthens'。選項 (A) 為分詞，(C) 非正確型態，(D) 為名詞。"
+        },
+        {
+          "prompt": "Officials emphasized that maintaining immediate stability is ------- for public operations.",
+          "options": [
+            "essential",
+            "essentially",
+            "essence",
+            "essences"
+          ],
+          "answer": "A",
+          "locator": "Grammar Structure: 連繫動詞後的形容詞補語 (is essential)",
+          "explanation": "動詞 'is' 後面需要形容詞做補語。選項 (A) 'essential' 是形容詞，意為「至關重要的」，符合文意與語法。(B) 為副詞，(C) 和 (D) 為名詞。"
+        }
+      ],
+      "part6": {
+        "title": "Government Financial Policy Update Announcement",
+        "passage": "To: All Department Heads\nFrom: Regional Policy Directorate\nDate: December 23, 2026\nSubject: Implementation of the New Financial Plan\n\nFollowing extensive negotiations, ministers have achieved a major budget 【1】 for the upcoming fiscal year. This development is expected to deliver immediate stability to all local public services. Department heads are requested to review their current operational budgets 【2】 to align with the revised targets.\n\nPrime Minister Andy Burnham extended his thanks to all ministers for working together 【3】 to resolve the challenging financial position. 【4】 The updated framework will help build public confidence across all sectors.",
+        "questions": [
+          {
+            "prompt": "Choose the correct option to fill in blank 【1】.",
+            "options": [
+              "breakthrough",
+              "breakthroughs",
+              "breaking",
+              "broken"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"achieved a major budget 【1】\"",
+            "explanation": "冠詞 'a' 與形容詞 'major budget' 後面需要可數名詞單數形，'breakthrough'（突破）最符合文意與文法。"
+          },
+          {
+            "prompt": "Choose the correct option to fill in blank 【2】.",
+            "options": [
+              "prompt",
+              "prompts",
+              "promptly",
+              "promptness"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"review their current operational budgets 【2】\"",
+            "explanation": "此處需修飾動詞短語 'review their current operational budgets'，故應選副詞 'promptly'（迅速地）。"
+          },
+          {
+            "prompt": "Choose the correct option to fill in blank 【3】.",
+            "options": [
+              "constructive",
+              "constructively",
+              "constructing",
+              "construct"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"for working together 【3】\"",
+            "explanation": "修飾動詞片語 'working together' 需使用副詞 'constructively'（建設性地）。"
+          },
+          {
+            "prompt": "Choose the correct option to fill in blank 【4】.",
+            "options": [
+              "Further instructions will be provided in the coming weeks.",
+              "The event has been canceled due to bad weather.",
+              "All staff must submit their resignation immediately.",
+              "No changes will be made to the financial strategy."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【4】 The updated framework will help build public confidence\"",
+            "explanation": "前文提及公開感謝合作並發表新架構，選項 (A)「未來數週將提供進一步指示」符合商務公告之邏輯銜接。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report about government negotiations.",
+        "questions": [
+          {
+            "prompt": "What did the budget breakthrough at Stormont accomplish?",
+            "options": [
+              "It provided immediate financial stability for the region.",
+              "It led to the immediate resignation of the Prime Minister.",
+              "It suspended all regional political discussions.",
+              "It increased public tax rates significantly."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"reached a major budget breakthrough that aims to provide immediate financial stability for the region\"",
+            "explanation": "文章第一段明確提到，Stormont 的預算突破旨在為該地區提供即時的財務穩定性 (immediate financial stability)。"
+          },
+          {
+            "prompt": "Why did Prime Minister Andy Burnham thank the local leaders?",
+            "options": [
+              "For approving a new election date.",
+              "For their willingness to collaborate under difficult conditions.",
+              "For reducing the cost of public services.",
+              "For ending their political terms early."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"expressed his gratitude to the local leaders for their willingness to collaborate under challenging political and economic circumstances\"",
+            "explanation": "第一段指出首相向地方領導人表達感謝，原因是在艱難的政治與經濟環境下，他們展現了合作意願 (willingness to collaborate)。"
+          },
+          {
+            "prompt": "What is described as essential for public services to operate efficiently?",
+            "options": [
+              "The long-term election strategy.",
+              "The execution of unexpected disruptions.",
+              "The fiscal agreement between the parties.",
+              "The reduction of government personnel."
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"this fiscal agreement is essential to ensure that public services continue to operate efficiently\"",
+            "explanation": "第二段提到，官員強調「這項財政協議 (fiscal agreement)」對於確保公共服務高效運作至關重要。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Xbox Outage Resolved After Login Issues",
+      "summary": "微軟Xbox近日發生重大故障，玩家一度無法登入與進行遊戲。官方隨後表示正在調查並全力修復，目前問題已順利解決。",
+      "english": [
+        "A major Xbox outage was recently resolved after players experienced unexpected difficulties logging into their accounts and launching games. The sudden technical disruption affected numerous users worldwide who sought to enjoy their favorite titles. Fortunately, the platform operators acted quickly to address the underlying server problems.",
+        "During the incident, the company issued statements confirming that they were actively investigating the situation. Representatives emphasized that their technical teams were working diligently to get things back to normal as soon as possible. Gamers were advised to monitor official updates while engineers implemented necessary system fixes.",
+        "Following intensive troubleshooting, the service interruption was successfully cleared. Normal access and gameplay have now been fully restored for the entire gaming community. Users can sign in without further errors and resume their regular entertainment activities."
+      ],
+      "translation": [
+        "在玩家遇到登入帳號和啟動遊戲的意外困難後，微軟Xbox的一起重大故障最近已獲得解決。這起突發的技術中斷影響了全球無數想要享受喜愛遊戲的使用者。幸運的是，平台營運商迅速採取行動以解決底層的伺服器問題。",
+        "在事件發生期間，該公司發表聲明確認他們正在積極調查情況。代表們強調，他們的技術團隊正在努力盡快使一切恢復正常。玩家們被建議在工程師實施必要的系統修復時關注官方動態。",
+        "經過密集的故障排除，服務中斷已成功解除。整個遊戲社群的正常存取與遊戲體驗現已完全恢復。使用者可以毫無其他錯誤地登入並恢復他們的日常娛樂活動。"
+      ],
+      "vocabulary": [
+        {
+          "term": "outage",
+          "pos": "noun",
+          "collocations": "power outage; network outage",
+          "meaning": "電力中斷，系統故障",
+          "synonyms": [
+            "blackout; failure",
+            "stoppage; shutdown"
+          ],
+          "family": "outage",
+          "sentence": "A major Xbox outage was recently resolved after players experienced unexpected difficulties logging into their accounts and launching games."
+        },
+        {
+          "term": "resolved",
+          "pos": "adjective",
+          "collocations": "fully resolved; issue resolved",
+          "meaning": "已解決的，已消除的",
+          "synonyms": [
+            "settled; fixed",
+            "concluded; solved"
+          ],
+          "family": "resolve; resolution",
+          "sentence": "A major Xbox outage was recently resolved after players experienced unexpected difficulties logging into their accounts and launching games."
+        },
+        {
+          "term": "difficulties",
+          "pos": "noun",
+          "collocations": "technical difficulties; financial difficulties",
+          "meaning": "困難，難題",
+          "synonyms": [
+            "troubles; problems",
+            "challenges; hardships"
+          ],
+          "family": "difficulty; difficult",
+          "sentence": "A major Xbox outage was recently resolved after players experienced unexpected difficulties logging into their accounts and launching games."
+        },
+        {
+          "term": "disruption",
+          "pos": "noun",
+          "collocations": "service disruption; business disruption",
+          "meaning": "中斷，擾亂",
+          "synonyms": [
+            "disturbance; interruption",
+            "hindrance; interference"
+          ],
+          "family": "disrupt; disruptive",
+          "sentence": "The sudden technical disruption affected numerous users worldwide who sought to enjoy their favorite titles."
+        },
+        {
+          "term": "operators",
+          "pos": "noun",
+          "collocations": "system operators; network operators",
+          "meaning": "營運商，操作人員",
+          "synonyms": [
+            "administrators; managers",
+            "controllers; conductors"
+          ],
+          "family": "operate; operation",
+          "sentence": "Fortunately, the platform operators acted quickly to address the underlying server problems."
+        },
+        {
+          "term": "investigating",
+          "pos": "verb",
+          "collocations": "actively investigating; police investigating",
+          "meaning": "調查，研究",
+          "synonyms": [
+            "examining; exploring",
+            "inspecting; probing"
+          ],
+          "family": "investigation; investigative",
+          "sentence": "During the incident, the company issued statements confirming that they were actively investigating the situation."
+        },
+        {
+          "term": "diligently",
+          "pos": "adverb",
+          "collocations": "working diligently; studying diligently",
+          "meaning": "勤奮地，努力地",
+          "synonyms": [
+            "industriously; earnestly",
+            "carefully; attentively"
+          ],
+          "family": "diligent; diligence",
+          "sentence": "Representatives emphasized that their technical teams were working diligently to get things back to normal as soon as possible."
+        },
+        {
+          "term": "implemented",
+          "pos": "verb",
+          "collocations": "implemented policy; implemented changes",
+          "meaning": "實施，執行",
+          "synonyms": [
+            "executed; applied",
+            "enacted; carried out"
+          ],
+          "family": "implementation",
+          "sentence": "Gamers were advised to monitor official updates while engineers implemented necessary system fixes."
+        },
+        {
+          "term": "interruption",
+          "pos": "noun",
+          "collocations": "service interruption; brief interruption",
+          "meaning": "中斷，插嘴",
+          "synonyms": [
+            "disruption; pause",
+            "break; suspension"
+          ],
+          "family": "interrupt",
+          "sentence": "Following intensive troubleshooting, the service interruption was successfully cleared."
+        },
+        {
+          "term": "restored",
+          "pos": "verb",
+          "collocations": "fully restored; service restored",
+          "meaning": "恢復，修復",
+          "synonyms": [
+            "recovered; reinstated",
+            "renewed; revived"
+          ],
+          "family": "restoration",
+          "sentence": "Normal access and gameplay have now been fully restored for the entire gaming community."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Players experienced unexpected difficulties _____ into their accounts during the unexpected network disruption.",
+          "options": [
+            "log",
+            "logged",
+            "logging",
+            "to log"
+          ],
+          "answer": "C",
+          "locator": "動名詞片語 (have difficulty + V-ing)",
+          "explanation": "英文片語 have difficulty (in) doing something 後面需接動名詞 (V-ing)，因此選擇 logging。"
+        },
+        {
+          "prompt": "Representatives emphasized that technical teams were working diligently _____ things back to normal.",
+          "options": [
+            "get",
+            "got",
+            "getting",
+            "to get"
+          ],
+          "answer": "D",
+          "locator": "不定詞表示目的 (to-infinitive of purpose)",
+          "explanation": "句意為技術團隊努力工作「為了」使事情恢復正常，因此使用表目的的不定詞 to get。"
+        },
+        {
+          "prompt": "Normal access and gameplay have now been fully _____ for the entire gaming community.",
+          "options": [
+            "restore",
+            "restoring",
+            "restored",
+            "restoration"
+          ],
+          "answer": "C",
+          "locator": "現在完成式被動語態 (have been + 過去分詞)",
+          "explanation": "主詞 Normal access and gameplay 與動詞 restore 為被動關係，且前面有 have been，故需填入過去分詞 restored。"
+        }
+      ],
+      "part6": {
+        "title": "Notice to All Platform Users",
+        "passage": "Dear Users, We would like to inform you that our technical department 【1】 a recent system outage affecting login functions. Engineers worked diligently to 【2】 normal operations as quickly as possible. All services have now been fully 【3】 and players can resume playing. We appreciate your patience and will continue to 【4】 system performance closely.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "investigates",
+              "investigated",
+              "investigating",
+              "investigate"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"a recent system outage\"",
+            "explanation": "描述過去發生的事件，需要使用過去式動詞 investigated。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "restore",
+              "restores",
+              "restored",
+              "restoring"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"worked diligently to\"",
+            "explanation": "不定詞 to 後面需接原形動詞 restore。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "restore",
+              "restoring",
+              "restored",
+              "restoration"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"been fully\"",
+            "explanation": "完成式被動語態需使用過去分詞 restored。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "monitor",
+              "monitoring",
+              "monitored",
+              "monitor's"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"continue to\"",
+            "explanation": "片語 continue to 後面接原形動詞 monitor。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the article about the Xbox outage and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What caused players to experience difficulties recently?",
+            "options": [
+              "A major Xbox outage",
+              "A new game release",
+              "A pricing change",
+              "An account cancellation"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"A major Xbox outage was recently resolved\"",
+            "explanation": "文章第一段明確指出玩家是因為發生了重大Xbox故障而遇到登入困難。"
+          },
+          {
+            "prompt": "What did the company's representatives emphasize during the incident?",
+            "options": [
+              "That prices would increase",
+              "That technical teams were working diligently to get things back to normal",
+              "That servers would be permanently closed",
+              "That a new console was launching"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"working diligently to get things back to normal\"",
+            "explanation": "文章第二段指出代表們強調技術團隊正努力使一切恢復正常。"
+          },
+          {
+            "prompt": "What is the current status of normal access and gameplay?",
+            "options": [
+              "Still under investigation",
+              "Permanently cancelled",
+              "Fully restored",
+              "Delayed until tomorrow"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"fully restored for the entire gaming community\"",
+            "explanation": "文章第三段提到正常存取與遊戲體驗現在已經完全恢復。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-22": {
     "finance": {
       "title": "US Lawmakers Move to Restrict High-Stakes Prediction Platforms",
