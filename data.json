@@ -1,4 +1,819 @@
 {
+  "2026-12-24": {
+    "finance": {
+      "title": "US and China Extend Trade Truce for Six Months",
+      "summary": "美國與中國同意將貿易休戰期延長六個月。與此同時，美國政府正考慮採取更嚴格的晶片限制措施，此舉引發了北京方面的批評。",
+      "english": [
+        "The US and China have agreed to extend their ongoing trade truce by six months. This decision temporarily relieves tension between the two economic powers as they work to address unresolved commercial issues.",
+        "However, the move comes at a sensitive time because the US is currently considering tighter chip restrictions against foreign competitors. American officials are reviewing these potential regulations to safeguard advanced technology and domestic interests.",
+        "Beijing has already criticized the potential tighter controls, warning that such measures could hurt international market stability. Both nations plan to continue talks during the extended truce while dealing with these technological disputes."
+      ],
+      "translation": [
+        "美國與中國已同意將目前的貿易休戰期延長六個月。這項決定暫時緩和了這兩個經濟大國之間的緊張關係，同時雙方努力解決尚未解決的商業問題。",
+        "然而，此舉正值敏感時刻，因為美國目前正在考慮針對外國競爭對手實施更嚴格的晶片限制措施。美國官員正在審查這些潛在的法規，以保護先進技術與國內利益。",
+        "北京方面已經對這些潛在的更嚴格管制提出了批評，並警告此類措施可能會損害國際市場的穩定性。兩國計劃在延長的休戰期間繼續談判，同時處理這些技術爭議。"
+      ],
+      "vocabulary": [
+        {
+          "term": "extend",
+          "pos": "verb",
+          "collocations": "extend a deadline; extend the duration",
+          "meaning": "延長；延伸",
+          "synonyms": [
+            "prolong; lengthen",
+            "stretch; expand"
+          ],
+          "family": "extension; extended; extensible",
+          "sentence": "The US and China have agreed to extend their ongoing trade truce by six months."
+        },
+        {
+          "term": "truce",
+          "pos": "noun",
+          "collocations": "trade truce; declare a truce",
+          "meaning": "休戰；停戰協定",
+          "synonyms": [
+            "ceasefire; armistice",
+            "pact; suspension"
+          ],
+          "family": "truces",
+          "sentence": "The US and China have agreed to extend their ongoing trade truce by six months."
+        },
+        {
+          "term": "relieves",
+          "pos": "verb",
+          "collocations": "relieves tension; relieves pressure",
+          "meaning": "緩和；減輕",
+          "synonyms": [
+            "eases; alleviates",
+            "reduces; lessens"
+          ],
+          "family": "relieve; relief; relieved",
+          "sentence": "This decision temporarily relieves tension between the two economic powers as they work to address unresolved commercial issues."
+        },
+        {
+          "term": "commercial",
+          "pos": "adjective",
+          "collocations": "commercial issues; commercial trade",
+          "meaning": "商業的；貿易的",
+          "synonyms": [
+            "business; trade",
+            "mercantile; financial"
+          ],
+          "family": "commerce; commercially",
+          "sentence": "This decision temporarily relieves tension between the two economic powers as they work to address unresolved commercial issues."
+        },
+        {
+          "term": "sensitive",
+          "pos": "adjective",
+          "collocations": "sensitive time; sensitive topic",
+          "meaning": "敏感的；需審慎處置的",
+          "synonyms": [
+            "delicate; critical",
+            "touchy; precarious"
+          ],
+          "family": "sensitivity; sensitively",
+          "sentence": "However, the move comes at a sensitive time because the US is currently considering tighter chip restrictions against foreign competitors."
+        },
+        {
+          "term": "restrictions",
+          "pos": "noun",
+          "collocations": "chip restrictions; impose restrictions",
+          "meaning": "限制；約束",
+          "synonyms": [
+            "limitations; constraints",
+            "curbs; controls"
+          ],
+          "family": "restrict; restrictive; restricted",
+          "sentence": "However, the move comes at a sensitive time because the US is currently considering tighter chip restrictions against foreign competitors."
+        },
+        {
+          "term": "regulations",
+          "pos": "noun",
+          "collocations": "potential regulations; government regulations",
+          "meaning": "法規；規定",
+          "synonyms": [
+            "rules; statutes",
+            "policies; guidelines"
+          ],
+          "family": "regulate; regulatory; regulator",
+          "sentence": "American officials are reviewing these potential regulations to safeguard advanced technology and domestic interests."
+        },
+        {
+          "term": "domestic",
+          "pos": "adjective",
+          "collocations": "domestic interests; domestic market",
+          "meaning": "國內的；本國的",
+          "synonyms": [
+            "internal; local",
+            "national; home"
+          ],
+          "family": "domestically",
+          "sentence": "American officials are reviewing these potential regulations to safeguard advanced technology and domestic interests."
+        },
+        {
+          "term": "criticized",
+          "pos": "verb",
+          "collocations": "criticized the potential tighter controls; publicly criticized",
+          "meaning": "批評；指責",
+          "synonyms": [
+            "denounced; condemned",
+            "faulted; censured"
+          ],
+          "family": "critic; criticism; critical",
+          "sentence": "Beijing has already criticized the potential tighter controls, warning that such measures could hurt international market stability."
+        },
+        {
+          "term": "stability",
+          "pos": "noun",
+          "collocations": "market stability; economic stability",
+          "meaning": "穩定性；穩定狀態",
+          "synonyms": [
+            "steadiness; security",
+            "solidity; constancy"
+          ],
+          "family": "stable; stabilize; stabilization",
+          "sentence": "Beijing has already criticized the potential tighter controls, warning that such measures could hurt international market stability."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The two nations agreed to extend the agreement because both sides wanted to avoid _______ market disruptions.",
+          "options": [
+            "further",
+            "furtherance",
+            "furthest",
+            "furthered"
+          ],
+          "answer": "A",
+          "locator": "Adjective modifying the noun phrase 'market disruptions'",
+          "explanation": "選項 (A) further 為形容詞，意為「進一步的」，適合用來修飾後方的名詞短語 'market disruptions'。 (B)為名詞，(C)為最高級，(D)為動詞過去式，均不符合語法。"
+        },
+        {
+          "prompt": "American officials are currently _______ potential regulations before making a final announcement.",
+          "options": [
+            "review",
+            "reviewing",
+            "reviewed",
+            "reviews"
+          ],
+          "answer": "B",
+          "locator": "Present continuous tense structure 'are currently + present participle'",
+          "explanation": "句中有助動詞 'are' 與副詞 'currently'，空格處需填入現在分詞 (B) reviewing 組成現在進行式，表示「目前正在審查」。"
+        },
+        {
+          "prompt": "The trade truce was extended by six months, _______ businesses additional time to adapt.",
+          "options": [
+            "give",
+            "given",
+            "giving",
+            "gave"
+          ],
+          "answer": "C",
+          "locator": "Present participle clause expressing result or accompanying action",
+          "explanation": "空格處引導分詞構句，修飾前方的完整主要子句，表示結果「給予企業額外的時間」，故應選現在分詞 (C) giving。"
+        }
+      ],
+      "part6": {
+        "title": "Memo: International Trade Compliance Update",
+        "passage": "To: All Trade Compliance Officers\nFrom: Executive Committee\nDate: December 24, 2026\nSubject: Update on Global Trade Policy\n\nPlease be advised that the United States and China have decided to extend their trade truce by six months. This extension provides our firm with a valuable window of stability to plan future operations. 【1】\n\nHowever, we must remain cautious. Reports indicate that US officials are currently considering tighter chip restrictions. If these proposed regulations take effect, they could significantly alter our supply chain strategy for tech components. 【2】\n\nBeijing has publicly criticized these potential controls, stating that additional limitations might harm overall market stability. 【3】 Therefore, our risk management department will closely follow all developments during the six-month period. 【4】 We appreciate your prompt attention to this matter.",
+        "questions": [
+          {
+            "prompt": "Which option best fits blank 【1】?",
+            "options": [
+              "We should take advantage of this temporary calm to review our current tariffs.",
+              "Our main office will close permanently by the end of next month.",
+              "The factory has stopped producing all foreign microchips.",
+              "Employees are requested to submit their holiday requests immediately."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"This extension provides our firm with a valuable window of stability to plan future operations.\"",
+            "explanation": "第一段提到延長休戰給予公司穩定的計畫時間，選項 (A)「我們應該利用這段暫時的平靜來檢視目前的關稅」銜接上下文語意最為連貫。"
+          },
+          {
+            "prompt": "Which option best fits blank 【2】?",
+            "options": [
+              "We have already cancelled all international shipments.",
+              "We are monitoring these developments to prepare for possible regulatory changes.",
+              "The domestic sales team completed their annual target early.",
+              "All staff must attend a safety webinar tomorrow morning."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"If these proposed regulations take effect, they could significantly alter our supply chain strategy for tech components.\"",
+            "explanation": "第二段討論美國正在考慮更嚴格的晶片限制，選項 (B)「我們正密切關注這些進展，以防範可能的法規變更」直接對應供應鏈策略可能面臨的改變。"
+          },
+          {
+            "prompt": "Which option best fits blank 【3】?",
+            "options": [
+              "This opposition highlights the diplomatic complexity surrounding tech exports.",
+              "China has signed a full free-trade agreement with all partners.",
+              "The market has completely stopped trading electronic goods.",
+              "Most customers prefer buying physical components in store."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Beijing has publicly criticized these potential controls, stating that additional limitations might harm overall market stability.\"",
+            "explanation": "前句指出北京批評潛在的管制措施，選項 (A)「這種反對態度凸顯了圍繞技術出口的外交複雜性」精準承接了北京的反對觀點。"
+          },
+          {
+            "prompt": "Which option best fits blank 【4】?",
+            "options": [
+              "Detailed compliance guidelines will be distributed as soon as official policy updates are confirmed.",
+              "No further emails will be sent from the management team.",
+              "The company will discontinue all research and development projects.",
+              "Please submit your travel expenses to the accounting office."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Therefore, our risk management department will closely follow all developments during the six-month period.\"",
+            "explanation": "前面說明風險管理部門將密切關注六個月休戰期間的進展，選項 (A)「一旦官方政策更新確定，將立即發放詳細的合規指南」是合理的下一步結論。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news article.",
+        "questions": [
+          {
+            "prompt": "How long will the trade truce between the US and China be extended?",
+            "options": [
+              "Three months",
+              "Six months",
+              "One year",
+              "Two years"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"The US and China have agreed to extend their ongoing trade truce by six months.\"",
+            "explanation": "第一段明確指出「The US and China have agreed to extend their ongoing trade truce by six months」（美中同意將貿易休戰延長六個月），故答案為 (B)。"
+          },
+          {
+            "prompt": "What action is the US currently considering regarding technology?",
+            "options": [
+              "Removing all tariffs on microchips",
+              "Banning all foreign investments",
+              "Implementing tighter chip restrictions",
+              "Subsiding domestic consumer retail stores"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"...the US is currently considering tighter chip restrictions against foreign competitors.\"",
+            "explanation": "第二段提及「the US is currently considering tighter chip restrictions against foreign competitors」（美國目前正在考慮針對外國競爭對手實施更嚴格的晶片限制），因此選擇 (C)。"
+          },
+          {
+            "prompt": "What concern did Beijing express regarding potential tighter controls?",
+            "options": [
+              "They could hurt international market stability.",
+              "They would force companies to close immediately.",
+              "They might increase the prices of raw materials.",
+              "They could cause permanent trade cancellation."
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Beijing has already criticized the potential tighter controls, warning that such measures could hurt international market stability.\"",
+            "explanation": "第三段提及北京批評潛在的嚴格管制，並警告「such measures could hurt international market stability」（此類措施可能會損害國際市場的穩定性），故答案為 (A)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Reform UK Clarifies Farage Tax Situation",
+      "summary": "根據Reform UK澄清，英國稅務機關目前並未調查Nigel Farage的稅務，此前他曾向採訪者表示稅務當局緊咬不放。",
+      "english": [
+        "Reform UK has stated that tax authorities are not currently investigating the finances of Nigel Farage. This statement was issued after Farage mentioned to an interviewer that tax officials were closely monitoring his affairs.",
+        "The political party stepped forward to provide official clarification regarding the remarks made during the interview. Officials emphasized that no formal investigations are taking place against him at this moment.",
+        "Observers continue to follow the situation closely as public figures navigate questions concerning financial matters and regulatory scrutiny. Further updates will depend on any potential actions taken by the authorities."
+      ],
+      "translation": [
+        "Reform UK表示，稅務機關目前並未調查Nigel Farage的財務狀況。此聲明是在Farage向採訪者提及稅務官員正密切監督其事務後發布的。",
+        "該政黨站出來，針對訪談中的言論提供官方澄清。官員強調，目前對他沒有進行任何正式調查。",
+        "隨著公眾人物應對涉及財務問題和監管審查的提問，觀察人士繼續密切關注局勢。進一步的更新將取決於當局採取的任何潛在行動。"
+      ],
+      "vocabulary": [
+        {
+          "term": "investigating",
+          "pos": "verb",
+          "collocations": "actively investigating; currently investigating",
+          "meaning": "調查",
+          "synonyms": [
+            "examining; inspecting",
+            "probing; inquiring"
+          ],
+          "family": "investigate; investigation; investigator",
+          "sentence": "Reform UK has stated that tax authorities are not currently investigating the finances of Nigel Farage."
+        },
+        {
+          "term": "statement",
+          "pos": "noun",
+          "collocations": "official statement; issued statement",
+          "meaning": "聲明",
+          "synonyms": [
+            "declaration; announcement",
+            "release; proclamation"
+          ],
+          "family": "state; stated; statement",
+          "sentence": "This statement was issued after Farage mentioned to an interviewer that tax officials were closely monitoring his affairs."
+        },
+        {
+          "term": "interviewer",
+          "pos": "noun",
+          "collocations": "news interviewer; lead interviewer",
+          "meaning": "採訪者",
+          "synonyms": [
+            "questioner; reporter",
+            "journalist; interlocutor"
+          ],
+          "family": "interview; interviewer; interviewed",
+          "sentence": "This statement was issued after Farage mentioned to an interviewer that tax officials were closely monitoring his affairs."
+        },
+        {
+          "term": "political",
+          "pos": "adjective",
+          "collocations": "political party; political figure",
+          "meaning": "政治的",
+          "synonyms": [
+            "governmental; civic",
+            "state; public"
+          ],
+          "family": "politics; politician; political",
+          "sentence": "The political party stepped forward to provide official clarification regarding the remarks made during the interview."
+        },
+        {
+          "term": "clarification",
+          "pos": "noun",
+          "collocations": "official clarification; seek clarification",
+          "meaning": "澄清",
+          "synonyms": [
+            "explanation; elucidation",
+            "elaboration; clearinghouse"
+          ],
+          "family": "clarify; clarified; clarification",
+          "sentence": "The political party stepped forward to provide official clarification regarding the remarks made during the interview."
+        },
+        {
+          "term": "remarks",
+          "pos": "noun",
+          "collocations": "public remarks; interview remarks",
+          "meaning": "言論",
+          "synonyms": [
+            "comments; statements",
+            "observations; opinions"
+          ],
+          "family": "remark; remarkable; remarkably",
+          "sentence": "The political party stepped forward to provide official clarification regarding the remarks made during the interview."
+        },
+        {
+          "term": "investigations",
+          "pos": "noun",
+          "collocations": "formal investigations; ongoing investigations",
+          "meaning": "調查",
+          "synonyms": [
+            "inquiries; probes",
+            "examinations; inspections"
+          ],
+          "family": "investigate; investigator; investigations",
+          "sentence": "Officials emphasized that no formal investigations are taking place against him at this moment."
+        },
+        {
+          "term": "situation",
+          "pos": "noun",
+          "collocations": "current situation; follow situation",
+          "meaning": "局勢",
+          "synonyms": [
+            "condition; state",
+            "circumstance; position"
+          ],
+          "family": "situational; situate; situated",
+          "sentence": "Observers continue to follow the situation closely as public figures navigate questions concerning financial matters and regulatory scrutiny."
+        },
+        {
+          "term": "financial",
+          "pos": "adjective",
+          "collocations": "financial matters; financial situation",
+          "meaning": "財務的",
+          "synonyms": [
+            "monetary; economic",
+            "fiscal; pecuniary"
+          ],
+          "family": "finance; financially; finances",
+          "sentence": "Observers continue to follow the situation closely as public figures navigate questions concerning financial matters and regulatory scrutiny."
+        },
+        {
+          "term": "authorities",
+          "pos": "noun",
+          "collocations": "tax authorities; local authorities",
+          "meaning": "當局",
+          "synonyms": [
+            "officials; administration",
+            "government; regulators"
+          ],
+          "family": "authoritative; authorize; authority",
+          "sentence": "Further updates will depend on any potential actions taken by the authorities."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Reform UK has stated that tax authorities are not currently ________ the finances of Nigel Farage.",
+          "options": [
+            "investigate",
+            "investigating",
+            "investigation",
+            "investigator"
+          ],
+          "answer": "B",
+          "locator": "現在分詞用於進行式be + V-ing",
+          "explanation": "句中已有be動詞are，且語意為正在進行的動作，因此需要現在分詞investigating構成現在進行式。"
+        },
+        {
+          "prompt": "This statement was issued after Farage mentioned to an interviewer that tax officials ________ closely monitoring his affairs.",
+          "options": [
+            "is",
+            "was",
+            "were",
+            "has"
+          ],
+          "answer": "C",
+          "locator": "主謂一致與過去時態",
+          "explanation": "主詞tax officials為複數，且整段敘述為過去發生的事件，因此需使用複數過去式動詞were。"
+        },
+        {
+          "prompt": "The political party stepped forward to provide official clarification ________ the remarks made during the interview.",
+          "options": [
+            "regard",
+            "regarding",
+            "regards",
+            "regarded"
+          ],
+          "answer": "B",
+          "locator": "介系詞使用",
+          "explanation": "空格處需要一個介系詞來連接後方的名詞片語the remarks，regarding在此作為介系詞使用，意指「關於」。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Political Communications",
+        "passage": "To all staff members: Please be advised that any public statements regarding 【1】 matters must be reviewed by the communications department. Recently, officials have noted an increase in media inquiries. Therefore, employees must exercise caution when speaking with 【2】 from various news outlets. Furthermore, any formal clarification must be coordinated through our central office. We appreciate your cooperation in maintaining clear and consistent 【3】 across all channels. Should you have any questions, please contact your supervisor 【4】.",
+        "questions": [
+          {
+            "prompt": "Choose the correct word for blank 【1】.",
+            "options": [
+              "politics",
+              "political",
+              "politician",
+              "politically"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"public statements regarding 【1】 matters\"",
+            "explanation": "空格後方為名詞matters，因此需要形容詞political來修飾名詞，構成「政治事務」的意義。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【2】.",
+            "options": [
+              "interviewer",
+              "interviewee",
+              "interview",
+              "interviewing"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"speaking with 【2】 from various news outlets\"",
+            "explanation": "員工與新聞媒體的代表對話，這裡指的對象是採訪者或記者，interviewer為適當的名詞複數或單數可數名詞對應。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【3】.",
+            "options": [
+              "communicate",
+              "communicative",
+              "communication",
+              "communicator"
+            ],
+            "answer": "C",
+            "locator": "第 1 段 \"consistent 【3】 across all channels\"",
+            "explanation": "形容詞consistent後方需要接名詞，communication在此指「溝通/交流」，符合維持清晰一致溝通的語意。"
+          },
+          {
+            "prompt": "Choose the correct word for blank 【4】.",
+            "options": [
+              "immediate",
+              "immediately",
+              "immediacy",
+              "immigrant"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"contact your supervisor 【4】\"",
+            "explanation": "空格用來修飾動詞contact，因此需要副詞immediately表示「立即聯繫」。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "According to the article, what have tax authorities been doing regarding Nigel Farage's finances?",
+            "options": [
+              "They are currently investigating him.",
+              "They are not currently investigating him.",
+              "They have frozen all his bank accounts.",
+              "They have issued a formal penalty."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"tax authorities are not currently investigating the finances of Nigel Farage\"",
+            "explanation": "文章第一段明確指出，Reform UK表示稅務機關目前並未調查Nigel Farage的財務狀況。"
+          },
+          {
+            "prompt": "Why was the official statement issued by Reform UK?",
+            "options": [
+              "Because Farage told an interviewer that tax officials were closely monitoring his affairs.",
+              "Because the tax authorities filed a lawsuit.",
+              "Because a new tax law was passed in parliament.",
+              "Because reporters asked about his upcoming campaign."
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"This statement was issued after Farage mentioned to an interviewer that tax officials were closely monitoring his affairs.\"",
+            "explanation": "文章指出該聲明是在Farage向採訪者表示稅務官員緊盯其事務之後發布的。"
+          },
+          {
+            "prompt": "What do observers continue to follow according to the final paragraph?",
+            "options": [
+              "The sports tournament results",
+              "The situation as public figures navigate financial questions and scrutiny",
+              "The weather forecast for the upcoming election",
+              "The stock market trends in Asia"
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"Observers continue to follow the situation closely as public figures navigate questions concerning financial matters and regulatory scrutiny.\"",
+            "explanation": "最後一段提到，觀察人士持續密切關注公眾人物應對財務問題及監管審查時的局勢。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "SpaceX Restricts Starlink Service in Ukraine",
+      "summary": "SpaceX表示，其在烏克蘭限制了星鏈服務的使用，理由是烏克蘭未經授權進行了大規模的無人機活動。",
+      "english": [
+        "SpaceX recently stated that it restricted the Starlink satellite system in Ukraine. According to the company, this decision was necessary because the Ukrainian side engaged in extensive unauthorized drone activity.",
+        "The corporate statement explained the rationale behind the service limitation. SpaceX justified the restriction by pointing to actions involving unapproved drone operations.",
+        "The developing situation highlights the intersection of commercial technology and modern conflict. Observers continue to monitor how satellite networks are managed during geopolitical crises."
+      ],
+      "translation": [
+        "SpaceX最近表示，其在烏克蘭限制了星鏈衛星系統。根據該公司的說法，這一決定是必要的，因為烏方進行了廣泛且未經授權的無人機活動。",
+        "該企業聲明解釋了服務限制背后的理由。SpaceX通過指出涉及未經批准的無人機操作的行動來為限制辯護.",
+        "不斷發展的局勢突顯了商業技術與現代衝突的交集。觀察人士繼續關注地緣政治危機期間衛星網絡的管理方式。"
+      ],
+      "vocabulary": [
+        {
+          "term": "restricted",
+          "pos": "adjective",
+          "collocations": "restricted access; restricted area",
+          "meaning": "受限制的",
+          "synonyms": [
+            "limited; confined",
+            "controlled; regulated"
+          ],
+          "family": "restrict; restriction",
+          "sentence": "SpaceX recently stated that it restricted the Starlink satellite system in Ukraine."
+        },
+        {
+          "term": "statement",
+          "pos": "noun",
+          "collocations": "official statement; corporate statement",
+          "meaning": "聲明",
+          "synonyms": [
+            "declaration; announcement",
+            "announcement; release"
+          ],
+          "family": "state; stated",
+          "sentence": "The corporate statement explained the rationale behind the service limitation."
+        },
+        {
+          "term": "decision",
+          "pos": "noun",
+          "collocations": "make a decision; final decision",
+          "meaning": "決定",
+          "synonyms": [
+            "resolution; conclusion",
+            "choice; judgment"
+          ],
+          "family": "decide; decisive",
+          "sentence": "According to the company, this decision was necessary because the Ukrainian side engaged in extensive unauthorized drone activity."
+        },
+        {
+          "term": "extensive",
+          "pos": "adjective",
+          "collocations": "extensive experience; extensive research",
+          "meaning": "廣泛的",
+          "synonyms": [
+            "broad; extensive",
+            "widespread; vast"
+          ],
+          "family": "extensively; extent",
+          "sentence": "According to the company, this decision was necessary because the Ukrainian side engaged in extensive unauthorized drone activity."
+        },
+        {
+          "term": "activity",
+          "pos": "noun",
+          "collocations": "business activity; economic activity",
+          "meaning": "活動",
+          "synonyms": [
+            "action; operation",
+            "movement; proceeding"
+          ],
+          "family": "active; activate",
+          "sentence": "According to the company, this decision was necessary because the Ukrainian side engaged in extensive unauthorized drone activity."
+        },
+        {
+          "term": "corporate",
+          "pos": "adjective",
+          "collocations": "corporate culture; corporate office",
+          "meaning": "企業的",
+          "synonyms": [
+            "business; commercial",
+            "company; institutional"
+          ],
+          "family": "corporation; cooperatively",
+          "sentence": "The corporate statement explained the rationale behind the service limitation."
+        },
+        {
+          "term": "explained",
+          "pos": "verb",
+          "collocations": "explained clearly; explained thoroughly",
+          "meaning": "解釋",
+          "synonyms": [
+            "clarified; described",
+            "interpreted; detailed"
+          ],
+          "family": "explain; explanation",
+          "sentence": "The corporate statement explained the rationale behind the service limitation."
+        },
+        {
+          "term": "limitation",
+          "pos": "noun",
+          "collocations": "time limitation; strict limitation",
+          "meaning": "限制",
+          "synonyms": [
+            "restriction; constraint",
+            "boundary; check"
+          ],
+          "family": "limit; limiting",
+          "sentence": "The corporate statement explained the rationale behind the service limitation."
+        },
+        {
+          "term": "involving",
+          "pos": "verb",
+          "collocations": "involving risks; involving costs",
+          "meaning": "包含",
+          "synonyms": [
+            "including; containing",
+            "entailing; engaging"
+          ],
+          "family": "involve; involvement",
+          "sentence": "SpaceX justified the restriction by pointing to actions involving unapproved drone operations."
+        },
+        {
+          "term": "managed",
+          "pos": "verb",
+          "collocations": "managed effectively; managed well",
+          "meaning": "管理",
+          "synonyms": [
+            "directed; handled",
+            "controlled; supervised"
+          ],
+          "family": "manage; management",
+          "sentence": "Observers continue to monitor how satellite networks are managed during geopolitical crises."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "SpaceX recently stated that it ______ the Starlink satellite system in Ukraine.",
+          "options": [
+            "restrict",
+            "restricted",
+            "restricts",
+            "restricting"
+          ],
+          "answer": "B",
+          "locator": "Simple Past Tense Verb",
+          "explanation": "本句描述過去發生的動作（recently stated），因此子句動詞也應使用過去式「restricted」。"
+        },
+        {
+          "prompt": "According to the company, this decision was necessary ______ the Ukrainian side engaged in drone activity.",
+          "options": [
+            "because",
+            "because of",
+            "during",
+            "despite"
+          ],
+          "answer": "A",
+          "locator": "Subordinating Conjunction",
+          "explanation": "空格後方接有主詞與動詞完整子句（the Ukrainian side engaged...），故需使用連接詞「because」而非介詞片語。"
+        },
+        {
+          "prompt": "Observers continue to monitor ______ satellite networks are managed.",
+          "options": [
+            "what",
+            "how",
+            "that",
+            "which"
+          ],
+          "answer": "B",
+          "locator": "Noun Clause Relative Word",
+          "explanation": "句意表示觀察衛星網絡「如何」被管理，因此應使用表示方式的副詞連接詞「how」引導名詞子句。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo: Corporate Policy Update",
+        "passage": "To all staff members, please be advised that our company is updating its technology usage policy. Effective next month, all remote connections must pass through secure corporate gateways. 【1】 This change is designed to enhance network security across all departments. Department managers are requested to review these guidelines with their teams. 【2】 Furthermore, training sessions will be scheduled to help employees understand the new software tools. 【3】 Please ensure your team members register for one of these sessions before the deadline. 【4】 Thank you for your cooperation in keeping our data secure.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "Therefore",
+              "However",
+              "Instead",
+              "Meanwhile"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"This change is\"",
+            "explanation": "前句提及安全網关的要求，後句說明此改變旨在提升網路安全，具因果關係，故選 Therefore。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "However",
+              "Furthermore",
+              "Otherwise",
+              "Instead"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Department managers are\"",
+            "explanation": "此句進一步補充經理需要與團隊審查指南，屬遞進關係，故選 Furthermore。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "Please",
+              "Although",
+              "Unless",
+              "Because"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Please ensure your\"",
+            "explanation": "此句為祈使句，提醒員工確保團隊成員完成註冊，故選 Please。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Security",
+              "Cooperation",
+              "Technology",
+              "Software"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Thank you for\"",
+            "explanation": "結語感謝員工在維護資料安全上的配合，故選 cooperation（配合）。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the reading comprehension questions.",
+        "questions": [
+          {
+            "prompt": "What did SpaceX state regarding Ukraine?",
+            "options": [
+              "It expanded satellite services.",
+              "It restricted the Starlink system.",
+              "It launched a new rocket.",
+              "It donated military equipment."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"restricted the Starlink satellite system\"",
+            "explanation": "根據文章第一段指出，SpaceX最近表示其在烏克蘭限制了星鏈衛星系統。"
+          },
+          {
+            "prompt": "Why did the company justify its decision?",
+            "options": [
+              "Due to weather conditions",
+              "Due to extensive unauthorized drone activity",
+              "Due to financial problems",
+              "Due to satellite technical failures"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"extensive unauthorized drone activity\"",
+            "explanation": "文章提到公司認為此決定必要，是因為烏克蘭方面進行了廣泛且未經授權的無人機活動。"
+          },
+          {
+            "prompt": "What do observers continue to monitor according to the passage?",
+            "options": [
+              "Stock market trends",
+              "Commercial aviation safety",
+              "How satellite networks are managed during geopolitical crises",
+              "Global weather patterns"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"how satellite networks are managed\"",
+            "explanation": "文章最後一段指出，觀察人士持續關注在地緣政治危機期間衛星網絡是如何被管理的。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-23": {
     "finance": {
       "title": "Understanding Price Trends in Consumer Electronics",
