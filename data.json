@@ -1,4 +1,819 @@
 {
+  "2026-12-25": {
+    "finance": {
+      "title": "Living Off-Grid During the Festive Season",
+      "summary": "這篇報導簡述了一個家庭在聖誕節期間過著離網生活的獨特方式，包含簡單的節慶食物以及在天候許可下的樹燈裝飾。",
+      "english": [
+        "A unique family is planning to spend the festive season living completely off-grid. Instead of a traditional turkey dinner, their Christmas Day will feature simple foods such as pies and prawn rings.",
+        "Weather permitting, the family also hopes to enjoy outdoor holiday lights during their celebration. Another part of their festive routine includes relaxing together in a hot tub.",
+        "This unconventional holiday lifestyle highlights a different way to experience major seasonal celebrations. It shows how some people choose simplicity and nature over standard holiday preparations."
+      ],
+      "translation": [
+        "一個獨特的家庭正計劃在完全離網的狀態下度過節慶期間。他們的聖誕節大餐將不採用傳統的火雞晚餐，而是以派和蝦圈等簡單食物為主。",
+        "在天氣允許的情況下，該家庭也希望在慶祝活動期間享受戶外節日燈飾。他們節慶例行活動的另一部分則包括一起在按摩浴缸中放鬆。",
+        "這種非傳統的度假生活方式突顯了體驗重大季節性慶祝活動的不同方式。它展示了一些人如何選擇簡樸與自然，而非標準的假期籌備。"
+      ],
+      "vocabulary": [
+        {
+          "term": "festive",
+          "pos": "adjective",
+          "collocations": "festive season; festive routine",
+          "meaning": "節日的；喜慶的",
+          "synonyms": [
+            "holiday; celebratory",
+            "merry; joyful"
+          ],
+          "family": "festival; festivity",
+          "sentence": "A unique family is planning to spend the festive season living completely off-grid."
+        },
+        {
+          "term": "traditional",
+          "pos": "adjective",
+          "collocations": "traditional dinner; traditional lifestyle",
+          "meaning": "傳統的",
+          "synonyms": [
+            "conventional; customary",
+            "classic; orthodox"
+          ],
+          "family": "tradition; traditionally",
+          "sentence": "Instead of a traditional turkey dinner, their Christmas Day will feature simple foods such as pies and prawn rings."
+        },
+        {
+          "term": "feature",
+          "pos": "verb",
+          "collocations": "feature simple foods; feature lights",
+          "meaning": "以...為特色；由...組成",
+          "synonyms": [
+            "include; showcase",
+            "comprise; present"
+          ],
+          "family": "feature; featured",
+          "sentence": "Instead of a traditional turkey dinner, their Christmas Day will feature simple foods such as pies and prawn rings."
+        },
+        {
+          "term": "simple",
+          "pos": "adjective",
+          "collocations": "simple foods; simple lifestyle",
+          "meaning": "簡單的；樸素的",
+          "synonyms": [
+            "plain; basic",
+            "uncomplicated; straightforward"
+          ],
+          "family": "simply; simplicity",
+          "sentence": "Instead of a traditional turkey dinner, their Christmas Day will feature simple foods such as pies and prawn rings."
+        },
+        {
+          "term": "permitting",
+          "pos": "preposition",
+          "collocations": "weather permitting; time permitting",
+          "meaning": "如果...允許",
+          "synonyms": [
+            "allowing; enabling",
+            "granting; conceding"
+          ],
+          "family": "permit; permission",
+          "sentence": "Weather permitting, the family also hopes to enjoy outdoor holiday lights during their celebration."
+        },
+        {
+          "term": "enjoy",
+          "pos": "verb",
+          "collocations": "enjoy lights; enjoy relaxing",
+          "meaning": "享受；欣賞",
+          "synonyms": [
+            "appreciate; like",
+            "relish; delight"
+          ],
+          "family": "enjoyable; enjoyment",
+          "sentence": "Weather permitting, the family also hopes to enjoy outdoor holiday lights during their celebration."
+        },
+        {
+          "term": "routine",
+          "pos": "noun",
+          "collocations": "festive routine; daily routine",
+          "meaning": "慣例；例行公事",
+          "synonyms": [
+            "schedule; practice",
+            "habit; procedure"
+          ],
+          "family": "routinely; routine",
+          "sentence": "Another part of their festive routine includes relaxing together in a hot tub."
+        },
+        {
+          "term": "highlights",
+          "pos": "verb",
+          "collocations": "highlights a lifestyle; highlights a way",
+          "meaning": "突顯；強調",
+          "synonyms": [
+            "emphasizes; spotlights",
+            "underscores; stresses"
+          ],
+          "family": "highlight; highlighted",
+          "sentence": "This unconventional holiday lifestyle highlights a different way to experience major seasonal celebrations."
+        },
+        {
+          "term": "experience",
+          "pos": "verb",
+          "collocations": "experience celebrations; experience life",
+          "meaning": "體驗；經歷",
+          "synonyms": [
+            "undergo; encounter",
+            "feel; observe"
+          ],
+          "family": "experience; experienced",
+          "sentence": "This unconventional holiday lifestyle highlights a different way to experience major seasonal celebrations."
+        },
+        {
+          "term": "choose",
+          "pos": "verb",
+          "collocations": "choose simplicity; choose to live",
+          "meaning": "選擇",
+          "synonyms": [
+            "select; opt",
+            "prefer; pick"
+          ],
+          "family": "choice; chosen",
+          "sentence": "It shows how some people choose simplicity and nature over standard holiday preparations."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Weather _____, the family hopes to enjoy outdoor holiday lights during their celebration.",
+          "options": [
+            "permits",
+            "permitting",
+            "permitted",
+            "permit"
+          ],
+          "answer": "B",
+          "locator": "獨立分詞構句 (Weather permitting)",
+          "explanation": "句意為「如果天氣允許的話」。在此為獨立分詞構句，主詞 weather 與分詞 permit 之間為主動關係（天氣允許），因此使用現在分詞 permitting。"
+        },
+        {
+          "prompt": "Instead of a traditional turkey dinner, their Christmas Day will feature simple foods such _____ pies and prawn rings.",
+          "options": [
+            "as",
+            "like",
+            "for",
+            "such"
+          ],
+          "answer": "A",
+          "locator": "固定片語 such as",
+          "explanation": "表「例如」時，英文固定搭配為 \"such as\"，用來舉例說明前面提到的 simple foods。"
+        },
+        {
+          "prompt": "This unconventional holiday lifestyle highlights a different way _____ major seasonal celebrations.",
+          "options": [
+            "experience",
+            "experienced",
+            "to experience",
+            "experiencing"
+          ],
+          "answer": "C",
+          "locator": "不定詞作後置修飾 (way to experience)",
+          "explanation": "句中用不定詞片語 \"to experience\" 來修飾名詞 \"way\"，表示「體驗重大季節性慶祝活動的方式」，為標準的文法結構。"
+        }
+      ],
+      "part6": {
+        "title": "Company Announcement: Holiday Operating Schedule",
+        "passage": "To all staff members, As the festive season approaches, management would like to remind everyone of our holiday office hours. The head office will be closed starting December 24. We hope all employees can 【1】 time to relax and celebrate with their families. During this period, urgent technical support will still 【2】 available via our helpdesk portal. Normal business operations will resume on January 2. We encourage team members to complete critical tasks before leaving. Thank you for your hard work and dedication throughout the year. Please ensure that all electronic devices are turned off before you depart. We wish everyone a wonderful and safe holiday. Management appreciates your cooperation in this 【3】. Should you have any questions regarding payroll or schedules, please contact the human resources department. Have a joyous holiday and a prosperous New Year! We look forward to working with you again next year. Best regards, Operations Department 【4】 December 20.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 【1】.",
+            "options": [
+              "find",
+              "finding",
+              "found",
+              "to find"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"can 【1】 time\"",
+            "explanation": "助動詞 can 後方需接原形動詞，因此選 find。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【2】.",
+            "options": [
+              "is",
+              "be",
+              "been",
+              "being"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"will still 【2】 available\"",
+            "explanation": "助動詞 will 後方接原形動詞 be，構成未來式「將會是...」。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【3】.",
+            "options": [
+              "matter",
+              "matterly",
+              "matters",
+              "mattered"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"in this 【1】 / 【3】\"",
+            "explanation": "在指示代名詞 this 後方需要名詞單數，因此選 matter。"
+          },
+          {
+            "prompt": "Choose the best word for blank 【4】.",
+            "options": [
+              "Dated",
+              "Date",
+              "Dates",
+              "Dating"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Operations Department 【4】 December 20\"",
+            "explanation": "此處需要分詞作後置修飾或署名補充，表示「發布於12月20日」，使用過去分詞 Dated。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article summary and answer the questions based on the text.",
+        "questions": [
+          {
+            "prompt": "What does the family plan to eat on Christmas Day?",
+            "options": [
+              "Traditional roasted turkey",
+              "Pies and prawn rings",
+              "Fresh garden salads",
+              "Seafood pasta dishes"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"feature simple foods such as pies and prawn rings.\"",
+            "explanation": "文章明確指出他們的聖誕節大餐不吃傳統火雞，而是以派和蝦圈等簡單食物為主。"
+          },
+          {
+            "prompt": "What activity does the family hope to enjoy if the weather allows?",
+            "options": [
+              "A long hiking trip",
+              "Outdoor holiday lights",
+              "Swimming in the lake",
+              "A midnight fireworks show"
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"enjoy outdoor holiday lights during their celebration.\"",
+            "explanation": "根據第二段所述，在天氣允許的情況下，該家庭希望能欣賞戶外節日燈飾。"
+          },
+          {
+            "prompt": "Where do they also relax as part of their festive routine?",
+            "options": [
+              "In a hot tub",
+              "By the fireplace",
+              "On a sandy beach",
+              "Inside a local cafe"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"relaxing together in a hot tub.\"",
+            "explanation": "文章指出他們節慶例行活動的一部分包含一起在按摩浴缸中放鬆。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "MP Carns Condemns Medal Thieves",
+      "summary": "英國前武裝部隊大臣阿爾·卡恩斯表示，獎章小偷是人渣，並希望五萬英鎊的懸賞能促使竊賊互相舉報。",
+      "english": [
+        "Former armed forces minister Al Carns has strongly criticized individuals who steal medals, describing them as the scum of the earth. His fierce condemnation highlights the deep value placed on military honors and the emotional distress caused by such crimes.",
+        "To help catch the culprits, Mr. Carns hopes that a financial reward of fifty thousand pounds will encourage the thieves to betray one another. Offering a substantial sum of money is a common strategy used to generate helpful tips from informants.",
+        "Authorities believe that financial incentives can successfully break the silence among criminal networks. Investigators remain optimistic that this approach will lead to the recovery of the stolen medals and the arrest of the wrongdoers."
+      ],
+      "translation": [
+        "前武裝部隊大臣阿爾·卡恩斯強烈批評偷竊獎章的個人，將他們形容為人渣。他嚴厲的譴責凸顯了軍事榮譽受到的高度重視以及此類犯罪造成的精神痛苦。",
+        "為了協助抓住罪魁禍首，卡恩斯先生希望五萬英鎊的經濟獎勵能鼓勵竊賊互相背叛。提供大筆金錢是獲取線人實用線索的常見策略。",
+        "當局認為經濟誘因可以成功打破犯罪網絡之間的沉默。調查人員對這種方法將有助於找回被盜獎章並逮捕違法者保持樂觀。"
+      ],
+      "vocabulary": [
+        {
+          "term": "minister",
+          "pos": "noun",
+          "collocations": "armed forces minister; government minister",
+          "meaning": "大臣",
+          "synonyms": [
+            "official; politician",
+            "administrator; leader"
+          ],
+          "family": "ministry; ministerial",
+          "sentence": "Former armed forces minister Al Carns has strongly criticized individuals who steal medals, describing them as the scum of the earth."
+        },
+        {
+          "term": "criticize",
+          "pos": "verb",
+          "collocations": "strongly criticize; openly criticize",
+          "meaning": "批評",
+          "synonyms": [
+            "condemn; censure",
+            "blame; fault"
+          ],
+          "family": "criticism; critical",
+          "sentence": "Former armed forces minister Al Carns has strongly criticized individuals who steal medals, describing them as the scum of the earth."
+        },
+        {
+          "term": "condemnation",
+          "pos": "noun",
+          "collocations": "fierce condemnation; public condemnation",
+          "meaning": "譴責",
+          "synonyms": [
+            "criticism; censure",
+            "denunciation; disapproval"
+          ],
+          "family": "condemn; condemned",
+          "sentence": "His fierce condemnation highlights the deep value placed on military honors and the emotional distress caused by such crimes."
+        },
+        {
+          "term": "reward",
+          "pos": "noun",
+          "collocations": "financial reward; cash reward",
+          "meaning": "懸賞金",
+          "synonyms": [
+            "prize; bounty",
+            "compensation; payment"
+          ],
+          "family": "rewarding; rewarded",
+          "sentence": "To help catch the culprits, Mr. Carns hopes that a financial reward of fifty thousand pounds will encourage the thieves to betray one another."
+        },
+        {
+          "term": "encourage",
+          "pos": "verb",
+          "collocations": "actively encourage; strongly encourage",
+          "meaning": "鼓勵",
+          "synonyms": [
+            "motivate; stimulate",
+            "persuade; urge"
+          ],
+          "family": "encouragement; encouraging",
+          "sentence": "To help catch the culprits, Mr. Carns hopes that a financial reward of fifty thousand pounds will encourage the thieves to betray one another."
+        },
+        {
+          "term": "strategy",
+          "pos": "noun",
+          "collocations": "common strategy; effective strategy",
+          "meaning": "策略",
+          "synonyms": [
+            "plan; tactic",
+            "approach; method"
+          ],
+          "family": "strategic; strategically",
+          "sentence": "Offering a substantial sum of money is a common strategy used to generate helpful tips from informants."
+        },
+        {
+          "term": "incentive",
+          "pos": "noun",
+          "collocations": "financial incentive; economic incentive",
+          "meaning": "誘因",
+          "synonyms": [
+            "motivation; stimulus",
+            "encouragement; bonus"
+          ],
+          "family": "incentivize; incentivized",
+          "sentence": "Authorities believe that financial incentives can successfully break the silence among criminal networks."
+        },
+        {
+          "term": "investigator",
+          "pos": "noun",
+          "collocations": "police investigator; lead investigator",
+          "meaning": "調查人員",
+          "synonyms": [
+            "detective; inspector",
+            "examiner; researcher"
+          ],
+          "family": "investigate; investigation",
+          "sentence": "Investigators remain optimistic that this approach will lead to the recovery of the stolen medals and the arrest of the wrongdoers."
+        },
+        {
+          "term": "approach",
+          "pos": "noun",
+          "collocations": "this approach; new approach",
+          "meaning": "方法",
+          "synonyms": [
+            "method; technique",
+            "strategy; system"
+          ],
+          "family": "approach; approachable",
+          "sentence": "Investigators remain optimistic that this approach will lead to the recovery of the stolen medals and the arrest of the wrongdoers."
+        },
+        {
+          "term": "recovery",
+          "pos": "noun",
+          "collocations": "safe recovery; quick recovery",
+          "meaning": "尋回",
+          "synonyms": [
+            "retrieval; restoration",
+            "collection; acquisition"
+          ],
+          "family": "recover; recovered",
+          "sentence": "Investigators remain optimistic that this approach will lead to the recovery of the stolen medals and the arrest of the wrongdoers."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Former armed forces minister Al Carns hopes that a financial reward of fifty thousand pounds will encourage thieves to rat each other ____.",
+          "options": [
+            "in",
+            "out",
+            "up",
+            "off"
+          ],
+          "answer": "B",
+          "locator": "phrasal verb structure (rat someone out)",
+          "explanation": "片語 rat someone out 意指「告發某人、把同夥供出來」，文章中提到希望獎金能促使竊賊互相舉報，因此介系詞應填入 out。"
+        },
+        {
+          "prompt": "Mr. Carns described the medal thieves ____ the scum of the earth due to their despicable actions.",
+          "options": [
+            "as",
+            "to",
+            "for",
+            "with"
+          ],
+          "answer": "A",
+          "locator": "verb pattern (describe someone as something)",
+          "explanation": "動詞 describe 的常見搭配為 describe A as B（將 A 描述為 B），句型中用 as 來連接受詞與其身分形容，故選 A。"
+        },
+        {
+          "prompt": "Investigators remain optimistic that this financial incentive will lead to the ____ of the stolen medals.",
+          "options": [
+            "recover",
+            "recovered",
+            "recovery",
+            "recoverable"
+          ],
+          "answer": "C",
+          "locator": "noun form after definite article (the + noun)",
+          "explanation": "空格前方有定冠詞 the，且位於介系詞 to 的受詞位置，因此需要名詞形式 recovery（尋回），選項 A 為動詞，選項 B 為過去分詞，選項 D 為形容詞。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Security Bulletin on Asset Protection",
+        "passage": "To all departmental staff, recent events involving the theft of military medals have prompted us to review our security measures. 【1】 of valuable items requires heightened vigilance from all personnel. We ask that everyone remains alert and reports any suspicious activities immediately. 【2】 security team is currently working closely with local law enforcement. 【3】 you notice any unauthorized persons near restricted areas, please notify management at once. Thank you for your cooperation in keeping our workplace safe. 【4】 best regards, Security Operations.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for 【1】.",
+            "options": [
+              "Protect",
+              "Protection",
+              "Protective",
+              "Protector"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【1】 of valuable items\"",
+            "explanation": "空格處位於句首作為主詞，且後方接介系詞片語 of valuable items，因此需要名詞 Protection（保護），故選 B。"
+          },
+          {
+            "prompt": "Choose the best word for 【2】.",
+            "options": [
+              "Our",
+              "We",
+              "Us",
+              "Ours"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【2】 security team is\"",
+            "explanation": "空格後方有名詞短語 security team，需要形容詞性所有格修飾名詞，故選所有格 Our。"
+          },
+          {
+            "prompt": "Choose the best word for 【3】.",
+            "options": [
+              "Should",
+              "Had",
+              "Will",
+              "Did"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【3】 you notice any\"",
+            "explanation": "此句為條件句的倒裝句型（省略 if，將助動詞 Should 移至句首），用以表達假設的情況，故選 A。"
+          },
+          {
+            "prompt": "Choose the best word for 【4】.",
+            "options": [
+              "With",
+              "Yours",
+              "From",
+              "At"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【4】 best regards\"",
+            "explanation": "信件結尾常用語固定搭配為 \"Yours best regards\" 或 \"Yours sincerely\"，故選 B。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article and answer the following questions based on the text.",
+        "questions": [
+          {
+            "prompt": "What did Al Carns previously serve as?",
+            "options": [
+              "Prime Minister",
+              "Armed forces minister",
+              "Police commissioner",
+              "Defense manufacturer"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"Former armed forces minister Al Carns\"",
+            "explanation": "文章第一段明確指出 Al Carns 是前武裝部隊大臣（Former armed forces minister），故選 B。"
+          },
+          {
+            "prompt": "How much is the financial reward offered to catch the thieves?",
+            "options": [
+              "£5,000",
+              "£15,000",
+              "£50,000",
+              "£500,000"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"a financial reward of fifty thousand pounds\"",
+            "explanation": "文章第二段提到懸賞金額為五萬英鎊（fifty thousand pounds），故選 C。"
+          },
+          {
+            "prompt": "What do investigators hope the reward will encourage thieves to do?",
+            "options": [
+              "Return the medals anonymously",
+              "Leave the country immediately",
+              "Betray one another",
+              "Confess to the police directly"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"encourage the thieves to betray one another\"",
+            "explanation": "文章第二段指出，懸賞金希望能夠鼓勵竊賊互相背叛（betray one another），呼應摘要中的 rat each other out，故選 C。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "Netherlands Halts Sales of Meta Smart Glasses Over Privacy Concerns",
+      "summary": "荷蘭當局禁止銷售 Meta 智慧眼鏡，Meta 則主張該裁決基於錯誤評估並已提出上訴。",
+      "english": [
+        "Officials in the Netherlands have prohibited the commercial sale of Meta smart glasses across the country. The official decision directly affects the distribution of the wearable technology, preventing local retailers from supplying the devices to consumers. Regulators cited ongoing questions regarding user privacy protections as the primary justification for issuing the strict sales ban.",
+        "In response to the regulatory action, Meta announced that it plans to appeal the Dutch ruling formally. The technology company stated that the recent decision was based on an incorrect assessment of its wearable hardware. Representatives emphasized that their products incorporate adequate measures designed to safeguard consumer information during standard daily operation.",
+        "The ongoing legal dispute highlights continuous regulatory friction between global consumer technology firms and European data authorities. While Dutch authorities maintain their prohibition against sales, Meta prepares documentation to challenge the assessment in court. Retailers and industry observers are closely monitoring whether the legal challenge will overturn the ban or require additional operational modifications."
+      ],
+      "translation": [
+        "荷蘭官員已在全國範圍內禁止 Meta 智慧眼鏡的商業銷售。這項官方決定直接影響該穿戴式技術的經銷，阻止當地零售商向消費者供應這些裝置。監管機構指出，有關使用者隱私保護的持續疑慮是實施嚴格銷售禁令的主要依據。",
+        "針對該項監管行動，Meta 宣布計劃正式對荷蘭的裁決提出上訴。這家科技公司表示，近期的決定是基於對其穿戴硬體設備的錯誤評估。代表們強調，其產品已納入適當措施，旨在一般日常操作中保護消費者資訊安全。",
+        "這場持續中的法律爭端突顯了全球消費科技公司與歐洲數據監管機構之間不斷出現的摩擦。在荷蘭當局維持禁售之際，Meta 正在準備文件以在法院挑戰這項評估。零售商與產業觀察家正密切關注這項法律挑戰是否會推翻禁令或要求額外的營運調整。"
+      ],
+      "vocabulary": [
+        {
+          "term": "prohibited",
+          "pos": "verb",
+          "collocations": "strictly prohibited; expressly prohibited",
+          "meaning": "禁止",
+          "synonyms": [
+            "banned; barred",
+            "forbidden; disallowed"
+          ],
+          "family": "prohibit; prohibition; prohibitive",
+          "sentence": "Officials in the Netherlands have prohibited the commercial sale of Meta smart glasses across the country."
+        },
+        {
+          "term": "distribution",
+          "pos": "noun",
+          "collocations": "product distribution; global distribution",
+          "meaning": "經銷；分銷；分配",
+          "synonyms": [
+            "allocation; supply",
+            "delivery; dissemination"
+          ],
+          "family": "distribute; distributor; distributive",
+          "sentence": "The official decision directly affects the distribution of the wearable technology, preventing local retailers from supplying the devices to consumers."
+        },
+        {
+          "term": "protections",
+          "pos": "noun",
+          "collocations": "privacy protections; legal protections",
+          "meaning": "保護措施；防護",
+          "synonyms": [
+            "safeguards; defenses",
+            "shields; precautions"
+          ],
+          "family": "protect; protective; protector",
+          "sentence": "Regulators cited ongoing questions regarding user privacy protections as the primary justification for issuing the strict sales ban."
+        },
+        {
+          "term": "appeal",
+          "pos": "verb",
+          "collocations": "appeal a ruling; appeal a decision",
+          "meaning": "上訴；申訴",
+          "synonyms": [
+            "contest; challenge",
+            "dispute; petition"
+          ],
+          "family": "appeal; appellant; appealing",
+          "sentence": "In response to the regulatory action, Meta announced that it plans to appeal the Dutch ruling formally."
+        },
+        {
+          "term": "assessment",
+          "pos": "noun",
+          "collocations": "accurate assessment; initial assessment",
+          "meaning": "評估；審查",
+          "synonyms": [
+            "evaluation; appraisal",
+            "judgment; analysis"
+          ],
+          "family": "assess; assessor; assessable",
+          "sentence": "The technology company stated that the recent decision was based on an incorrect assessment of its wearable hardware."
+        },
+        {
+          "term": "adequate",
+          "pos": "adjective",
+          "collocations": "adequate measures; adequate resources",
+          "meaning": "足夠的；適當的",
+          "synonyms": [
+            "sufficient; satisfactory",
+            "acceptable; suitable"
+          ],
+          "family": "adequacy; adequately; inadequateness",
+          "sentence": "Representatives emphasized that their products incorporate adequate measures designed to safeguard consumer information during standard daily operation."
+        },
+        {
+          "term": "dispute",
+          "pos": "noun",
+          "collocations": "legal dispute; ongoing dispute",
+          "meaning": "爭端；糾紛",
+          "synonyms": [
+            "conflict; disagreement",
+            "controversy; quarrel"
+          ],
+          "family": "dispute; disputable; disputant",
+          "sentence": "The ongoing legal dispute highlights continuous regulatory friction between global consumer technology firms and European data authorities."
+        },
+        {
+          "term": "maintain",
+          "pos": "verb",
+          "collocations": "maintain standards; maintain policies",
+          "meaning": "維持；保持",
+          "synonyms": [
+            "preserve; sustain",
+            "uphold; keep"
+          ],
+          "family": "maintenance; maintainable; maintainer",
+          "sentence": "While Dutch authorities maintain their prohibition against sales, Meta prepares documentation to challenge the assessment in court."
+        },
+        {
+          "term": "challenge",
+          "pos": "verb",
+          "collocations": "challenge a decision; challenge in court",
+          "meaning": "質疑；挑戰",
+          "synonyms": [
+            "contest; question",
+            "confront; dispute"
+          ],
+          "family": "challenge; challenger; challenging",
+          "sentence": "While Dutch authorities maintain their prohibition against sales, Meta prepares documentation to challenge the assessment in court."
+        },
+        {
+          "term": "modifications",
+          "pos": "noun",
+          "collocations": "minor modifications; operational modifications",
+          "meaning": "修改；調整",
+          "synonyms": [
+            "adjustments; alterations",
+            "changes; revisions"
+          ],
+          "family": "modify; modifier; modifiable",
+          "sentence": "Retailers and industry observers are closely monitoring whether the legal challenge will overturn the ban or require additional operational modifications."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Legal experts predicted that the company would _______ the official ruling before the upcoming statutory deadline.",
+          "options": [
+            "appeal",
+            "appeals",
+            "appealed",
+            "appealing"
+          ],
+          "answer": "A",
+          "locator": "助動詞 would 後方應接原形動詞（would _______ the official ruling）",
+          "explanation": "助動詞 would 後接原形動詞，因此正確選項為原形動詞 (A) appeal。(B) 為第三人稱單數現在式，(C) 為過去式或過去分詞，(D) 為現在分詞或動名詞，皆不符合語法。"
+        },
+        {
+          "prompt": "The regional manager conducted an objective _______ of the store's inventory management policies.",
+          "options": [
+            "assess",
+            "assessor",
+            "assessment",
+            "assessable"
+          ],
+          "answer": "C",
+          "locator": "冠詞與形容詞修飾後方名詞（an objective _______ of）",
+          "explanation": "不定冠詞 an 與形容詞 objective 後方需要單數名詞作為受詞。assessment 意為「評估、審核」，符合句意「客觀評估」。(A) assess 為動詞，(B) assessor 為評估人（語意不符），(D) assessable 為形容詞。"
+        },
+        {
+          "prompt": "European regulators decided to _______ the commercial distribution of the unverified electronic devices.",
+          "options": [
+            "prohibit",
+            "prohibition",
+            "prohibitive",
+            "prohibitingly"
+          ],
+          "answer": "A",
+          "locator": "不定詞片語結構 to + 原形動詞（decided to _______ the commercial distribution）",
+          "explanation": "動詞 decide 後接 to 不定詞（decided to + 原形動詞），空格處需填入原形動詞 prohibit（禁止）。(B) prohibition 為名詞，(C) prohibitive 為形容詞，(D) prohibitingly 為副詞。"
+        }
+      ],
+      "part6": {
+        "title": "Notice Regarding Regional Inventory Compliance",
+        "passage": "To All Dutch Retail Partners,\n\nFollowing a formal directive issued by national regulatory authorities, we must immediately adjust our sales operations in the Netherlands. Regulators have ordered a halt to the distribution of Meta smart glasses due to privacy concerns. As a result, all local retail outlets are required to 【1】 selling these specific units at once.\n\nWe understand that this measure may cause temporary inconvenience for your merchandising plans. However, full compliance with consumer data regulations is mandatory for all partner shops. Any existing stock should be securely stored in your warehouse facilities until further instructions are provided. 【2】. Our compliance team is currently reviewing whether product 【3】 will be needed in the future.\n\nMeanwhile, Meta has announced that it plans to appeal the Dutch ruling through appropriate legal channels. The company maintains that the ban was established following an incorrect evaluation of product protections. We will provide additional updates 【4】 our legal representatives receive formal correspondence from regional courts.\n\nSincerely,\nRegional Compliance Directorate",
+        "questions": [
+          {
+            "prompt": "Choose the best word to fill in blank 【1】.",
+            "options": [
+              "suspend",
+              "suspension",
+              "suspended",
+              "suspending"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"are required to 【1】 selling\"",
+            "explanation": "被動語態片語 be required to 後方需接原形動詞形成不定詞結構，表示「被要求暫停...」，故選原形動詞 (A) suspend。"
+          },
+          {
+            "prompt": "Choose the best sentence to fill in blank 【2】.",
+            "options": [
+              "Stores must ensure no banned units remain on consumer display shelves.",
+              "Our shipping partners will immediately triple the quantity of new smart glasses delivered.",
+              "The legal authorities have formally approved all international shipments without restriction.",
+              "We encourage customers to purchase these devices at full retail price today."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Any existing stock should be securely stored in your warehouse facilities until further instructions are provided. 【2】.\"",
+            "explanation": "前句指出所有現有庫存必須妥善存放於倉庫中，因此後續句最合乎邏輯的是要求門市確保架上不再展示被禁售的裝置，故 (A) 正確。其他選項與禁令情境完全矛盾。"
+          },
+          {
+            "prompt": "Choose the best word to fill in blank 【3】.",
+            "options": [
+              "modify",
+              "modified",
+              "modifications",
+              "modifying"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"reviewing whether product 【3】 will be needed\"",
+            "explanation": "名詞 product 作為複合名詞的修飾詞，後方需要名詞充當主詞搭配 will be needed。名詞 modifications（修改、調整）符合文法與文意，故選 (C)。"
+          },
+          {
+            "prompt": "Choose the best conjunction or preposition to fill in blank 【4】.",
+            "options": [
+              "as soon as",
+              "in spite of",
+              "instead of",
+              "regardless"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"We will provide additional updates 【4】 our legal representatives receive formal correspondence\"",
+            "explanation": "空格後方為完整子句（our legal representatives receive...），需連接詞引導時間副詞子句。as soon as 表「一...就...」，符合上下文情境。其他選項為介系詞片語或副詞，文法不符。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Refer to the following news report about smart glasses regulation.",
+        "questions": [
+          {
+            "prompt": "What action did Dutch officials take regarding Meta smart glasses?",
+            "options": [
+              "They mandated that all prices be discounted immediately.",
+              "They prohibited their commercial sale in the country.",
+              "They approved their nationwide retail distribution.",
+              "They praised the company for its privacy measures."
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"prohibited the commercial sale of Meta smart glasses across the country\"",
+            "explanation": "第 1 段明確提及荷蘭官員已在全國禁止銷售 Meta 智慧眼鏡（prohibited the commercial sale of Meta smart glasses across the country），因此 (B) 正確。"
+          },
+          {
+            "prompt": "Why does Meta plan to appeal the decision?",
+            "options": [
+              "It believes the decision rested on an incorrect evaluation of its products.",
+              "It wants to stop distributing technology across the European continent.",
+              "It has chosen to permanently withdraw all devices from Europe.",
+              "It admitted that its privacy safeguards were completely ineffective."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"stated that the recent decision was based on an incorrect assessment\"",
+            "explanation": "第 2 段指出 Meta 提出上訴是因為該裁決是基於對其穿戴硬體的錯誤評估（based on an incorrect assessment），故 (A) 正確。"
+          },
+          {
+            "prompt": "According to the report, what is Meta doing while the ban remains in effect?",
+            "options": [
+              "Closing all of its European business headquarters.",
+              "Preparing legal documentation to contest the assessment.",
+              "Advising retailers to continue selling the hardware illegally.",
+              "Halting the development of all future wearable technologies."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"Meta prepares documentation to challenge the assessment in court\"",
+            "explanation": "第 3 段指出荷蘭當局維持禁令的同時，Meta 正準備文件以在法院挑戰這項評估（Meta prepares documentation to challenge the assessment in court），因此 (B) 正確。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-24": {
     "finance": {
       "title": "US and China Extend Trade Truce for Six Months",
