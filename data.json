@@ -1,4 +1,819 @@
 {
+  "2026-12-26": {
+    "finance": {
+      "title": "China Warns of Global Economic Chaos Over US Chip Law",
+      "summary": "中國針對美國晶片法案提出警告，認為其可能引發全球經濟混亂，川普也承認該立法可能導致大規模貿易戰。",
+      "english": [
+        "China recently issued a serious warning regarding the potential for severe global economic chaos driven by a new US chip law. According to reports, authorities in Beijing highlighted that this legislative move could deeply destabilize international markets and disrupt established commercial ties.",
+        "Furthermore, political figures have acknowledged the gravity of the situation. Notably, Trump has acknowledged that the legislation would likely cause a large-scale trade war, and worse, sparking deep concern among financial analysts and industry leaders worldwide.",
+        "As tensions continue to mount over semiconductor regulations, global stakeholders are closely monitoring how both nations will respond. The unfolding situation highlights the fragile nature of current international trade relationships and the profound impact of technology policies on the broader economy."
+      ],
+      "translation": [
+        "中國最近針對一項新的美國晶片法案可能引發的嚴重全球經濟混亂發出了嚴正警告。根據報導，北京當局強調此一立法舉措可能會深深動搖國際市場並打亂既有的商業聯繫。",
+        "此外，政治人物也已體認到情勢的嚴重性。特別是川普已經承認該立法很可能會引發大規模貿易戰甚至更糟的情況，這在世界各地的金融分析師與產業領袖之間引發了深深的擔憂。",
+        "隨著半導體法規的緊張局勢持續升高，全球利益相關者正密切關注兩國將如何回應。不斷發展的情勢凸顯出當前國際貿易關係的脆弱本質，以及科技政策對整體經濟的深遠影響。"
+      ],
+      "vocabulary": [
+        {
+          "term": "warning",
+          "pos": "noun",
+          "collocations": "issue a warning; serious warning",
+          "meaning": "警告",
+          "synonyms": [
+            "caution; alert",
+            "notice; admonition"
+          ],
+          "family": "warn; warning; warned",
+          "sentence": "China recently issued a serious warning regarding the potential for severe global economic chaos driven by a new US chip law."
+        },
+        {
+          "term": "chaos",
+          "pos": "noun",
+          "collocations": "economic chaos; global chaos",
+          "meaning": "混亂",
+          "synonyms": [
+            "disorder; confusion",
+            "turmoil; pandemonium"
+          ],
+          "family": "chaotic; chaos",
+          "sentence": "China recently issued a serious warning regarding the potential for severe global economic chaos driven by a new US chip law."
+        },
+        {
+          "term": "authorities",
+          "pos": "noun",
+          "collocations": "local authorities; government authorities",
+          "meaning": "官方；當局",
+          "synonyms": [
+            "officials; administration",
+            "management; powers"
+          ],
+          "family": "authority; authoritative; authorities",
+          "sentence": "According to reports, authorities in Beijing highlighted that this legislative move could deeply destabilize international markets and disrupt established commercial ties."
+        },
+        {
+          "term": "markets",
+          "pos": "noun",
+          "collocations": "international markets; global markets",
+          "meaning": "市場",
+          "synonyms": [
+            "exchanges; marketplaces",
+            "trading floors; sectors"
+          ],
+          "family": "market; marketing; markets",
+          "sentence": "According to reports, authorities in Beijing highlighted that this legislative move could deeply destabilize international markets and disrupt established commercial ties."
+        },
+        {
+          "term": "commercial",
+          "pos": "adjective",
+          "collocations": "commercial ties; commercial sector",
+          "meaning": "商業的",
+          "synonyms": [
+            "business; trade",
+            "mercantile; economic"
+          ],
+          "family": "commerce; commercial; commercially",
+          "sentence": "According to reports, authorities in Beijing highlighted that this legislative move could deeply destabilize international markets and disrupt established commercial ties."
+        },
+        {
+          "term": "legislation",
+          "pos": "noun",
+          "collocations": "new legislation; pass legislation",
+          "meaning": "立法；法規",
+          "synonyms": [
+            "law; statute",
+            "act; bill"
+          ],
+          "family": "legislate; legislative; legislation",
+          "sentence": "Notably, Trump has acknowledged that the legislation would likely cause a large-scale trade war, and worse, sparking deep concern among financial analysts and industry leaders worldwide."
+        },
+        {
+          "term": "trade",
+          "pos": "noun",
+          "collocations": "trade war; international trade",
+          "meaning": "貿易",
+          "synonyms": [
+            "commerce; exchange",
+            "business; dealing"
+          ],
+          "family": "trade; trading; trader",
+          "sentence": "Notably, Trump has acknowledged that the legislation would likely cause a large-scale trade war, and worse, sparking deep concern among financial analysts and industry leaders worldwide."
+        },
+        {
+          "term": "analysts",
+          "pos": "noun",
+          "collocations": "financial analysts; market analysts",
+          "meaning": "分析師",
+          "synonyms": [
+            "experts; observers",
+            "specialists; commentators"
+          ],
+          "family": "analyze; analysis; analyst",
+          "sentence": "Notably, Trump has acknowledged that the legislation would likely cause a large-scale trade war, and worse, sparking deep concern among financial analysts and industry leaders worldwide."
+        },
+        {
+          "term": "regulations",
+          "pos": "noun",
+          "collocations": "semiconductor regulations; strict regulations",
+          "meaning": "法規；規章",
+          "synonyms": [
+            "rules; guidelines",
+            "policies; controls"
+          ],
+          "family": "regulate; regulator; regulation",
+          "sentence": "As tensions continue to mount over semiconductor regulations, global stakeholders are closely monitoring how both nations will respond."
+        },
+        {
+          "term": "economy",
+          "pos": "noun",
+          "collocations": "broader economy; global economy",
+          "meaning": "經濟",
+          "synonyms": [
+            "financial system; market",
+            "commercial sphere; wealth"
+          ],
+          "family": "economic; economical; economy",
+          "sentence": "The unfolding situation highlights the fragile nature of current international trade relationships and the profound impact of technology policies on the broader economy."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "China recently issued a serious warning regarding the potential for severe global economic chaos ______ by a new US chip law.",
+          "options": [
+            "drive",
+            "driving",
+            "driven",
+            "drove"
+          ],
+          "answer": "C",
+          "locator": "分詞構句與被動分詞形容詞",
+          "explanation": "空格處需填入分詞作為後置修飾語，修飾 global economic chaos（全球經濟混亂）。chaos 與 drive（驅動）之間是被動關係，因此必須使用過去分詞 driven。"
+        },
+        {
+          "prompt": "According to reports, authorities in Beijing highlighted that this legislative move could deeply destabilize international markets and disrupt ______ commercial ties.",
+          "options": [
+            "establish",
+            "establishment",
+            "established",
+            "establishing"
+          ],
+          "answer": "C",
+          "locator": "分詞作為形容詞",
+          "explanation": "空格處位於名詞 commercial ties 之前，需使用形容詞功能。established（既有的、建立的）為過去分詞轉化的形容詞，符合句意。"
+        },
+        {
+          "prompt": "As tensions continue to mount over semiconductor regulations, global stakeholders are closely monitoring ______ both nations will respond.",
+          "options": [
+            "how",
+            "what",
+            "which",
+            "whose"
+          ],
+          "answer": "A",
+          "locator": "名詞子句連接詞",
+          "explanation": "動詞 monitoring 後面接一個名詞子句作受詞。子句中已有主詞 both nations 與動詞 will respond，表示「如何」回應，因此應填入副詞性質的連接詞 how。"
+        }
+      ],
+      "part6": {
+        "title": "Notice on Corporate Finance and Chip Regulations",
+        "passage": "Dear Department Managers,【1】 recent announcements regarding semiconductor policies, our firm must evaluate potential risks. Market analysts warn that new trade regulations could disrupt global supply chains. Therefore, we must review our financial strategies. Please ensure your teams examine our exposure before Friday. Furthermore, 【2】 are required to submit a summary report to the executive board. We appreciate your prompt attention to this matter. Best regards, 【3】 Management Team. Note that 【4】 updates will follow.",
+        "questions": [
+          {
+            "prompt": "Choose the best word for blank 1.",
+            "options": [
+              "Given",
+              "Give",
+              "Gives",
+              "Giving"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【1】 recent announcements\"",
+            "explanation": "「Given + 名詞」表示「鑑於……」，用以引出背景原因，符合商業信件的語氣。"
+          },
+          {
+            "prompt": "Choose the best word for blank 2.",
+            "options": [
+              "manager",
+              "managers",
+              "management",
+              "managing"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"【2】 are required\"",
+            "explanation": "動詞複數形 are required 前方需要複數名詞作主詞，因此選 managers。"
+          },
+          {
+            "prompt": "Choose the best word for blank 3.",
+            "options": [
+              "Corporate",
+              "Corporation",
+              "Corporations",
+              "Corporately"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【3】 Management Team\"",
+            "explanation": "空格處需填入形容詞修飾 Management Team，Corporate（企業的）符合用法。"
+          },
+          {
+            "prompt": "Choose the best word for blank 4.",
+            "options": [
+              "further",
+              "farther",
+              "farthest",
+              "furthest"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"【4】 updates will follow\"",
+            "explanation": "further 在此作形容詞用，意指「進一步的、更多的更新」，符合商業通知慣用語。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the news article about the US chip law and answer the questions below.",
+        "questions": [
+          {
+            "prompt": "What did China issue regarding the US chip law?",
+            "options": [
+              "A major financial investment",
+              "A serious warning of global economic chaos",
+              "An invitation to trade talks",
+              "A proposal for a joint venture"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"China recently issued a serious warning regarding the potential for severe global economic chaos driven by a new US chip law.\"",
+            "explanation": "文章第一段明確指出，中國針對美國晶片法案發出了關於全球經濟混亂的嚴正警告。"
+          },
+          {
+            "prompt": "According to the text, what did Trump acknowledge about the legislation?",
+            "options": [
+              "It would improve international relations",
+              "It would eliminate all tariffs",
+              "It would likely cause a large-scale trade war",
+              "It would boost global tech sales"
+            ],
+            "answer": "C",
+            "locator": "第 2 段 \"Trump has acknowledged that the legislation would likely cause a large-scale trade war\"",
+            "explanation": "文章第二段指出，川普已經承認該立法很可能會引發大規模貿易戰。"
+          },
+          {
+            "prompt": "What are global stakeholders doing as tensions mount over semiconductor regulations?",
+            "options": [
+              "Selling all their shares",
+              "Closing their overseas offices",
+              "Closely monitoring how both nations will respond",
+              "Ignoring the new policies"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"global stakeholders are closely monitoring how both nations will respond.\"",
+            "explanation": "文章第三段提及，隨著半導體法規緊張局勢升高，全球利益相關者正密切關注雙方將如何回應。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "politics": {
+      "title": "Chris Mason on Income Charts and Modern Politics",
+      "summary": "克里斯·梅森探討了一份由財政研究所發布的可支配所得圖表，該圖表橫跨過去七個年代，並對未來幾年的政治局勢帶來了重要的啟示。",
+      "english": [
+        "A recent analysis by the Institute for Fiscal Studies features a chart that illustrates disposable income over the past seven decades. Analysts believe that this visual data offers valuable lessons for understanding politics in the coming years. By examining long-term financial trends, citizens and leaders can better comprehend current political shifts.",
+        "The chart highlights how financial conditions have changed for households over a long period. When disposable income fluctuates, public satisfaction and political dynamics often follow. Experts suggest that politicians must pay close attention to these economic realities to address public concerns effectively.",
+        "Looking ahead, this historical perspective helps lawmakers anticipate future challenges. As economic pressures continue to influence voters, understanding past income patterns becomes essential. Ultimately, the chart serves as a crucial tool for navigating the complex relationship between personal finances and political outcomes."
+      ],
+      "translation": [
+        "財政研究所最近的一項分析以一張圖表為特色，該圖表描繪了過去七個年代的可支配所得。分析師認為，這些視覺化數據為理解未來幾年的政治提供了寶貴的教訓。透過檢視長期財務趨勢，公民和領導人可以更好地理解當前的政治轉變。",
+        "該圖表突顯了在很長的一段時間內，家庭的財務狀況是如何變化的。當可支配所得波動時，公眾滿意度和政治動態通常也會隨之改變。專家建議，政治人物必須密切關注這些經濟現實，以有效地解決公眾的擔憂。",
+        "展望未來，這種歷史視角有助於議員預期未來的挑戰。隨著經濟壓力繼續影響選民，理解過去的所得模式變得至關重要。最終，該圖表成為駕馭個人財務與政治結果之間複雜關係的重要工具。"
+      ],
+      "vocabulary": [
+        {
+          "term": "analysis",
+          "pos": "noun",
+          "collocations": "recent analysis; detailed analysis",
+          "meaning": "分析",
+          "synonyms": [
+            "examination; study",
+            "investigation; evaluation"
+          ],
+          "family": "analyze; analytical",
+          "sentence": "A recent analysis by the Institute for Fiscal Studies features a chart that illustrates disposable income over the past seven decades."
+        },
+        {
+          "term": "chart",
+          "pos": "noun",
+          "collocations": "visual chart; financial chart",
+          "meaning": "圖表",
+          "synonyms": [
+            "graph; diagram",
+            "table; figure"
+          ],
+          "family": "charting; charted",
+          "sentence": "Analysts believe that this visual data offers valuable lessons for understanding politics in the coming years."
+        },
+        {
+          "term": "income",
+          "pos": "noun",
+          "collocations": "disposable income; annual income",
+          "meaning": "收入",
+          "synonyms": [
+            "earnings; revenue",
+            "salary; pay"
+          ],
+          "family": "incoming; incomer",
+          "sentence": "A recent analysis by the Institute for Fiscal Studies features a chart that illustrates disposable income over the past seven decades."
+        },
+        {
+          "term": "decade",
+          "pos": "noun",
+          "collocations": "past decade; several decades",
+          "meaning": "十年",
+          "synonyms": [
+            "ten years; period",
+            "era; epoch"
+          ],
+          "family": "decadal; decadence",
+          "sentence": "A recent analysis by the Institute for Fiscal Studies features a chart that illustrates disposable income over the past seven decades."
+        },
+        {
+          "term": "financial",
+          "pos": "adj.",
+          "collocations": "financial condition; financial trend",
+          "meaning": "財務的",
+          "synonyms": [
+            "economic; monetary",
+            "fiscal; pecuniary"
+          ],
+          "family": "finance; financially",
+          "sentence": "The chart highlights how financial conditions have changed for households over a long period."
+        },
+        {
+          "term": "condition",
+          "pos": "noun",
+          "collocations": "economic condition; market condition",
+          "meaning": "條件；狀況",
+          "synonyms": [
+            "situation; state",
+            "status; circumstance"
+          ],
+          "family": "conditional; conditionally",
+          "sentence": "The chart highlights how financial conditions have changed for households over a long period."
+        },
+        {
+          "term": "fluctuate",
+          "pos": "verb",
+          "collocations": "prices fluctuate; rates fluctuate",
+          "meaning": "波動；起伏",
+          "synonyms": [
+            "vary; shift",
+            "swing; oscillate"
+          ],
+          "family": "fluctuation; fluctuating",
+          "sentence": "When disposable income fluctuates, public satisfaction and political dynamics often follow."
+        },
+        {
+          "term": "satisfaction",
+          "pos": "noun",
+          "collocations": "public satisfaction; customer satisfaction",
+          "meaning": "滿意度",
+          "synonyms": [
+            "contentment; pleasure",
+            "fulfillment; gratification"
+          ],
+          "family": "satisfy; satisfactory",
+          "sentence": "When disposable income fluctuates, public satisfaction and political dynamics often follow."
+        },
+        {
+          "term": "perspective",
+          "pos": "noun",
+          "collocations": "historical perspective; broad perspective",
+          "meaning": "觀點；遠景",
+          "synonyms": [
+            "viewpoint; outlook",
+            "angle; standpoint"
+          ],
+          "family": "perspectival; perspectively",
+          "sentence": "Looking ahead, this historical perspective helps lawmakers anticipate future challenges."
+        },
+        {
+          "term": "challenge",
+          "pos": "noun",
+          "collocations": "future challenge; major challenge",
+          "meaning": "挑戰",
+          "synonyms": [
+            "difficulty; obstacle",
+            "test; trial"
+          ],
+          "family": "challenging; challenger",
+          "sentence": "Looking ahead, this historical perspective helps lawmakers anticipate future challenges."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "Analysts believe that this visual data offers valuable lessons ______ understanding politics in the coming years.",
+          "options": [
+            "for",
+            "in",
+            "at",
+            "with"
+          ],
+          "answer": "A",
+          "locator": "介系詞搭配 (Preposition collocation)",
+          "explanation": "本題測驗動名詞片語前的適當介系詞。offer lessons for... 表示「為……提供教訓/經驗」，故選 A (for)。"
+        },
+        {
+          "prompt": "When disposable income ______ , public satisfaction and political dynamics often follow.",
+          "options": [
+            "fluctuate",
+            "fluctuates",
+            "fluctuated",
+            "fluctuating"
+          ],
+          "answer": "B",
+          "locator": "主動詞一致性 (Subject-verb agreement)",
+          "explanation": "本題的子句主語為單數名詞 disposable income，且時態為現在式表達客觀規律，因此動詞需使用第三人稱單數形式 fluctuates，故選 B。"
+        },
+        {
+          "prompt": "Looking ahead, this historical perspective helps lawmakers ______ future challenges effectively.",
+          "options": [
+            "anticipating",
+            "to anticipate",
+            "anticipated",
+            "anticipation"
+          ],
+          "answer": "B",
+          "locator": "help 原形動詞與不定詞用法 (Help + object + bare infinitive/to-infinitive)",
+          "explanation": "help 後方可接原形動詞或帶有 to 的不定詞當受詞補語。選項中 B 的 to anticipate 符合此文法結構，故選 B。"
+        }
+      ],
+      "part6": {
+        "title": "Internal Memo on Economic Trends and Policy Research",
+        "passage": "To all policy researchers, As we begin our new research cycle, we must review the latest economic reports. The recent analysis published by the Institute for Fiscal Studies provides a chart 【1】 illustrates disposable income over the past seven decades. This visual tool helps us understand how financial conditions have shifted over time. Please ensure that your team reviews these metrics before the upcoming meeting on Friday. We expect every department to prepare a brief report on 【2】 findings. Furthermore, remember that managing complex data requires careful attention to detail. If you have any questions regarding the new datasets, do not hesitate to contact the administration office. We appreciate your dedication to maintaining high standards in our political and economic research. Management encourages everyone to submit their drafts early to allow sufficient time for review. Thank you for your continued hard work and commitment to excellence. 【3】 we receive your feedback, we can finalize the schedule. Please submit your documents by Thursday afternoon. 【4】 best regards, Research Committee",
+        "questions": [
+          {
+            "prompt": "請選擇最適當的選項填入 【1】。",
+            "options": [
+              "who",
+              "which",
+              "where",
+              "whose"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"provides a chart 【1】 illustrates\"",
+            "explanation": "空格前方的先行詞為物 (chart)，且在子句中作主語，因此必須使用關係代名詞 which，故選 B。"
+          },
+          {
+            "prompt": "請選擇最適當的選項填入 【2】。",
+            "options": [
+              "you",
+              "your",
+              "yours",
+              "yourself"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"prepare a brief report on 【2】 findings\"",
+            "explanation": "空格後方接名詞 findings，前面需要形容詞性所有格來修飾，故選 B (your)。"
+          },
+          {
+            "prompt": "請選擇最適當的選項填入 【3】。",
+            "options": [
+              "Once",
+              "Despite",
+              "During",
+              "Because of"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【3】 we receive your feedback\"",
+            "explanation": "空格後方接完整的子句 (we receive your feedback)，需要連接詞。Once 表示「一旦」，符合語意邏輯，故選 A。"
+          },
+          {
+            "prompt": "請選擇最適當的選項填入 【4】。",
+            "options": [
+              "With",
+              "Withdrawing",
+              "Withdrawn",
+              "Withdraws"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"【4】 best regards\"",
+            "explanation": "信件結語的慣用語為 \"With best regards\"，表示「謹致最誠摯的問候」，故選 A。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "閱讀以下關於經濟圖表與政治分析的文章，並回答三個問題。",
+        "questions": [
+          {
+            "prompt": "According to the article, what organization published the analysis featuring the chart?",
+            "options": [
+              "The Institute for Fiscal Studies",
+              "The Political Research Bureau",
+              "The National Statistics Office",
+              "The Department of Economic Affairs"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"A recent analysis by the Institute for Fiscal Studies\"",
+            "explanation": "文章第一段明確指出該分析是由 Institute for Fiscal Studies 所發布的，故選 A。"
+          },
+          {
+            "prompt": "What does the chart illustrate over the past seven decades?",
+            "options": [
+              "Voting behavior",
+              "Disposable income",
+              "Tax rates",
+              "Government spending"
+            ],
+            "answer": "B",
+            "locator": "第 1 段 \"illustrates disposable income over the past seven decades\"",
+            "explanation": "根據文章第一段所述，圖表描繪的是過去七個年代的可支配所得 (disposable income)，故選 B。"
+          },
+          {
+            "prompt": "Why is the historical perspective considered helpful for lawmakers?",
+            "options": [
+              "It helps them write new tax codes.",
+              "It helps them anticipate future challenges.",
+              "It helps them win upcoming elections.",
+              "It helps them reduce public spending."
+            ],
+            "answer": "B",
+            "locator": "第 3 段 \"helps lawmakers anticipate future challenges\"",
+            "explanation": "文章第三段提到，這種歷史視角有助於議員預期未來的挑戰 (anticipate future challenges)，故選 B。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    },
+    "techLife": {
+      "title": "German Voice Actors Raise Concerns Over AI Dubbing Contracts",
+      "summary": "德國配音員針對新合約發起抗議，擔心人工智慧技術最終可能取代他們的工作。",
+      "english": [
+        "Hundreds of voice actors in Germany have been voicing their opposition to a controversial contract for several months. These performers specialize in dubbing foreign content into German for local audiences. They express deep concern that the terms in the proposed agreement could allow companies to train artificial intelligence models using their voice recordings.",
+        "The ongoing dispute highlights growing anxieties within the entertainment industry regarding automated technology. Voice talents worry that as voice-synthesis systems become more advanced, media production studios may rely on digital replicas instead of hiring human professionals. Consequently, many fear they could eventually be dubbed out of existence.",
+        "Industry representatives are urging workers to carefully review contract clauses before signing any documentation. While some technology advocates argue that digital voice tools can increase efficiency, performers insist on securing legal protections. They demand clear guarantees that prevent unauthorized machine learning and safeguard their professional future."
+      ],
+      "translation": [
+        "數百名德國配音員數月來持續對一份爭議性合約表示反對。這些表演者專門將外語內容配音為德語以供當地觀眾欣賞。他們深切擔心，提議合約中的條款可能會允許公司利用他們的聲音錄音來訓練人工智慧模型。",
+        "這場持續進行的爭議凸顯了娛樂產業內部對自動化技術日益增長的焦慮。配音人才擔心，隨著聲音合成系統變得更加先進，媒體製作工作室可能會依賴數位複製聲音，而不是聘請專業真人。因此，許多人擔心自己最終可能會被人工智慧取代而消失。",
+        "產業代表正呼籲工作人員在簽署任何文件之前仔細審查合約條款。儘管一些技術支持者認為數位聲音工具可以提高效率，但表演者堅持要獲得法律保障。他們要求提供明確的保證，以防止未經授權的機器學習並保障他們的職業未來。"
+      ],
+      "vocabulary": [
+        {
+          "term": "performers",
+          "pos": "n.",
+          "collocations": "talented performers; local performers",
+          "meaning": "表演者，演員",
+          "synonyms": [
+            "actors; artists",
+            "entertainers; players"
+          ],
+          "family": "perform; performance",
+          "sentence": "These performers specialize in dubbing foreign content into German for local audiences."
+        },
+        {
+          "term": "audiences",
+          "pos": "n.",
+          "collocations": "target audiences; local audiences",
+          "meaning": "觀眾，聽眾",
+          "synonyms": [
+            "viewers; listeners",
+            "spectators; public"
+          ],
+          "family": "auditory; audible",
+          "sentence": "These performers specialize in dubbing foreign content into German for local audiences."
+        },
+        {
+          "term": "dispute",
+          "pos": "n.",
+          "collocations": "ongoing dispute; labor dispute",
+          "meaning": "爭議，糾紛",
+          "synonyms": [
+            "disagreement; conflict",
+            "debate; controversy"
+          ],
+          "family": "disputable; disputant",
+          "sentence": "The ongoing dispute highlights growing anxieties within the entertainment industry regarding automated technology."
+        },
+        {
+          "term": "anxieties",
+          "pos": "n.",
+          "collocations": "growing anxieties; workplace anxieties",
+          "meaning": "焦慮，擔憂",
+          "synonyms": [
+            "concerns; worries",
+            "fears; apprehensions"
+          ],
+          "family": "anxious; anxiously",
+          "sentence": "The ongoing dispute highlights growing anxieties within the entertainment industry regarding automated technology."
+        },
+        {
+          "term": "replicas",
+          "pos": "n.",
+          "collocations": "digital replicas; exact replicas",
+          "meaning": "複製品，複製品",
+          "synonyms": [
+            "copies; duplicates",
+            "reproductions; imitations"
+          ],
+          "family": "replicate; replication",
+          "sentence": "Voice talents worry that as voice-synthesis systems become more advanced, media production studios may rely on digital replicas instead of hiring human professionals."
+        },
+        {
+          "term": "representatives",
+          "pos": "n.",
+          "collocations": "industry representatives; legal representatives",
+          "meaning": "代表，代理人",
+          "synonyms": [
+            "delegates; agents",
+            "spokespersons; envoys"
+          ],
+          "family": "represent; representation",
+          "sentence": "Industry representatives are urging workers to carefully review contract clauses before signing any documentation."
+        },
+        {
+          "term": "clauses",
+          "pos": "n.",
+          "collocations": "contract clauses; legal clauses",
+          "meaning": "條款，項目",
+          "synonyms": [
+            "terms; provisions",
+            "stipulations; conditions"
+          ],
+          "family": "clause",
+          "sentence": "Industry representatives are urging workers to carefully review contract clauses before signing any documentation."
+        },
+        {
+          "term": "documentation",
+          "pos": "n.",
+          "collocations": "legal documentation; necessary documentation",
+          "meaning": "文件，文件紀錄",
+          "synonyms": [
+            "documents; paperwork",
+            "records; files"
+          ],
+          "family": "document; documented",
+          "sentence": "Industry representatives are urging workers to carefully review contract clauses before signing any documentation."
+        },
+        {
+          "term": "efficiency",
+          "pos": "n.",
+          "collocations": "increase efficiency; operational efficiency",
+          "meaning": "效率，效能",
+          "synonyms": [
+            "productivity; effectiveness",
+            "capability; competence"
+          ],
+          "family": "efficient; efficiently",
+          "sentence": "While some technology advocates argue that digital voice tools can increase efficiency, performers insist on securing legal protections."
+        },
+        {
+          "term": "guarantees",
+          "pos": "n.",
+          "collocations": "clear guarantees; explicit guarantees",
+          "meaning": "保證，擔保",
+          "synonyms": [
+            "assurances; warranties",
+            "pledges; promises"
+          ],
+          "family": "guarantee; guarantor",
+          "sentence": "They demand clear guarantees that prevent unauthorized machine learning and safeguard their professional future."
+        }
+      ],
+      "part5": [
+        {
+          "prompt": "The union leaders advised all members to review the terms of the agreement __________ before placing their signatures on the paper.",
+          "options": [
+            "careful",
+            "carefully",
+            "carefulness",
+            "caring"
+          ],
+          "answer": "B",
+          "locator": "Grammar structure: Adverb modifying a verb phrase ('review ... carefully')",
+          "explanation": "句中空格用來修飾動詞短語「review the terms」，因此需要填入副詞「carefully」（仔細地）。選項 (A) 為形容詞，(C) 為名詞，(D) 為動詞分詞，皆不符文法需求。"
+        },
+        {
+          "prompt": "Many voice talents are worried that digital models will eventually __________ human actors in major dubbing projects.",
+          "options": [
+            "replace",
+            "replaced",
+            "replacing",
+            "replacement"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: Base form verb after modal auxiliary ('will eventually replace')",
+          "explanation": "助動詞「will」後面必須接原形動詞，組成「will replace」（將會取代）。選項 (B) 為過去分詞，(C) 為現在分詞，(D) 為名詞，均不符合語法。"
+        },
+        {
+          "prompt": "__________ some executive managers prefer automated production, many directors still value authentic human performances.",
+          "options": [
+            "While",
+            "Despite",
+            "Because of",
+            "During"
+          ],
+          "answer": "A",
+          "locator": "Grammar structure: Subordinating conjunction introducing a clause ('While + subject + verb')",
+          "explanation": "空格後接完整子句（some executive managers prefer...），因此需要填入連接詞「While」（雖然/儘管）。選項 (B) Despite、(C) Because of、(D) During 皆為介系詞，後面只能接名詞或名詞短語。"
+        }
+      ],
+      "part6": {
+        "title": "Memo on Voice Licensing Protocols",
+        "passage": "To: All Voice Production Staff\nFrom: Legal Advisory Team\nDate: December 26, 2026\nSubject: Guidelines on Artificial Intelligence and Voice Contracts\n\nRecent discussions regarding artificial intelligence have raised important questions about intellectual property in our studio. We want to clarify our official policy on contract terms and digital recordings. Several artists have recently 【1】 concerns about how their voice data might be used in machine-learning projects.\n\nMoving forward, all contract agreements must include explicit protections for voice actors. No digital replicas may be generated 【2】 written consent from the performer. Supervisors are instructed to check every legal document thoroughly to make sure these terms are clearly stated. 【3】.\n\nWe remain committed to supporting our creative staff while maintaining ethical business practices. Please contact the legal department 【4】 you have questions regarding upcoming client contracts.",
+        "questions": [
+          {
+            "prompt": "Choose the correct option to fill in blank 【1】.",
+            "options": [
+              "raised",
+              "raises",
+              "raising",
+              "raise"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"Several artists have recently 【1】 concerns\"",
+            "explanation": "助動詞「have」與副詞「recently」後面需接過去分詞來構成現在完成式，故選 (A) raised。"
+          },
+          {
+            "prompt": "Choose the correct option to fill in blank 【2】.",
+            "options": [
+              "without",
+              "unless",
+              "except",
+              "inside"
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"No digital replicas may be generated 【2】 written consent\"",
+            "explanation": "後方「written consent」（書面同意）為名詞短語，表示「未經」書面同意不得製作數位複製語音，應填入介系詞 (A) without。"
+          },
+          {
+            "prompt": "Choose the correct option to fill in blank 【3】.",
+            "options": [
+              "Furthermore, existing contracts will be reviewed to ensure full compliance.",
+              "However, voice synthesis technology has been completely banned across the country.",
+              "In conclusion, all studio recordings will be canceled until next year.",
+              "As a result, no new voice actors will be hired by the company."
+            ],
+            "answer": "A",
+            "locator": "第 2 段 \"Supervisors are instructed to check every legal document thoroughly to make sure these terms are clearly stated.\"",
+            "explanation": "承接第二段關於檢查法律文件的說明，(A)「此外，現有合約也將進行審查以確保完全符合規定」最符合上下文邏輯。"
+          },
+          {
+            "prompt": "Choose the correct option to fill in blank 【4】.",
+            "options": [
+              "if",
+              "so",
+              "nor",
+              "yet"
+            ],
+            "answer": "A",
+            "locator": "第 3 段 \"Please contact the legal department 【4】 you have questions\"",
+            "explanation": "空格後為表示條件的子句「you have questions」，應填入連接詞 (A) if（如果）。"
+          }
+        ]
+      },
+      "part7": {
+        "intro": "Read the following article based on the summary provided.",
+        "questions": [
+          {
+            "prompt": "What has caused voice actors in Germany to object to their contracts?",
+            "options": [
+              "Fear that contract terms could allow AI to train on their voice recordings",
+              "Disagreements over the length of foreign film dubbing sessions",
+              "Demands for higher salaries during live public theater shows",
+              "Refusal by media studios to provide modern recording equipment"
+            ],
+            "answer": "A",
+            "locator": "第 1 段 \"They express deep concern that the terms in the proposed agreement could allow companies to train artificial intelligence models using their voice recordings.\"",
+            "explanation": "根據第一段，德國配音員之所以提出反對，是因為擔心合約條款會允許公司利用他們的聲音錄音來訓練人工智慧模型，故選 (A)。"
+          },
+          {
+            "prompt": "What specific outcome do many voice performers worry might happen to them?",
+            "options": [
+              "They may be forced to move to foreign studio locations.",
+              "They could eventually be dubbed out of existence by digital replicas.",
+              "They will have to learn advanced machine-learning programming.",
+              "They might lose their rights to watch localized foreign programs."
+            ],
+            "answer": "B",
+            "locator": "第 2 段 \"Consequently, many fear they could eventually be dubbed out of existence.\"",
+            "explanation": "根據第二段，配音員擔心工作室會改用數位複製聲音而非真人配音，導致他們最終可能「被人工智慧取代而消失（dubbed out of existence）」，故選 (B)。"
+          },
+          {
+            "prompt": "What action are industry representatives advising workers to take?",
+            "options": [
+              "Sign new agreements immediately to improve production efficiency",
+              "Refuse to record foreign films for local audiences in Germany",
+              "Carefully review contract terms before signing any documentation",
+              "Develop their own proprietary voice-synthesis software systems"
+            ],
+            "answer": "C",
+            "locator": "第 3 段 \"Industry representatives are urging workers to carefully review contract clauses before signing any documentation.\"",
+            "explanation": "根據第三段，產業代表正敦促工作人員在簽署任何文件之前「仔細審查合約條款（carefully review contract clauses）」，故選 (C)。"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "sourceLabel": "閱讀 BBC 原文報導"
+    }
+  },
   "2026-12-25": {
     "finance": {
       "title": "Living Off-Grid During the Festive Season",
